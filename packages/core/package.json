@@ -1,0 +1,41 @@
+{
+  "name": "@bricks/core",
+  "version": "2.4.2",
+  "description": "Vue 3 component library — the core of Bricks",
+  "license": "MIT",
+  "type": "module",
+  "main": "dist/index.mjs",
+  "module": "dist/index.mjs",
+  "types": "dist/types/index.d.ts",
+  "style": "dist/style.css",
+  "exports": {
+    ".": {
+      "types": "./dist/types/index.d.ts",
+      "import": "./dist/index.mjs"
+    },
+    "./styles": "./dist/style.css",
+    "./styles/*": "./dist/styles/*",
+    "./types": "./dist/types/types.d.ts",
+    "./components/*": "./dist/components/*",
+    "./composables/*": "./dist/composables/*",
+    "./dist/*": "./dist/*"
+  },
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "vite build",
+    "lint": "eslint src --ext .ts,.vue",
+    "type:check": "vue-tsc --noEmit"
+  },
+  "peerDependencies": {
+    "vue": "^3.2.0"
+  },
+  "dependencies": {
+    "@iconify/vue": "^5.0.0",
+    "@bricks/tokens": "workspace:*"
+  }
+}

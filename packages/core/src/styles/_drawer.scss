@@ -1,0 +1,97 @@
+@use 'styled' as *;
+
+.drawer-overlay {
+  @include drawer-overlay-styled;
+}
+
+.drawer {
+  // Reset native <dialog> styles
+  border: none;
+  padding: 0;
+  margin: 0;
+  max-width: none;
+  max-height: none;
+  inset: auto;
+  color: inherit;
+  background: inherit;
+
+  @include drawer-styled();
+
+  &--left {
+    @include drawer-styled('left');
+  }
+  &--right {
+    @include drawer-styled('right');
+  }
+  &--top {
+    @include drawer-styled('top');
+  }
+  &--bottom {
+    @include drawer-styled('bottom');
+  }
+
+  &--small {
+    &.drawer--left,
+    &.drawer--right {
+      width: 320px;
+    }
+  }
+  &--medium {
+    &.drawer--left,
+    &.drawer--right {
+      width: 480px;
+    }
+  }
+  &--large {
+    &.drawer--left,
+    &.drawer--right {
+      width: 640px;
+    }
+  }
+  &--full {
+    &.drawer--left,
+    &.drawer--right {
+      width: 100vw;
+    }
+  }
+
+  &__header {
+    @include drawer-header-styled;
+  }
+
+  &__title {
+    font-weight: $token-font-weight-semibold;
+    font-size: $token-font-size-lg;
+    color: $token-color-neutral-100;
+  }
+
+  &__close {
+    background: none;
+    border: none;
+    font-size: $token-font-size-lg;
+    color: $token-color-neutral-300;
+    cursor: pointer;
+    padding: $token-space-2;
+    border-radius: $token-radius-base;
+    transition:
+      background-color $token-transition-base,
+      color $token-transition-base;
+
+    &:hover {
+      background: $token-color-neutral-400;
+      color: $token-color-neutral-100;
+    }
+
+    &:focus {
+      outline: 2px solid $token-color-primary;
+      outline-offset: 2px;
+    }
+  }
+
+  &__content {
+    @include drawer-content-styled;
+  }
+  &__footer {
+    @include drawer-footer-styled;
+  }
+}

@@ -1,0 +1,453 @@
+@use 'styled' as *;
+
+// Grid Layout Container
+.grid-layout {
+  @include grid-layout-styled();
+
+  // Variant styles
+  &--default {
+    @include grid-layout-styled('default');
+  }
+
+  &--compact {
+    @include grid-layout-styled('compact');
+  }
+
+  &--comfortable {
+    @include grid-layout-styled('comfortable');
+  }
+
+  // Auto-sizing modifiers
+  &--auto-fit {
+    // Auto-fit behavior is handled by component logic
+    // but we can add any additional styling here
+  }
+
+  &--auto-fill {
+    // Auto-fill behavior is handled by component logic
+    // but we can add any additional styling here
+  }
+}
+
+// Grid Item
+.grid-item {
+  @include grid-item-styled;
+}
+
+// Grid Layout Areas - utility classes for common layouts
+.grid-layout-areas {
+  &--sidebar {
+    grid-template-areas:
+      'sidebar main'
+      'sidebar main';
+    grid-template-columns: 250px 1fr;
+  }
+
+  &--header-sidebar {
+    grid-template-areas:
+      'header header'
+      'sidebar main';
+    grid-template-columns: 250px 1fr;
+    grid-template-rows: auto 1fr;
+  }
+
+  &--full-layout {
+    grid-template-areas:
+      'header header header'
+      'sidebar main aside'
+      'footer footer footer';
+    grid-template-columns: 200px 1fr 200px;
+    grid-template-rows: auto 1fr auto;
+  }
+}
+
+// Column span utilities
+.grid-col-span-1 {
+  grid-column: span 1;
+}
+.grid-col-span-2 {
+  grid-column: span 2;
+}
+.grid-col-span-3 {
+  grid-column: span 3;
+}
+.grid-col-span-4 {
+  grid-column: span 4;
+}
+.grid-col-span-5 {
+  grid-column: span 5;
+}
+.grid-col-span-6 {
+  grid-column: span 6;
+}
+.grid-col-span-7 {
+  grid-column: span 7;
+}
+.grid-col-span-8 {
+  grid-column: span 8;
+}
+.grid-col-span-9 {
+  grid-column: span 9;
+}
+.grid-col-span-10 {
+  grid-column: span 10;
+}
+.grid-col-span-11 {
+  grid-column: span 11;
+}
+.grid-col-span-12 {
+  grid-column: span 12;
+}
+.grid-col-span-full {
+  grid-column: 1 / -1;
+}
+
+// Row span utilities
+.grid-row-span-1 {
+  grid-row: span 1;
+}
+.grid-row-span-2 {
+  grid-row: span 2;
+}
+.grid-row-span-3 {
+  grid-row: span 3;
+}
+.grid-row-span-4 {
+  grid-row: span 4;
+}
+.grid-row-span-5 {
+  grid-row: span 5;
+}
+.grid-row-span-6 {
+  grid-row: span 6;
+}
+.grid-row-span-full {
+  grid-row: 1 / -1;
+}
+
+// Column start/end utilities
+.grid-col-start-1 {
+  grid-column-start: 1;
+}
+.grid-col-start-2 {
+  grid-column-start: 2;
+}
+.grid-col-start-3 {
+  grid-column-start: 3;
+}
+.grid-col-start-4 {
+  grid-column-start: 4;
+}
+.grid-col-start-5 {
+  grid-column-start: 5;
+}
+.grid-col-start-6 {
+  grid-column-start: 6;
+}
+.grid-col-start-auto {
+  grid-column-start: auto;
+}
+
+.grid-col-end-1 {
+  grid-column-end: 1;
+}
+.grid-col-end-2 {
+  grid-column-end: 2;
+}
+.grid-col-end-3 {
+  grid-column-end: 3;
+}
+.grid-col-end-4 {
+  grid-column-end: 4;
+}
+.grid-col-end-5 {
+  grid-column-end: 5;
+}
+.grid-col-end-6 {
+  grid-column-end: 6;
+}
+.grid-col-end-auto {
+  grid-column-end: auto;
+}
+
+// Row start/end utilities
+.grid-row-start-1 {
+  grid-row-start: 1;
+}
+.grid-row-start-2 {
+  grid-row-start: 2;
+}
+.grid-row-start-3 {
+  grid-row-start: 3;
+}
+.grid-row-start-4 {
+  grid-row-start: 4;
+}
+.grid-row-start-5 {
+  grid-row-start: 5;
+}
+.grid-row-start-6 {
+  grid-row-start: 6;
+}
+.grid-row-start-auto {
+  grid-row-start: auto;
+}
+
+.grid-row-end-1 {
+  grid-row-end: 1;
+}
+.grid-row-end-2 {
+  grid-row-end: 2;
+}
+.grid-row-end-3 {
+  grid-row-end: 3;
+}
+.grid-row-end-4 {
+  grid-row-end: 4;
+}
+.grid-row-end-5 {
+  grid-row-end: 5;
+}
+.grid-row-end-6 {
+  grid-row-end: 6;
+}
+.grid-row-end-auto {
+  grid-row-end: auto;
+}
+
+// Responsive utilities for small screens (640px+)
+@media (min-width: 640px) {
+  .sm\:grid-col-span-1 {
+    grid-column: span 1;
+  }
+  .sm\:grid-col-span-2 {
+    grid-column: span 2;
+  }
+  .sm\:grid-col-span-3 {
+    grid-column: span 3;
+  }
+  .sm\:grid-col-span-4 {
+    grid-column: span 4;
+  }
+  .sm\:grid-col-span-5 {
+    grid-column: span 5;
+  }
+  .sm\:grid-col-span-6 {
+    grid-column: span 6;
+  }
+  .sm\:grid-col-span-full {
+    grid-column: 1 / -1;
+  }
+
+  .sm\:grid-row-span-1 {
+    grid-row: span 1;
+  }
+  .sm\:grid-row-span-2 {
+    grid-row: span 2;
+  }
+  .sm\:grid-row-span-3 {
+    grid-row: span 3;
+  }
+  .sm\:grid-row-span-4 {
+    grid-row: span 4;
+  }
+
+  .sm\:grid-col-start-1 {
+    grid-column-start: 1;
+  }
+  .sm\:grid-col-start-2 {
+    grid-column-start: 2;
+  }
+  .sm\:grid-col-start-3 {
+    grid-column-start: 3;
+  }
+  .sm\:grid-col-start-4 {
+    grid-column-start: 4;
+  }
+  .sm\:grid-col-start-auto {
+    grid-column-start: auto;
+  }
+}
+
+// Responsive utilities for medium screens (768px+)
+@media (min-width: 768px) {
+  .md\:grid-col-span-1 {
+    grid-column: span 1;
+  }
+  .md\:grid-col-span-2 {
+    grid-column: span 2;
+  }
+  .md\:grid-col-span-3 {
+    grid-column: span 3;
+  }
+  .md\:grid-col-span-4 {
+    grid-column: span 4;
+  }
+  .md\:grid-col-span-5 {
+    grid-column: span 5;
+  }
+  .md\:grid-col-span-6 {
+    grid-column: span 6;
+  }
+  .md\:grid-col-span-8 {
+    grid-column: span 8;
+  }
+  .md\:grid-col-span-full {
+    grid-column: 1 / -1;
+  }
+
+  .md\:grid-row-span-1 {
+    grid-row: span 1;
+  }
+  .md\:grid-row-span-2 {
+    grid-row: span 2;
+  }
+  .md\:grid-row-span-3 {
+    grid-row: span 3;
+  }
+  .md\:grid-row-span-4 {
+    grid-row: span 4;
+  }
+
+  .md\:grid-col-start-1 {
+    grid-column-start: 1;
+  }
+  .md\:grid-col-start-2 {
+    grid-column-start: 2;
+  }
+  .md\:grid-col-start-3 {
+    grid-column-start: 3;
+  }
+  .md\:grid-col-start-4 {
+    grid-column-start: 4;
+  }
+  .md\:grid-col-start-auto {
+    grid-column-start: auto;
+  }
+}
+
+// Responsive utilities for large screens (1024px+)
+@media (min-width: 1024px) {
+  .lg\:grid-col-span-1 {
+    grid-column: span 1;
+  }
+  .lg\:grid-col-span-2 {
+    grid-column: span 2;
+  }
+  .lg\:grid-col-span-3 {
+    grid-column: span 3;
+  }
+  .lg\:grid-col-span-4 {
+    grid-column: span 4;
+  }
+  .lg\:grid-col-span-5 {
+    grid-column: span 5;
+  }
+  .lg\:grid-col-span-6 {
+    grid-column: span 6;
+  }
+  .lg\:grid-col-span-8 {
+    grid-column: span 8;
+  }
+  .lg\:grid-col-span-10 {
+    grid-column: span 10;
+  }
+  .lg\:grid-col-span-12 {
+    grid-column: span 12;
+  }
+  .lg\:grid-col-span-full {
+    grid-column: 1 / -1;
+  }
+
+  .lg\:grid-row-span-1 {
+    grid-row: span 1;
+  }
+  .lg\:grid-row-span-2 {
+    grid-row: span 2;
+  }
+  .lg\:grid-row-span-3 {
+    grid-row: span 3;
+  }
+  .lg\:grid-row-span-4 {
+    grid-row: span 4;
+  }
+
+  .lg\:grid-col-start-1 {
+    grid-column-start: 1;
+  }
+  .lg\:grid-col-start-2 {
+    grid-column-start: 2;
+  }
+  .lg\:grid-col-start-3 {
+    grid-column-start: 3;
+  }
+  .lg\:grid-col-start-4 {
+    grid-column-start: 4;
+  }
+  .lg\:grid-col-start-auto {
+    grid-column-start: auto;
+  }
+}
+
+// Responsive utilities for extra large screens (1280px+)
+@media (min-width: 1280px) {
+  .xl\:grid-col-span-1 {
+    grid-column: span 1;
+  }
+  .xl\:grid-col-span-2 {
+    grid-column: span 2;
+  }
+  .xl\:grid-col-span-3 {
+    grid-column: span 3;
+  }
+  .xl\:grid-col-span-4 {
+    grid-column: span 4;
+  }
+  .xl\:grid-col-span-5 {
+    grid-column: span 5;
+  }
+  .xl\:grid-col-span-6 {
+    grid-column: span 6;
+  }
+  .xl\:grid-col-span-8 {
+    grid-column: span 8;
+  }
+  .xl\:grid-col-span-10 {
+    grid-column: span 10;
+  }
+  .xl\:grid-col-span-12 {
+    grid-column: span 12;
+  }
+  .xl\:grid-col-span-full {
+    grid-column: 1 / -1;
+  }
+
+  .xl\:grid-row-span-1 {
+    grid-row: span 1;
+  }
+  .xl\:grid-row-span-2 {
+    grid-row: span 2;
+  }
+  .xl\:grid-row-span-3 {
+    grid-row: span 3;
+  }
+  .xl\:grid-row-span-4 {
+    grid-row: span 4;
+  }
+
+  .xl\:grid-col-start-1 {
+    grid-column-start: 1;
+  }
+  .xl\:grid-col-start-2 {
+    grid-column-start: 2;
+  }
+  .xl\:grid-col-start-3 {
+    grid-column-start: 3;
+  }
+  .xl\:grid-col-start-4 {
+    grid-column-start: 4;
+  }
+  .xl\:grid-col-start-auto {
+    grid-column-start: auto;
+  }
+}

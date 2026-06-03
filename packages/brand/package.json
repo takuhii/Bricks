@@ -1,0 +1,36 @@
+{
+  "name": "@bricks/brand",
+  "version": "2.4.2",
+  "description": "Vue 3 component library — themes, data, and assets on top of bricks-core",
+  "license": "MIT",
+  "type": "module",
+  "main": "dist/bricks-brand.cjs.js",
+  "module": "dist/bricks-brand.es.js",
+  "types": "dist/types/index.d.ts",
+  "style": "dist/bricks.css",
+  "exports": {
+    ".": {
+      "types": "./dist/types/index.d.ts",
+      "import": "./dist/bricks-brand.es.js",
+      "require": "./dist/bricks-brand.cjs.js"
+    },
+    "./styles": "./dist/bricks.css",
+    "./types": "./dist/types/types.d.ts",
+    "./data": "./dist/types/data/index.d.ts",
+    "./dist/*": "./dist/*"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "vite build",
+    "lint": "eslint src --ext .ts,.vue",
+    "type:check": "vue-tsc --noEmit"
+  },
+  "peerDependencies": {
+    "vue": "^3.2.0"
+  },
+  "dependencies": {
+    "@bricks/core": "workspace:*"
+  }
+}

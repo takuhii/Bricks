@@ -1,0 +1,39 @@
+@use 'tokens' as *;
+
+html {
+  font-size: 16px;
+}
+
+body {
+  font-family: $token-font-family-body;
+  font-size: $token-font-size-base;
+  color: $token-color-neutral-200;
+  line-height: 1.45;
+  background: $token-color-neutral-600;
+}
+
+h1 {
+  font-size: $token-font-size-5xl;
+  font-weight: $token-font-weight-bold;
+  margin-bottom: 0.5rem;
+} // NOSONAR - 5xl is a valid type-scale key
+h2 {
+  font-size: $token-font-size-4xl;
+  font-weight: $token-font-weight-semibold;
+  margin-bottom: 0.5rem;
+} // NOSONAR - 4xl is a valid type-scale key
+h3 {
+  font-size: $token-font-size-3xl;
+  font-weight: $token-font-weight-semibold;
+  margin-bottom: 0.5rem;
+} // NOSONAR - 3xl is a valid type-scale key
+h4 {
+  font-size: $token-font-size-2xl;
+  font-weight: $token-font-weight-semibold;
+  margin-bottom: 0.4rem;
+} // NOSONAR - 2xl is a valid type-scale key
+
+p {
+  margin-bottom: 1rem;
+  color: $token-color-neutral-300;
+}

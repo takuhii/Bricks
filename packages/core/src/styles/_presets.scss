@@ -1,0 +1,279 @@
+@use 'tokens' as *;
+@forward 'tokens';
+
+// Style Presets - Reusable style combinations
+// Style preset patterns for consistent component theming
+
+// Typography Presets
+@mixin preset-heading-large {
+  font-family: $token-font-family-heading;
+  font-size: $token-font-size-4xl;
+  font-weight: $token-font-weight-bold;
+  line-height: $token-line-height-tight;
+  color: $token-color-neutral-100;
+}
+
+@mixin preset-heading-medium {
+  font-family: $token-font-family-heading;
+  font-size: $token-font-size-2xl;
+  font-weight: $token-font-weight-semibold;
+  line-height: $token-line-height-snug;
+  color: $token-color-neutral-100;
+}
+
+@mixin preset-heading-small {
+  font-family: $token-font-family-heading;
+  font-size: $token-font-size-lg;
+  font-weight: $token-font-weight-semibold;
+  line-height: $token-line-height-normal;
+  color: $token-color-neutral-100;
+}
+
+@mixin preset-body-large {
+  font-family: $token-font-family-body;
+  font-size: $token-font-size-lg;
+  font-weight: $token-font-weight-normal;
+  line-height: $token-line-height-loose;
+  color: $token-color-neutral-200;
+}
+
+@mixin preset-body-medium {
+  font-family: $token-font-family-body;
+  font-size: $token-font-size-base;
+  font-weight: $token-font-weight-normal;
+  line-height: $token-line-height-relaxed;
+  color: $token-color-neutral-200;
+}
+
+@mixin preset-body-small {
+  font-family: $token-font-family-body;
+  font-size: $token-font-size-sm;
+  font-weight: $token-font-weight-normal;
+  line-height: $token-line-height-normal;
+  color: $token-color-neutral-300;
+}
+
+@mixin preset-caption {
+  font-family: $token-font-family-body;
+  font-size: $token-font-size-xs;
+  font-weight: $token-font-weight-normal;
+  line-height: $token-line-height-snug;
+  color: $token-color-neutral-300;
+}
+
+// Interactive Element Presets
+@mixin preset-interactive-base {
+  cursor: pointer;
+  transition: all $token-transition-base;
+  user-select: none;
+
+  &:focus-visible {
+    outline: 2px solid $token-color-primary;
+    outline-offset: 2px;
+  }
+
+  &:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    pointer-events: none;
+  }
+}
+
+@mixin preset-button-primary {
+  @include preset-interactive-base;
+  background: $token-color-primary;
+  color: $token-color-neutral-600;
+  border: 1px solid $token-color-primary;
+
+  &:hover:not(:disabled) {
+    background: $token-color-primary-hover;
+    border-color: $token-color-primary-hover;
+    transform: translateY(-1px);
+  }
+
+  &:active:not(:disabled) {
+    background: $token-color-primary-active;
+    transform: none;
+  }
+}
+
+@mixin preset-button-secondary {
+  @include preset-interactive-base;
+  background: $token-color-neutral-300;
+  color: $token-color-neutral-600;
+  border: 1px solid $token-color-neutral-300;
+
+  &:hover:not(:disabled) {
+    background: $token-color-neutral-200;
+    border-color: $token-color-neutral-200;
+  }
+
+  &:active:not(:disabled) {
+    background: $token-color-neutral-100;
+  }
+}
+
+@mixin preset-button-outline {
+  @include preset-interactive-base;
+  background: transparent;
+  color: $token-color-primary;
+  border: 1px solid $token-color-primary;
+
+  &:hover:not(:disabled) {
+    background: $token-color-primary;
+    color: $token-color-neutral-600;
+  }
+
+  &:active:not(:disabled) {
+    background: $token-color-primary-hover;
+    border-color: $token-color-primary-hover;
+  }
+}
+
+@mixin preset-button-ghost {
+  @include preset-interactive-base;
+  background: transparent;
+  color: $token-color-primary;
+  border: 1px solid transparent;
+
+  &:hover:not(:disabled) {
+    background: $token-color-neutral-500;
+  }
+
+  &:active:not(:disabled) {
+    background: $token-color-neutral-400;
+  }
+}
+
+// Form Element Presets
+@mixin preset-form-field {
+  font-family: $token-font-family-body;
+  font-size: $token-font-size-base;
+  padding: $token-space-3 $token-space-4;
+  border: 1px solid $token-color-neutral-400;
+  border-radius: $token-radius-base;
+  background: $token-color-neutral-600;
+  transition:
+    border-color $token-transition-base,
+    box-shadow $token-transition-base;
+
+  &:focus {
+    outline: none;
+    border-color: $token-color-primary;
+    box-shadow: 0 0 0 3px $token-color-primary-a10;
+  }
+
+  &:disabled {
+    background: $token-color-neutral-500;
+    color: $token-color-neutral-300;
+    cursor: not-allowed;
+  }
+
+  &::placeholder {
+    color: $token-color-neutral-300;
+  }
+}
+
+@mixin preset-form-label {
+  @include preset-body-small;
+  font-weight: $token-font-weight-semibold;
+  color: $token-color-neutral-100;
+  margin-bottom: $token-space-1;
+  display: block;
+}
+
+// Card Presets
+@mixin preset-card-elevated {
+  background: $token-color-neutral-600;
+  border-radius: $token-radius-md;
+  box-shadow: $token-shadow-base;
+  transition: box-shadow $token-transition-base;
+
+  &:hover {
+    box-shadow: $token-shadow-md;
+  }
+}
+
+@mixin preset-card-outlined {
+  background: $token-color-neutral-600;
+  border: 1px solid $token-color-neutral-400;
+  border-radius: $token-radius-md;
+  transition: border-color $token-transition-base;
+
+  &:hover {
+    border-color: $token-color-neutral-300;
+  }
+}
+
+@mixin preset-card-filled {
+  background: $token-color-neutral-500;
+  border: 1px solid transparent;
+  border-radius: $token-radius-md;
+  transition: background-color $token-transition-base;
+
+  &:hover {
+    background: $token-color-neutral-400;
+  }
+}
+
+// Status/Feedback Presets
+@mixin preset-status-info {
+  background: $token-color-primary-light-bg;
+  color: $token-color-primary-hover;
+  border-left: 4px solid $token-color-primary;
+}
+
+@mixin preset-status-success {
+  background: $token-color-success-light-bg;
+  color: $token-color-success-dark;
+  border-left: 4px solid $token-color-success;
+}
+
+@mixin preset-status-warning {
+  background: $token-color-warning-light-bg;
+  color: $token-color-warning-dark;
+  border-left: 4px solid $token-color-warning;
+}
+
+@mixin preset-status-error {
+  background: $token-color-error-light-bg;
+  color: $token-color-error-dark;
+  border-left: 4px solid $token-color-error;
+}
+
+// Layout Presets
+@mixin preset-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 $token-space-4;
+}
+
+@mixin preset-flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@mixin preset-flex-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+@mixin preset-flex-column {
+  display: flex;
+  flex-direction: column;
+}
+
+// Animation Presets
+@mixin preset-transition-fast {
+  transition: all $token-transition-fast;
+}
+
+@mixin preset-transition-medium {
+  transition: all $token-transition-base;
+}
+
+@mixin preset-transition-slow {
+  transition: all $token-transition-slow;
+}

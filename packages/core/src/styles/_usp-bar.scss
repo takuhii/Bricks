@@ -1,0 +1,138 @@
+@use 'tokens' as *;
+
+.usp-bar {
+  width: 100%;
+
+  &__inner {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  &__item {
+    display: flex;
+    align-items: center;
+    gap: $token-space-2;
+    text-decoration: none;
+    color: inherit;
+    flex: 1;
+    justify-content: center;
+    position: relative;
+
+    // Divider between items
+    &:not(:last-child)::after {
+      content: '';
+      position: absolute;
+      right: 0;
+      top: 20%;
+      height: 60%;
+      width: 1px;
+    }
+
+    &--link:hover {
+      opacity: 0.85;
+    }
+
+    &--link:focus-visible {
+      outline: 2px solid currentColor;
+      outline-offset: 2px;
+    }
+  }
+
+  &__icon {
+    flex-shrink: 0;
+  }
+
+  &__text {
+    display: flex;
+    flex-direction: column;
+  }
+
+  &__title {
+    font-family: $token-font-family-body;
+    font-weight: $token-font-weight-bold;
+    line-height: $token-line-height-tight;
+  }
+
+  &__subtitle {
+    font-family: $token-font-family-body;
+    font-weight: $token-font-weight-normal;
+    line-height: $token-line-height-tight;
+  }
+
+  // ===========================================================================
+  // Default variant — blue background, larger
+  // ===========================================================================
+  &--default {
+    background: $token-color-primary;
+    color: $token-color-neutral-600;
+    padding: $token-space-4 $token-space-4;
+
+    .usp-bar__item::after {
+      background: rgba(255, 255, 255, 0.25);
+    }
+
+    .usp-bar__title {
+      font-size: $token-font-size-base;
+    }
+
+    .usp-bar__subtitle {
+      font-size: $token-font-size-xs;
+      opacity: 0.85;
+    }
+  }
+
+  // ===========================================================================
+  // Compact variant — light background, single line
+  // ===========================================================================
+  &--compact {
+    background: $token-color-neutral-500;
+    color: $token-color-primary;
+    padding: $token-space-2 $token-space-4;
+
+    .usp-bar__item::after {
+      background: $token-color-border;
+    }
+
+    .usp-bar__text {
+      flex-direction: row;
+      gap: $token-space-1;
+      align-items: baseline;
+    }
+
+    .usp-bar__title {
+      font-size: $token-font-size-xs;
+      font-weight: $token-font-weight-semibold;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+
+    .usp-bar__subtitle {
+      font-size: $token-font-size-xs;
+      font-weight: $token-font-weight-normal;
+    }
+  }
+
+  // ===========================================================================
+  // Responsive
+  // ===========================================================================
+  @media (max-width: 768px) {
+    &__inner {
+      overflow-x: auto;
+      scrollbar-width: none;
+      justify-content: flex-start;
+
+      &::-webkit-scrollbar {
+        display: none;
+      }
+    }
+
+    &__item {
+      flex: 0 0 auto;
+      white-space: nowrap;
+      padding: 0 $token-space-3;
+    }
+  }
+}

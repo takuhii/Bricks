@@ -1,0 +1,34 @@
+// Font families — driven by CSS custom properties set by WThemeProvider.
+// Fallbacks ensure correct rendering outside a provider.
+$font-heading: var(
+  --font-heading,
+  'Helvetica Neue',
+  Arial,
+  sans-serif
+);
+$font-body: var(--font-body, 'Helvetica Neue', Arial, sans-serif);
+
+// Font weights
+$font-weight-normal: 400;
+$font-weight-medium: 500;
+$font-weight-semibold: 600;
+$font-weight-bold: 700;
+
+// Type scale
+$type-scale: (
+  xs: 12px,
+  sm: 14px,
+  base: 16px,
+  lg: 18px,
+  xl: 20px,
+  '2xl': 24px,
+  '3xl': 28px,
+  '4xl': 34px,
+  '5xl': 44px,
+);
+
+@use 'sass:map';
+
+@function type-size($key) {
+  @return map.get($type-scale, $key);
+}

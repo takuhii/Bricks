@@ -1,0 +1,191 @@
+@use 'tokens' as *;
+
+.homepage-hero {
+  position: relative;
+  width: 100%;
+
+  // Background covers top 75% of the component
+  &::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 75%;
+    background: var(--hero-bg-image, $token-color-primary) no-repeat center /
+      cover;
+    z-index: 0;
+  }
+
+  // Optional content area above the cards
+  &__content {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: $token-space-5 $token-space-4 0;
+    min-height: 80px;
+  }
+
+  // =========================================================================
+  // Desktop grid
+  // =========================================================================
+  &__cards {
+    position: relative;
+    z-index: 1;
+    display: grid;
+    gap: $token-space-3;
+    padding: $token-space-4;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  &--4-col &__cards {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  &--3-col &__cards {
+    grid-template-columns: repeat(3, 1fr);
+    > :nth-child(n + 4) {
+      display: none;
+    }
+  }
+
+  &--2-col &__cards {
+    grid-template-columns: repeat(2, 1fr);
+    > :nth-child(n + 3) {
+      display: none;
+    }
+  }
+
+  @media (max-width: 1024px) {
+    &--4-col &__cards,
+    &--3-col &__cards {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  // =========================================================================
+  // Mobile carousel — hidden on desktop, shown on mobile
+  // =========================================================================
+  &__carousel {
+    display: none;
+  }
+
+  @media (max-width: 768px) {
+    &__content {
+      min-height: 48px;
+      padding: $token-space-4 $token-space-3 0;
+    }
+
+    // Hide grid on mobile
+    &__cards {
+      display: none;
+    }
+
+    // Show carousel on mobile
+    &__carousel {
+      display: block;
+      position: relative;
+      z-index: 1;
+      padding: $token-space-3 0;
+    }
+
+    &__carousel-track {
+      display: flex;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      -webkit-overflow-scrolling: touch;
+      gap: $token-space-3;
+      padding: 0 $token-space-3;
+      scrollbar-width: none;
+      will-change: scroll-position;
+
+      &::-webkit-scrollbar {
+        display: none;
+      }
+
+      > * {
+        flex: 0 0 80%;
+        min-width: 0;
+        scroll-snap-align: start;
+      }
+    }
+
+    &__carousel-nav {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: $token-space-3;
+      padding: $token-space-3 $token-space-3 0;
+    }
+
+    &__carousel-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 36px;
+      height: 36px;
+      border-radius: $token-radius-full;
+      border: 1px solid $token-color-neutral-400;
+      background: $token-color-neutral-600;
+      color: $token-color-neutral-200;
+      cursor: pointer;
+      transition: all $token-transition-base;
+
+      &:hover:not(:disabled) {
+        border-color: $token-color-primary;
+        color: $token-color-primary;
+      }
+
+      &:disabled {
+        opacity: 0.3;
+        cursor: not-allowed;
+      }
+
+      &:focus-visible {
+        outline: 2px solid $token-color-primary;
+        outline-offset: 2px;
+      }
+    }
+
+    &__carousel-dots {
+      display: flex;
+      gap: $token-space-2;
+      align-items: center;
+    }
+
+    &__carousel-dot {
+      width: 8px;
+      height: 8px;
+      border: none;
+      padding: 0;
+      border-radius: $token-radius-full;
+      background: $token-color-neutral-400;
+      cursor: pointer;
+      outline: none;
+      transition: all $token-transition-base;
+
+      &:focus-visible {
+        outline: 2px solid $token-color-primary;
+        outline-offset: 2px;
+      }
+
+      &--active {
+        background: $token-color-primary;
+        width: 24px;
+      }
+
+      &:hover:not(&--active) {
+        background: $token-color-neutral-300;
+      }
+    }
+  }
+
+  @media (max-width: 480px) {
+    .homepage-hero__carousel-track > * {
+      flex: 0 0 88%;
+    }
+  }
+}

@@ -1,0 +1,41 @@
+import type { Meta, StoryObj } from '@storybook/vue3-vite';
+import W{{pascalCase name}} from './W{{pascalCase name}}.vue';
+
+const meta: Meta<typeof W{{pascalCase name}}> = {
+  title: 'Components/{{pascalCase name}}',
+  component: W{{pascalCase name}},
+  tags: ['autodocs'],
+  parameters: {
+    docs: {
+      description: {
+        component: 'TODO: Add component description.',
+      },
+    },
+  },
+  argTypes: {
+    variant: {
+      control: 'select',
+      options: ['default'],
+    },
+  },
+};
+
+export default meta;
+type Story = StoryObj<typeof W{{pascalCase name}}>;
+
+export const Default: Story = {
+  render: (args) => ({
+    components: { W{{pascalCase name}} },
+    setup() {
+      return { args };
+    },
+    template: `
+      <W{{pascalCase name}} v-bind="args">
+        Default content
+      </W{{pascalCase name}}>
+    `,
+  }),
+  args: {
+    variant: 'default',
+  },
+};

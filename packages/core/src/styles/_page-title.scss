@@ -1,0 +1,26 @@
+@use 'tokens' as *;
+
+.page-title {
+  margin: 0;
+  font-family: $token-font-family-heading;
+  font-weight: $token-font-weight-bold;
+  line-height: $token-line-height-tight;
+  color: $token-color-neutral-100;
+
+  // Variants
+  &--default {
+    color: $token-color-neutral-100;
+  }
+
+  &--display {
+    font-weight: $token-font-weight-bold;
+    color: $token-color-primary;
+  }
+
+  &--section {
+    font-weight: $token-font-weight-semibold;
+    color: $token-color-neutral-200;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+}

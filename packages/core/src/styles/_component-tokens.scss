@@ -1,0 +1,140 @@
+@use 'tokens' as *;
+
+// Component-level tokens and utility functions
+// These tokens compose the base tokens from @bricks/tokens into
+// component-specific values. They are NOT auto-generated — edit freely.
+
+// =============================================================================
+// COMPONENT TOKENS
+// =============================================================================
+
+// Button Tokens
+$token-button-padding-sm: $token-space-2 $token-space-3;
+$token-button-padding-md: $token-space-3 $token-space-4;
+$token-button-padding-lg: $token-space-4 $token-space-6;
+
+$token-button-font-size-sm: $token-font-size-sm;
+$token-button-font-size-md: $token-font-size-base;
+$token-button-font-size-lg: $token-font-size-lg;
+
+$token-button-radius: $token-radius-base;
+$token-button-transition: $token-transition-base;
+
+// Form Tokens
+$token-form-field-padding: $token-space-3 $token-space-4;
+$token-form-field-radius: $token-radius-base;
+$token-form-field-border: 1px solid $token-color-neutral-400;
+$token-form-field-focus-shadow: 0 0 0 3px $token-color-primary-a10;
+
+// Card Tokens
+$token-card-padding: $token-space-4;
+$token-card-radius: $token-radius-lg;
+$token-card-shadow: $token-shadow-base;
+$token-card-shadow-hover: $token-shadow-md;
+
+// Banner Tokens
+$token-banner-padding: $token-space-4;
+$token-banner-radius: $token-radius-base;
+$token-banner-border-width: 4px;
+
+// =============================================================================
+// UTILITY FUNCTIONS
+// =============================================================================
+
+@function token($category, $name) {
+  @if $category == 'color' {
+    @if $name == 'primary' {
+      @return $token-color-primary;
+    }
+    @if $name == 'success' {
+      @return $token-color-success;
+    }
+    @if $name == 'warning' {
+      @return $token-color-warning;
+    }
+    @if $name == 'error' {
+      @return $token-color-error;
+    }
+    @if $name == 'neutral-100' {
+      @return $token-color-neutral-100;
+    }
+    @if $name == 'neutral-200' {
+      @return $token-color-neutral-200;
+    }
+    @if $name == 'neutral-300' {
+      @return $token-color-neutral-300;
+    }
+    @if $name == 'neutral-400' {
+      @return $token-color-neutral-400;
+    }
+    @if $name == 'neutral-500' {
+      @return $token-color-neutral-500;
+    }
+    @if $name == 'neutral-600' {
+      @return $token-color-neutral-600;
+    }
+  }
+
+  @if $category == 'space' {
+    @if $name == '0' {
+      @return $token-space-0;
+    }
+    @if $name == '1' {
+      @return $token-space-1;
+    }
+    @if $name == '2' {
+      @return $token-space-2;
+    }
+    @if $name == '3' {
+      @return $token-space-3;
+    }
+    @if $name == '4' {
+      @return $token-space-4;
+    }
+    @if $name == '5' {
+      @return $token-space-5;
+    }
+    @if $name == '6' {
+      @return $token-space-6;
+    }
+    @if $name == '7' {
+      @return $token-space-7;
+    }
+    @if $name == '8' {
+      @return $token-space-8;
+    }
+  }
+
+  @if $category == 'font-size' {
+    @if $name == 'xs' {
+      @return $token-font-size-xs;
+    }
+    @if $name == 'sm' {
+      @return $token-font-size-sm;
+    }
+    @if $name == 'base' {
+      @return $token-font-size-base;
+    }
+    @if $name == 'lg' {
+      @return $token-font-size-lg;
+    }
+    @if $name == 'xl' {
+      @return $token-font-size-xl;
+    }
+    @if $name == '2xl' {
+      @return $token-font-size-2xl;
+    }
+    @if $name == '3xl' {
+      @return $token-font-size-3xl;
+    }
+    @if $name == '4xl' {
+      @return $token-font-size-4xl;
+    }
+    @if $name == '5xl' {
+      @return $token-font-size-5xl;
+    }
+  }
+
+  @warn "Unknown token: #{$category}.#{$name}";
+  @return null;
+}

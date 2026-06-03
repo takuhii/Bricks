@@ -1,0 +1,44 @@
+{
+  "z": {
+    "overlay": {
+      "$value": "999",
+      "$type": "number",
+      "$description": "Overlay z-index"
+    },
+    "dropdown": {
+      "$value": "1000",
+      "$type": "number",
+      "$description": "Dropdown z-index"
+    },
+    "modal": {
+      "$value": "1000",
+      "$type": "number",
+      "$description": "Modal z-index"
+    },
+    "tooltip": {
+      "$value": "1001",
+      "$type": "number",
+      "$description": "Tooltip z-index"
+    },
+    "sticky": {
+      "$value": "1020",
+      "$type": "number",
+      "$description": "Sticky element z-index"
+    },
+    "fixed": {
+      "$value": "1030",
+      "$type": "number",
+      "$description": "Fixed element z-index"
+    },
+    "modal-backdrop": {
+      "$value": "1040",
+      "$type": "number",
+      "$description": "Modal backdrop z-index"
+    },
+    "popover": {
+      "$value": "1060",
+      "$type": "number",
+      "$description": "Popover z-index"
+    }
+  }
+}

@@ -1,0 +1,110 @@
+@use 'styled' as *;
+
+.checkbox {
+  @include checkbox-styled();
+
+  &--disabled {
+    @include checkbox-styled('disabled');
+  }
+
+  &--invalid {
+    .checkbox__box {
+      border-color: $token-color-error;
+    }
+
+    .checkbox__label {
+      color: $token-color-error;
+    }
+
+    &.checkbox__input:checked + .checkbox__box {
+      background: $token-color-error;
+      border-color: $token-color-error;
+    }
+  }
+
+  &__input {
+    position: absolute;
+    opacity: 0;
+    width: 0;
+    height: 0;
+    margin: 0;
+    padding: 0;
+
+    &:focus + .checkbox__box {
+      outline: 2px solid $token-color-primary;
+      outline-offset: 2px;
+    }
+
+    &:checked + .checkbox__box {
+      background: $token-color-primary;
+      border-color: $token-color-primary;
+    }
+  }
+
+  &__box {
+    .checkbox:hover:not(.checkbox--disabled) & {
+      border-color: $token-color-primary;
+    }
+
+    .checkbox--indeterminate & {
+      background: $token-color-primary;
+      border-color: $token-color-primary;
+    }
+  }
+
+  &__indicator {
+    display: block;
+    transition: all $token-transition-fast;
+
+    &--indeterminate {
+      width: 60%;
+      height: 2px;
+      border-radius: 1px;
+      background: $token-color-neutral-600;
+    }
+  }
+
+  &__label {
+    color: $token-color-neutral-100;
+    user-select: none;
+
+    .checkbox--disabled & {
+      color: $token-color-neutral-300;
+    }
+  }
+
+  // --- Sizes ---
+  &--small {
+    font-size: $token-font-size-sm;
+    gap: $token-space-2;
+
+    .checkbox__box {
+      width: 16px;
+      height: 16px;
+    }
+  }
+
+  &--medium {
+    font-size: $token-font-size-base;
+
+    .checkbox__box {
+      width: 20px;
+      height: 20px;
+    }
+  }
+
+  &--large {
+    font-size: $token-font-size-lg;
+    gap: $token-space-3;
+
+    .checkbox__box {
+      width: 24px;
+      height: 24px;
+    }
+  }
+
+  // --- Label position ---
+  &--label-start {
+    flex-direction: row-reverse;
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "extends": ["config:recommended"],
+  "packageRules": [
+    {
+      "matchPackagePatterns": ["^@bricks/"],
+      "enabled": false
+    },
+    {
+      "matchUpdateTypes": ["patch"],
+      "automerge": true
+    },
+    {
+      "matchPackagePatterns": ["^@storybook/"],
+      "groupName": "storybook"
+    },
+    {
+      "matchPackagePatterns": ["^@vitest/", "^vitest$"],
+      "groupName": "vitest"
+    },
+    {
+      "matchPackagePatterns": ["^@typescript-eslint/", "^eslint"],
+      "groupName": "eslint"
+    },
+    {
+      "matchPackagePatterns": ["^vite$", "^@vitejs/"],
+      "groupName": "vite"
+    },
+    {
+      "matchPackagePatterns": ["^playwright$", "^@playwright/"],
+      "groupName": "playwright"
+    },
+    {
+      "matchPackagePatterns": ["^vue$", "^@vue/", "^vue-"],
+      "groupName": "vue"
+    }
+  ],
+  "schedule": ["before 9am on Monday"],
+  "labels": ["dependencies"],
+  "prConcurrentLimit": 5
+}

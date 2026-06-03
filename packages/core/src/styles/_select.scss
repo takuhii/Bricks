@@ -1,0 +1,141 @@
+@use 'styled' as *;
+
+.w-select {
+  position: relative;
+  display: inline-block;
+  width: 100%;
+
+  &__button {
+    @include form-field-styled();
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    color: $token-color-gray-700;
+    font-size: $token-font-size-sm;
+    line-height: $token-line-height-relaxed;
+    cursor: pointer;
+
+    &:hover:not(:disabled) {
+      border-color: $token-color-gray-400;
+    }
+
+    &:disabled {
+      background-color: $token-color-gray-50;
+      border-color: $token-color-gray-200;
+      color: $token-color-gray-400;
+      cursor: not-allowed;
+    }
+
+    &--small {
+      padding: $token-space-2 $token-space-3;
+      font-size: $token-font-size-xs;
+    }
+
+    &--large {
+      padding: $token-space-4 $token-space-5;
+      font-size: $token-font-size-base;
+    }
+
+    &--invalid {
+      @include form-field-styled('invalid');
+    }
+    &--valid {
+      @include form-field-styled('success');
+    }
+
+    &--open {
+      border-color: $token-color-primary;
+      box-shadow: 0 0 0 3px $token-color-primary-a10;
+    }
+  }
+
+  &__value {
+    flex: 1;
+    text-align: left;
+    color: inherit;
+
+    .w-select__button:disabled & {
+      color: $token-color-gray-400;
+    }
+  }
+
+  &__icon {
+    width: 1rem;
+    height: 1rem;
+    margin-left: $token-space-2;
+    transition: transform $token-transition-base;
+    color: $token-color-text-muted;
+
+    .w-select__button--open & {
+      transform: rotate(180deg);
+    }
+    .w-select__button:disabled & {
+      color: $token-color-gray-400;
+    }
+  }
+
+  &__panel {
+    background-color: $token-color-neutral-600;
+    border: 1px solid $token-color-border;
+    border-radius: $token-radius-sm;
+    box-shadow: $token-shadow-lg;
+    max-height: 200px;
+    overflow-y: auto;
+
+    &--small {
+      max-height: 150px;
+    }
+    &--large {
+      max-height: 250px;
+    }
+  }
+
+  &__option {
+    padding: $token-space-3 $token-space-4;
+    cursor: pointer;
+    color: $token-color-gray-700;
+    font-size: $token-font-size-sm;
+    line-height: $token-line-height-relaxed;
+    transition: background-color $token-transition-base;
+
+    &:hover:not(&--disabled) {
+      background-color: $token-color-gray-100;
+    }
+    &--highlighted {
+      background-color: $token-color-gray-100;
+    }
+
+    &--selected {
+      background-color: $token-color-primary-light;
+      color: $token-color-primary;
+      font-weight: $token-font-weight-medium;
+    }
+
+    &--disabled {
+      color: $token-color-gray-400;
+      cursor: not-allowed;
+      &:hover {
+        background-color: transparent;
+      }
+    }
+  }
+
+  &--small {
+    .w-select__option {
+      padding: $token-space-2 $token-space-3;
+      font-size: $token-font-size-xs;
+    }
+  }
+
+  &--large {
+    .w-select__option {
+      padding: $token-space-4 $token-space-5;
+      font-size: $token-font-size-base;
+    }
+  }
+
+  &--disabled {
+    pointer-events: none;
+  }
+}

@@ -1,0 +1,159 @@
+@use 'tokens' as *;
+
+.w-tabs {
+  display: flex;
+  flex-direction: column;
+  font-family: $token-font-family-body;
+  width: 100%;
+
+  &--vertical {
+    flex-direction: row;
+  }
+
+  // Tab bar
+  &__bar {
+    position: relative;
+    display: flex;
+    border-bottom: 1px solid $token-color-neutral-400;
+    overflow-x: auto;
+
+    .w-tabs--vertical & {
+      flex-direction: column;
+      border-bottom: none;
+      border-right: 1px solid $token-color-neutral-400;
+      overflow-x: visible;
+      overflow-y: auto;
+    }
+  }
+
+  // Distribution
+  &--start .w-tabs__bar {
+    justify-content: flex-start;
+  }
+  &--grow .w-tabs__tab {
+    flex: 1 1 auto;
+  }
+  &--equal .w-tabs__tab {
+    flex: 1 1 0%;
+    text-align: center;
+  }
+
+  // Individual tab button
+  &__tab {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: none;
+    border: none;
+    color: $token-color-neutral-300;
+    font-family: $token-font-family-body;
+    font-weight: $token-font-weight-semibold;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: color $token-transition-base;
+    flex-shrink: 0;
+
+    &:hover:not(:disabled) {
+      color: $token-color-primary;
+    }
+
+    &:focus-visible {
+      outline: 2px solid $token-color-primary;
+      outline-offset: -2px;
+      border-radius: $token-radius-sm;
+    }
+
+    &--active {
+      color: $token-color-primary;
+    }
+    &--disabled {
+      color: $token-color-neutral-400;
+      cursor: not-allowed;
+    }
+  }
+
+  // Animated selection indicator
+  &__indicator {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    height: 2px;
+    background: $token-color-primary;
+    transition:
+      transform $token-transition-base,
+      width $token-transition-base,
+      height $token-transition-base;
+    border-radius: 1px;
+    pointer-events: none;
+
+    .w-tabs--vertical & {
+      bottom: auto;
+      right: 0;
+      left: auto;
+      width: 2px;
+      height: 0;
+    }
+  }
+
+  // Panels
+  &__panels {
+    flex: 1;
+  }
+
+  &__panel {
+    &:focus-visible {
+      outline: 2px solid $token-color-primary;
+      outline-offset: 2px;
+      border-radius: $token-radius-sm;
+    }
+  }
+
+  // Size: small
+  &--small {
+    .w-tabs__tab {
+      padding: $token-space-2 $token-space-3;
+      font-size: $token-font-size-sm;
+    }
+    .w-tabs__panel {
+      padding: $token-space-3;
+      .w-tabs--vertical & {
+        padding: 0 $token-space-3;
+      }
+    }
+  }
+
+  // Size: medium
+  &--medium {
+    .w-tabs__tab {
+      padding: $token-space-3 $token-space-4;
+      font-size: $token-font-size-base;
+    }
+    .w-tabs__panel {
+      padding: $token-space-4;
+      .w-tabs--vertical & {
+        padding: 0 $token-space-4;
+      }
+    }
+  }
+
+  // Size: large
+  &--large {
+    .w-tabs__tab {
+      padding: $token-space-4 $token-space-5;
+      font-size: $token-font-size-lg;
+    }
+    .w-tabs__panel {
+      padding: $token-space-5;
+      .w-tabs--vertical & {
+        padding: 0 $token-space-5;
+      }
+    }
+  }
+
+  // Override flex-shrink for grow/equal
+  &--grow .w-tabs__tab,
+  &--equal .w-tabs__tab {
+    flex-shrink: 1;
+  }
+}

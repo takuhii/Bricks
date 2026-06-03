@@ -1,0 +1,280 @@
+{
+  "color": {
+    "primary": {
+      "$value": "#004e9b",
+      "$type": "color",
+      "$description": "Main brand color",
+      "$extensions": {
+        "brand-swappable": true,
+        "css-var": "--brand-primary"
+      }
+    },
+    "primary-hover": {
+      "$value": "#003c7a",
+      "$type": "color",
+      "$description": "Brand color hover state",
+      "$extensions": {
+        "brand-swappable": true,
+        "css-var": "--brand-primary-dark"
+      }
+    },
+    "primary-active": {
+      "$value": "#002c5c",
+      "$type": "color",
+      "$description": "Brand color active state",
+      "$extensions": {
+        "brand-swappable": true,
+        "css-var": "--brand-primary-active"
+      }
+    },
+    "primary-light": {
+      "$value": "#336fbf",
+      "$type": "color",
+      "$description": "Brand color light variant",
+      "$extensions": {
+        "brand-swappable": true,
+        "css-var": "--brand-primary-light"
+      }
+    },
+    "primary-light-bg": {
+      "$value": "#dce8f5",
+      "$type": "color",
+      "$description": "Brand color light background",
+      "$extensions": {
+        "brand-swappable": true,
+        "css-var": "--brand-primary-light-bg"
+      }
+    },
+    "primary-a08": {
+      "$value": "rgba(0, 78, 155, 0.08)",
+      "$type": "color",
+      "$description": "Brand color 8% alpha",
+      "$extensions": {
+        "brand-swappable": true,
+        "css-var": "--brand-primary-a08"
+      }
+    },
+    "primary-a10": {
+      "$value": "rgba(0, 78, 155, 0.1)",
+      "$type": "color",
+      "$description": "Brand color 10% alpha",
+      "$extensions": {
+        "brand-swappable": true,
+        "css-var": "--brand-primary-a10"
+      }
+    },
+    "primary-a15": {
+      "$value": "rgba(0, 78, 155, 0.15)",
+      "$type": "color",
+      "$description": "Brand color 15% alpha",
+      "$extensions": {
+        "brand-swappable": true,
+        "css-var": "--brand-primary-a15"
+      }
+    },
+    "info": {
+      "$value": "#004e9b",
+      "$type": "color",
+      "$description": "Info color (matches brand primary)",
+      "$extensions": {
+        "brand-swappable": true,
+        "css-var": "--brand-primary"
+      }
+    },
+    "success": {
+      "$value": "#00a651",
+      "$type": "color",
+      "$description": "Success / green accent"
+    },
+    "success-light-bg": {
+      "$value": "#8dffc4",
+      "$type": "color",
+      "$description": "Success light background"
+    },
+    "success-dark": {
+      "$value": "#000d06",
+      "$type": "color",
+      "$description": "Success dark variant"
+    },
+    "success-a10": {
+      "$value": "rgba(0, 166, 81, 0.1)",
+      "$type": "color",
+      "$description": "Success 10% alpha"
+    },
+    "success-a15": {
+      "$value": "rgba(0, 166, 81, 0.15)",
+      "$type": "color",
+      "$description": "Success 15% alpha"
+    },
+    "warning": {
+      "$value": "#ffcc00",
+      "$type": "color",
+      "$description": "Warning / yellow accent"
+    },
+    "warning-light-bg": {
+      "$value": "#fff0b3",
+      "$type": "color",
+      "$description": "Warning light background"
+    },
+    "warning-icon": {
+      "$value": "#b38f00",
+      "$type": "color",
+      "$description": "Warning icon color"
+    },
+    "warning-dark": {
+      "$value": "#332900",
+      "$type": "color",
+      "$description": "Warning dark variant"
+    },
+    "error": {
+      "$value": "#d62828",
+      "$type": "color",
+      "$description": "Error / red accent"
+    },
+    "error-light-bg": {
+      "$value": "#f7d3d3",
+      "$type": "color",
+      "$description": "Error light background"
+    },
+    "error-hover": {
+      "$value": "#b42222",
+      "$type": "color",
+      "$description": "Error hover state"
+    },
+    "error-dark-10": {
+      "$value": "#ab2020",
+      "$type": "color",
+      "$description": "Error darken 10%"
+    },
+    "error-active": {
+      "$value": "#911b1b",
+      "$type": "color",
+      "$description": "Error active state"
+    },
+    "error-dark": {
+      "$value": "#801818",
+      "$type": "color",
+      "$description": "Error dark variant"
+    },
+    "error-a10": {
+      "$value": "rgba(214, 40, 40, 0.1)",
+      "$type": "color",
+      "$description": "Error 10% alpha"
+    },
+    "error-a15": {
+      "$value": "rgba(214, 40, 40, 0.15)",
+      "$type": "color",
+      "$description": "Error 15% alpha"
+    },
+    "accent-orange": {
+      "$value": "#ff7f00",
+      "$type": "color",
+      "$description": "Orange accent"
+    },
+    "neutral-100": {
+      "$value": "#0c0f17",
+      "$type": "color",
+      "$description": "Neutral black"
+    },
+    "neutral-200": {
+      "$value": "#2a2d33",
+      "$type": "color",
+      "$description": "Neutral dark"
+    },
+    "neutral-300": {
+      "$value": "#6b7280",
+      "$type": "color",
+      "$description": "Neutral mid"
+    },
+    "neutral-400": {
+      "$value": "#d9dbe0",
+      "$type": "color",
+      "$description": "Neutral light"
+    },
+    "neutral-500": {
+      "$value": "#f5f6f7",
+      "$type": "color",
+      "$description": "Neutral lighter"
+    },
+    "neutral-600": {
+      "$value": "#ffffff",
+      "$type": "color",
+      "$description": "White"
+    },
+    "gray-50": {
+      "$value": "#f9fafb",
+      "$type": "color",
+      "$description": "Gray 50"
+    },
+    "gray-100": {
+      "$value": "#f3f4f6",
+      "$type": "color",
+      "$description": "Gray 100"
+    },
+    "gray-200": {
+      "$value": "#e5e7eb",
+      "$type": "color",
+      "$description": "Gray 200"
+    },
+    "gray-300": {
+      "$value": "#d1d5db",
+      "$type": "color",
+      "$description": "Gray 300"
+    },
+    "gray-400": {
+      "$value": "#9ca3af",
+      "$type": "color",
+      "$description": "Gray 400"
+    },
+    "gray-500": {
+      "$value": "#6b7280",
+      "$type": "color",
+      "$description": "Gray 500"
+    },
+    "gray-600": {
+      "$value": "#4b5563",
+      "$type": "color",
+      "$description": "Gray 600"
+    },
+    "gray-700": {
+      "$value": "#374151",
+      "$type": "color",
+      "$description": "Gray 700"
+    },
+    "gray-800": {
+      "$value": "#1f2937",
+      "$type": "color",
+      "$description": "Gray 800"
+    },
+    "gray-900": {
+      "$value": "#111827",
+      "$type": "color",
+      "$description": "Gray 900"
+    },
+    "border": {
+      "$value": "#e5e7eb",
+      "$type": "color",
+      "$description": "Default border color"
+    },
+    "border-light": {
+      "$value": "#f3f4f6",
+      "$type": "color",
+      "$description": "Light border color"
+    },
+    "text": {
+      "$value": "#374151",
+      "$type": "color",
+      "$description": "Default text color"
+    },
+    "text-muted": {
+      "$value": "#6b7280",
+      "$type": "color",
+      "$description": "Muted text color"
+    },
+    "overlay": {
+      "$value": "rgba(0, 0, 0, 0.5)",
+      "$type": "color",
+      "$description": "Background overlay"
+    }
+  }
+}

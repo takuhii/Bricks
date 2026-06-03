@@ -1,0 +1,205 @@
+@use 'tokens' as *;
+
+// =============================================================================
+// Content Strip — the outer section
+// =============================================================================
+.content-strip {
+  width: 100%;
+  padding: $token-space-5 0;
+
+  &__inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 $token-space-4;
+  }
+
+  &__grid {
+    display: grid;
+    gap: $token-space-4;
+  }
+
+  &__title {
+    font-family: $token-font-family-heading;
+    font-size: $token-font-size-xl;
+    font-weight: $token-font-weight-bold;
+    color: $token-color-neutral-100;
+    margin: 0 0 $token-space-4;
+  }
+
+  // Column variants
+  &--1-col &__grid {
+    grid-template-columns: 1fr;
+  }
+  &--2-col &__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  &--3-col &__grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  &--4-col &__grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  // CTA area below the grid
+  &__cta {
+    margin-top: $token-space-4;
+    text-align: center;
+  }
+
+  // Responsive
+  @media (max-width: 1024px) {
+    &--4-col &__grid,
+    &--3-col &__grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  @media (max-width: 640px) {
+    &__grid {
+      grid-template-columns: 1fr;
+    }
+
+    padding: $token-space-4 0;
+  }
+}
+
+// =============================================================================
+// Content Panel — individual items
+// =============================================================================
+.content-panel {
+  display: flex;
+  flex-direction: column;
+  border-radius: $token-radius-md;
+  overflow: hidden;
+  text-decoration: none;
+  color: inherit;
+  transition:
+    box-shadow $token-transition-base,
+    transform $token-transition-base;
+  position: relative;
+
+  &--clickable {
+    cursor: pointer;
+
+    &:hover {
+      box-shadow: $token-shadow-lg;
+      transform: translateY(-2px);
+    }
+
+    &:focus-visible {
+      outline: 2px solid $token-color-primary;
+      outline-offset: 2px;
+    }
+  }
+
+  // Variant backgrounds
+  &--default {
+    background: $token-color-neutral-600;
+    border: 1px solid $token-color-border;
+  }
+
+  &--primary {
+    background: $token-color-primary;
+    color: $token-color-neutral-600;
+
+    .content-panel__eyebrow,
+    .content-panel__subtitle {
+      color: rgba(255, 255, 255, 0.8);
+    }
+  }
+
+  &--dark {
+    background: $token-color-neutral-100;
+    color: $token-color-neutral-600;
+
+    .content-panel__eyebrow,
+    .content-panel__subtitle {
+      color: $token-color-neutral-400;
+    }
+  }
+
+  &--light {
+    background: $token-color-neutral-500;
+    color: $token-color-neutral-200;
+  }
+
+  // Badge (corner label like "Ends 20th April")
+  &__badge {
+    position: absolute;
+    top: $token-space-2;
+    right: $token-space-2;
+    z-index: 1;
+    background: $token-color-neutral-600;
+    color: $token-color-neutral-200;
+    font-size: $token-font-size-xs;
+    font-weight: $token-font-weight-semibold;
+    padding: $token-space-1 $token-space-2;
+    border-radius: $token-radius-sm;
+    box-shadow: $token-shadow-sm;
+  }
+
+  // Image area
+  &__image-wrap {
+    position: relative;
+    overflow: hidden;
+  }
+
+  &__image {
+    width: 100%;
+    display: block;
+    object-fit: cover;
+  }
+
+  &__overlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0, 0, 0, 0.4);
+    color: $token-color-neutral-600;
+    text-align: center;
+    padding: $token-space-3;
+  }
+
+  // Body content
+  &__body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: $token-space-4;
+    gap: $token-space-1;
+    flex: 1;
+  }
+
+  &__eyebrow {
+    font-family: $token-font-family-body;
+    font-size: $token-font-size-xs;
+    font-weight: $token-font-weight-semibold;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: $token-color-neutral-300;
+  }
+
+  &__title {
+    font-family: $token-font-family-heading;
+    font-size: $token-font-size-xl;
+    font-weight: $token-font-weight-bold;
+    line-height: $token-line-height-tight;
+  }
+
+  &__content {
+    font-family: $token-font-family-body;
+    font-size: $token-font-size-sm;
+    line-height: $token-line-height-relaxed;
+  }
+
+  &__subtitle {
+    font-family: $token-font-family-body;
+    font-size: $token-font-size-xs;
+    color: $token-color-neutral-300;
+    margin-top: auto;
+  }
+}

@@ -1,0 +1,101 @@
+@use 'tokens' as *;
+
+.logo {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+  line-height: 1;
+  flex-shrink: 0;
+
+  &:focus-visible {
+    outline: 2px solid $token-color-primary;
+    outline-offset: 2px;
+  }
+
+  // Size variants
+  &--small &__svg,
+  &--small > svg {
+    height: 24px;
+    width: auto;
+  }
+
+  &--medium &__svg,
+  &--medium > svg {
+    height: 36px;
+    width: auto;
+  }
+
+  &--large &__svg,
+  &--large > svg {
+    height: 48px;
+    width: auto;
+  }
+
+  &--xlarge &__svg,
+  &--xlarge > svg {
+    height: 60px;
+    width: auto;
+  }
+
+  &--xxlarge &__svg,
+  &--xxlarge > svg {
+    height: 72px;
+    width: auto;
+  }
+
+  // Default — brand blue shield, white text, white outer
+  &--default {
+    .logo__shield-outer {
+      fill: $token-color-neutral-600;
+    }
+    .logo__shield-inner {
+      fill: $token-color-primary;
+    }
+    .logo__wordmark {
+      fill: $token-color-neutral-600;
+    }
+  }
+
+  // Light — for use on dark/coloured backgrounds
+  &--light {
+    .logo__shield-outer {
+      fill: $token-color-neutral-600;
+    }
+    .logo__shield-inner {
+      fill: $token-color-neutral-600;
+    }
+    .logo__wordmark {
+      fill: $token-color-primary;
+    }
+  }
+
+  // Dark — dark shield, white text
+  &--dark {
+    .logo__shield-outer {
+      fill: $token-color-neutral-200;
+    }
+    .logo__shield-inner {
+      fill: $token-color-neutral-100;
+    }
+    .logo__wordmark {
+      fill: $token-color-neutral-600;
+    }
+  }
+
+  // Inverse — all white, for dark backgrounds
+  &--inverse {
+    .logo__shield-outer {
+      fill: $token-color-neutral-600;
+    }
+    .logo__shield-inner {
+      fill: $token-color-neutral-600;
+    }
+    .logo__wordmark {
+      fill: $token-color-neutral-100;
+    }
+
+    &:hover {
+      opacity: 0.9;
+    }
+  }
+}

@@ -1,0 +1,97 @@
+@use 'styled' as *;
+
+.card {
+  @include card-styled();
+
+  // Variant styles
+  &--elevated {
+    @include card-styled('elevated');
+  }
+  &--outlined {
+    @include card-styled('outlined');
+  }
+  &--filled {
+    @include card-styled('filled');
+  }
+
+  // Interactive state
+  &--interactive {
+    cursor: pointer;
+
+    &:focus {
+      outline: 2px solid $token-color-primary;
+      outline-offset: 2px;
+    }
+
+    &:active {
+      transform: translateY(1px);
+    }
+  }
+
+  &__media {
+    flex-shrink: 0;
+
+    img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+  }
+
+  &__content {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: $token-space-4;
+  }
+
+  &__header {
+    margin-bottom: $token-space-3;
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+      margin: 0;
+      @include preset-heading-small;
+    }
+  }
+
+  &__body {
+    flex: 1;
+    @include preset-body-medium;
+
+    p {
+      margin: 0 0 $token-space-4 0;
+
+      &:last-child {
+        margin-bottom: 0;
+      }
+    }
+  }
+
+  &__actions {
+    margin-top: $token-space-4;
+    display: flex;
+    gap: $token-space-2;
+    flex-wrap: wrap;
+  }
+
+  // Legacy support
+  &__title {
+    @include preset-heading-small;
+    margin-bottom: $token-space-2;
+  }
+
+  &__price {
+    font-weight: $token-font-weight-bold;
+    color: $token-color-primary;
+  }
+
+  &--featured {
+    border-color: $token-color-primary-light;
+    box-shadow: 0 6px 18px rgba(0, 78, 155, 0.06);
+  }
+}

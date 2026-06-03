@@ -1,0 +1,167 @@
+@use 'tokens' as *;
+
+.carousel {
+  width: 100%;
+  position: relative;
+
+  &__title {
+    font-family: $token-font-family-heading;
+    font-size: $token-font-size-xl;
+    font-weight: $token-font-weight-bold;
+    color: $token-color-neutral-100;
+    margin: 0 0 $token-space-4;
+    padding: 0 $token-space-4;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  // Viewport wraps track + arrows
+  &__viewport {
+    position: relative;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 $token-space-4;
+  }
+
+  // Track — horizontal scroll
+  &__track {
+    display: flex;
+    gap: $token-space-4;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    padding-bottom: $token-space-2;
+    will-change: scroll-position;
+
+    &::-webkit-scrollbar {
+      display: none;
+    }
+
+    // Per-view sizing
+    > * {
+      scroll-snap-align: start;
+      flex-shrink: 0;
+    }
+
+    &--1-view > * {
+      flex: 0 0 100%;
+    }
+    &--2-view > * {
+      flex: 0 0 calc(50% - #{$token-space-4} / 2);
+    }
+    &--3-view > * {
+      flex: 0 0 calc(33.333% - #{$token-space-4} * 2 / 3);
+    }
+    &--4-view > * {
+      flex: 0 0 calc(25% - #{$token-space-4} * 3 / 4);
+    }
+  }
+
+  // Arrows
+  &__arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: $token-radius-full;
+    border: 1px solid $token-color-neutral-400;
+    background: $token-color-neutral-600;
+    color: $token-color-neutral-200;
+    cursor: pointer;
+    box-shadow: $token-shadow-md;
+    transition: all $token-transition-base;
+
+    &:hover:not(:disabled) {
+      border-color: $token-color-primary;
+      color: $token-color-primary;
+      box-shadow: $token-shadow-lg;
+    }
+
+    &:disabled {
+      opacity: 0.3;
+      cursor: not-allowed;
+    }
+
+    &:focus-visible {
+      outline: 2px solid $token-color-primary;
+      outline-offset: 2px;
+    }
+
+    &--prev {
+      left: 0;
+    }
+
+    &--next {
+      right: 0;
+    }
+  }
+
+  // Dots
+  &__dots {
+    display: flex;
+    justify-content: center;
+    gap: $token-space-2;
+    padding: $token-space-4 0 0;
+  }
+
+  &__dot {
+    width: 10px;
+    height: 10px;
+    border: none;
+    padding: 0;
+    border-radius: $token-radius-full;
+    background: $token-color-neutral-400;
+    cursor: pointer;
+    outline: none;
+    transition: all $token-transition-base;
+
+    &:focus-visible {
+      outline: 2px solid $token-color-primary;
+      outline-offset: 2px;
+    }
+
+    &--active {
+      background: $token-color-primary;
+      width: 24px;
+    }
+
+    &:hover:not(&--active) {
+      background: $token-color-neutral-300;
+    }
+  }
+
+  // CTA area below dots
+  &__cta {
+    text-align: center;
+    padding: $token-space-4 $token-space-4 0;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  // Responsive
+  @media (max-width: 1024px) {
+    .carousel__track {
+      &--4-view > *,
+      &--3-view > * {
+        flex: 0 0 calc(50% - #{$token-space-4} / 2);
+      }
+    }
+  }
+
+  @media (max-width: 640px) {
+    .carousel__track > * {
+      flex: 0 0 85%;
+    }
+
+    &__arrow {
+      display: none;
+    }
+  }
+}

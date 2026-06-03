@@ -1,0 +1,79 @@
+@use 'tokens' as *;
+
+.w-text-block {
+  margin: 0 0 1rem;
+  font-family: $token-font-family-body;
+  line-height: 1.45;
+  color: $token-color-neutral-200;
+
+  // --- Sizes ---
+  &--size-xs {
+    font-size: $token-font-size-xs;
+  }
+  &--size-small {
+    font-size: $token-font-size-sm;
+  }
+  &--size-medium {
+    font-size: $token-font-size-base;
+  }
+  &--size-large {
+    font-size: $token-font-size-lg;
+  }
+  &--size-xl {
+    font-size: $token-font-size-xl;
+  }
+  &--size-2xl {
+    font-size: $token-font-size-2xl;
+  }
+  &--size-3xl {
+    font-size: $token-font-size-3xl;
+    line-height: $token-line-height-tight;
+  }
+
+  // --- Weights ---
+  &--weight-regular {
+    font-weight: $token-font-weight-normal;
+  }
+  &--weight-medium {
+    font-weight: $token-font-weight-medium;
+  }
+  &--weight-semibold {
+    font-weight: $token-font-weight-semibold;
+  }
+  &--weight-bold {
+    font-weight: $token-font-weight-bold;
+  }
+
+  // --- Alignment ---
+  &--align-left {
+    text-align: left;
+  }
+  &--align-center {
+    text-align: center;
+  }
+  &--align-right {
+    text-align: right;
+  }
+
+  // --- Transform ---
+  &--uppercase {
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+  &--lowercase {
+    text-transform: lowercase;
+  }
+  &--capitalize {
+    text-transform: capitalize;
+  }
+
+  // --- No crop (remove margins) ---
+  &--no-crop {
+    margin: 0;
+  }
+
+  // --- Truncation ---
+  &--truncate {
+    text-overflow: ellipsis;
+  }
+}

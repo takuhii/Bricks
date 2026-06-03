@@ -1,0 +1,14 @@
+{
+  "$schema": "https://turbo.build/schema.json",
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["packages/core/src/*"],
+      "@bricks/core": ["packages/core/src/index.ts"],
+      "@bricks/brand": ["packages/brand/src/index.ts"]
+    }
+  },
+  "include": ["packages/core/src", "packages/brand/src"],
+  "exclude": ["node_modules", "dist", "**/dist", "stories", "tests", ".storybook", "**/*.figma.ts"]
+}

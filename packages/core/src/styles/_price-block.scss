@@ -1,0 +1,108 @@
+@use 'tokens' as *;
+
+.price-block {
+  display: flex;
+  flex-direction: column;
+  font-family: $token-font-family-body;
+
+  // Savings callout
+  &__savings {
+    display: inline-flex;
+    align-self: flex-start;
+    background: $token-color-error;
+    color: $token-color-neutral-600;
+    font-size: $token-font-size-xs;
+    font-weight: $token-font-weight-bold;
+    padding: $token-space-1 $token-space-2;
+    border-radius: $token-radius-sm;
+    margin-bottom: $token-space-1;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+
+  // Price row
+  &__row {
+    display: flex;
+    align-items: baseline;
+    gap: $token-space-2;
+    flex-wrap: wrap;
+  }
+
+  &__was {
+    color: $token-color-neutral-300;
+    text-decoration: line-through;
+  }
+
+  &__now {
+    color: $token-color-neutral-100;
+    font-weight: $token-font-weight-bold;
+  }
+
+  // Per-unit
+  &__per-unit {
+    color: $token-color-neutral-300;
+    margin-top: $token-space-1;
+  }
+
+  // VAT line
+  &__vat {
+    margin-top: $token-space-1;
+  }
+
+  &__vat-secondary {
+    color: $token-color-neutral-300;
+  }
+
+  // ===========================================================================
+  // Size variants
+  // ===========================================================================
+  &--small {
+    .price-block__was {
+      font-size: $token-font-size-sm;
+    }
+
+    .price-block__now {
+      font-size: $token-font-size-lg;
+    }
+
+    .price-block__per-unit,
+    .price-block__vat-secondary {
+      font-size: $token-font-size-xs;
+    }
+  }
+
+  &--medium {
+    .price-block__was {
+      font-size: $token-font-size-base;
+    }
+
+    .price-block__now {
+      font-size: $token-font-size-2xl;
+    }
+
+    .price-block__per-unit,
+    .price-block__vat-secondary {
+      font-size: $token-font-size-sm;
+    }
+  }
+
+  &--large {
+    .price-block__was {
+      font-size: $token-font-size-lg;
+    }
+
+    .price-block__now {
+      font-size: $token-font-size-4xl;
+    }
+
+    .price-block__per-unit,
+    .price-block__vat-secondary {
+      font-size: $token-font-size-base;
+    }
+
+    .price-block__savings {
+      font-size: $token-font-size-sm;
+      padding: $token-space-1 $token-space-3;
+    }
+  }
+}

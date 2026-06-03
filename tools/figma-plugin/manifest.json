@@ -1,0 +1,12 @@
+{
+  "name": "Bricks",
+  "id": "bricks-bricks-figma-plugin",
+  "api": "1.0.0",
+  "main": "build/code.iife.js",
+  "ui": "build/ui.html",
+  "editorType": ["figma"],
+  "networkAccess": {
+    "allowedDomains": ["https://api.iconify.design"]
+  },
+  "permissions": ["teamlibrary"]
+}

@@ -1,0 +1,29 @@
+@use 'styled' as *;
+
+.divider {
+  @include divider-styled();
+
+  &--solid {
+    @include divider-styled('solid');
+  }
+  &--dashed {
+    @include divider-styled('dashed');
+  }
+  &--dotted {
+    @include divider-styled('dotted');
+  }
+
+  &--small {
+    @include divider-styled('solid', 'small');
+  }
+  &--medium {
+    @include divider-styled('solid', 'medium');
+  }
+  &--large {
+    @include divider-styled('solid', 'large');
+  }
+
+  &--vertical {
+    // Vertical overrides handled by divider-styled mixin
+  }
+}

@@ -1,0 +1,72 @@
+@use 'tokens' as *;
+
+.icon-link {
+  display: inline-flex;
+  align-items: center;
+  gap: $token-space-1;
+  text-decoration: none;
+  color: $token-color-neutral-200;
+  font-family: $token-font-family-body;
+  background: none;
+  border: none;
+  padding: $token-space-2;
+  cursor: pointer;
+  border-radius: $token-radius-sm;
+  transition: color $token-transition-base;
+
+  &:hover {
+    color: $token-color-primary;
+  }
+
+  &:focus-visible {
+    outline: 2px solid $token-color-primary;
+    outline-offset: 2px;
+  }
+
+  // Icon positions
+  &--top {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  &--bottom {
+    flex-direction: column-reverse;
+    text-align: center;
+  }
+
+  &--left {
+    flex-direction: row;
+  }
+
+  &--right {
+    flex-direction: row-reverse;
+  }
+
+  // Sizes
+  &--small {
+    font-size: $token-font-size-xs;
+    gap: 2px;
+    padding: $token-space-1;
+  }
+
+  &--medium {
+    font-size: $token-font-size-sm;
+    gap: $token-space-1;
+  }
+
+  &--large {
+    font-size: $token-font-size-base;
+    gap: $token-space-2;
+  }
+
+  // Label
+  &__label {
+    font-weight: $token-font-weight-medium;
+    line-height: $token-line-height-tight;
+    white-space: nowrap;
+  }
+
+  &__icon {
+    flex-shrink: 0;
+  }
+}

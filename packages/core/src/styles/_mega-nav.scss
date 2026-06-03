@@ -1,0 +1,320 @@
+@use 'tokens' as *;
+
+.mega-nav {
+  position: relative;
+  width: 100%;
+  background: $token-color-neutral-600;
+  border-bottom: 1px solid $token-color-border;
+  z-index: $token-z-dropdown;
+
+  // =========================================================================
+  // Hamburger (mobile only)
+  // =========================================================================
+  &__hamburger {
+    display: none;
+    align-items: center;
+    justify-content: center;
+    background: none;
+    border: none;
+    padding: $token-space-3;
+    cursor: pointer;
+    color: $token-color-neutral-200;
+
+    &:focus-visible {
+      outline: 2px solid $token-color-primary;
+      outline-offset: -2px;
+    }
+  }
+
+  // =========================================================================
+  // Desktop bar
+  // =========================================================================
+  &__bar {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    margin: 0 auto;
+    padding: 0;
+    max-width: 1200px;
+    overflow-x: auto;
+    scrollbar-width: none;
+
+    &::-webkit-scrollbar {
+      display: none;
+    }
+  }
+
+  &__item {
+    position: static;
+    flex-shrink: 0;
+    display: flex;
+    justify-content: center;
+  }
+
+  &__trigger {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: $token-space-1;
+    padding: $token-space-3 $token-space-2;
+    font-family: $token-font-family-body;
+    font-size: $token-font-size-sm;
+    font-weight: $token-font-weight-medium;
+    color: $token-color-neutral-200;
+    background: none;
+    border: none;
+    border-bottom: 3px solid transparent;
+    cursor: pointer;
+    white-space: normal;
+    max-width: 90px;
+    text-align: center;
+    text-decoration: none;
+    transition:
+      color $token-transition-base,
+      border-color $token-transition-base;
+
+    &:hover {
+      color: $token-color-primary;
+      border-bottom-color: $token-color-primary;
+    }
+
+    &:focus-visible {
+      outline: 2px solid $token-color-primary;
+      outline-offset: -2px;
+    }
+  }
+
+  &__item--active &__trigger {
+    color: $token-color-primary;
+    border-bottom-color: $token-color-primary;
+  }
+
+  // =========================================================================
+  // Mega panel (desktop dropdown)
+  // =========================================================================
+  &__panel {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: $token-color-neutral-600;
+    border-top: 1px solid $token-color-border;
+    box-shadow: $token-shadow-lg;
+    z-index: $token-z-dropdown;
+  }
+
+  &__panel-inner {
+    display: flex;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: $token-space-5;
+    gap: $token-space-5;
+  }
+
+  &__columns {
+    display: flex;
+    flex: 1;
+    gap: $token-space-5;
+    flex-wrap: wrap;
+  }
+
+  &__column {
+    min-width: 180px;
+    flex: 1;
+  }
+
+  &__column-title {
+    display: block;
+    font-family: $token-font-family-body;
+    font-size: $token-font-size-sm;
+    font-weight: $token-font-weight-bold;
+    color: $token-color-neutral-100;
+    margin-bottom: $token-space-3;
+    text-decoration: none;
+
+    &:hover {
+      color: $token-color-primary;
+    }
+  }
+
+  &__links {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  &__link {
+    display: block;
+    padding: $token-space-1 0;
+    font-family: $token-font-family-body;
+    font-size: $token-font-size-sm;
+    color: $token-color-neutral-300;
+    text-decoration: none;
+    transition: color $token-transition-base;
+
+    &:hover {
+      color: $token-color-primary;
+    }
+
+    &:focus-visible {
+      outline: 2px solid $token-color-primary;
+      outline-offset: 2px;
+    }
+  }
+
+  // Featured promo area
+  &__featured {
+    flex: 0 0 240px;
+    display: flex;
+    flex-direction: column;
+    gap: $token-space-3;
+  }
+
+  &__featured-image {
+    width: 100%;
+    border-radius: $token-radius-md;
+    object-fit: cover;
+  }
+
+  &__featured-link {
+    font-family: $token-font-family-body;
+    font-size: $token-font-size-sm;
+    font-weight: $token-font-weight-semibold;
+    color: $token-color-primary;
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+
+  // =========================================================================
+  // Mobile overlay + drawer
+  // =========================================================================
+  &__overlay {
+    display: none;
+  }
+
+  &__mobile {
+    display: none;
+  }
+
+  // =========================================================================
+  // Responsive
+  // =========================================================================
+  @media (max-width: 768px) {
+    &__hamburger {
+      display: flex;
+    }
+
+    &__bar {
+      display: none;
+    }
+
+    &__overlay {
+      display: block;
+      position: fixed;
+      inset: 0;
+      background: $token-color-overlay;
+      z-index: $token-z-overlay;
+    }
+
+    &__mobile {
+      display: block;
+      position: fixed;
+      top: 0;
+      left: 0;
+      bottom: 0;
+      width: 300px;
+      max-width: 85vw;
+      background: $token-color-neutral-600;
+      z-index: $token-z-modal;
+      overflow-y: auto;
+      transform: translateX(-100%);
+      transition: transform $token-transition-slow;
+
+      &--open {
+        transform: translateX(0);
+      }
+    }
+
+    &__mobile-list {
+      list-style: none;
+      margin: 0;
+      padding: $token-space-3 0;
+    }
+
+    &__mobile-item {
+      border-bottom: 1px solid $token-color-border-light;
+    }
+
+    &__mobile-trigger {
+      display: flex;
+      align-items: center;
+      gap: $token-space-2;
+      width: 100%;
+      padding: $token-space-3 $token-space-4;
+      font-family: $token-font-family-body;
+      font-size: $token-font-size-base;
+      font-weight: $token-font-weight-semibold;
+      color: $token-color-neutral-200;
+      background: none;
+      border: none;
+      cursor: pointer;
+      text-decoration: none;
+      text-align: left;
+
+      &:hover {
+        background: $token-color-neutral-500;
+      }
+
+      &:focus-visible {
+        outline: 2px solid $token-color-primary;
+        outline-offset: -2px;
+      }
+    }
+
+    &__mobile-chevron {
+      margin-left: auto;
+    }
+
+    &__mobile-panel {
+      padding: 0 $token-space-4 $token-space-3;
+    }
+
+    &__mobile-group {
+      margin-bottom: $token-space-3;
+    }
+
+    &__mobile-group-title {
+      display: block;
+      font-size: $token-font-size-sm;
+      font-weight: $token-font-weight-bold;
+      color: $token-color-neutral-100;
+      margin-bottom: $token-space-2;
+      text-decoration: none;
+
+      &--link:hover {
+        color: $token-color-primary;
+      }
+    }
+
+    &__mobile-links {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    &__mobile-link {
+      display: block;
+      padding: $token-space-2 0;
+      font-size: $token-font-size-sm;
+      color: $token-color-neutral-300;
+      text-decoration: none;
+
+      &:hover {
+        color: $token-color-primary;
+      }
+    }
+  }
+}

@@ -1,0 +1,43 @@
+<template>
+  <div
+    class="{{kebabCase name}}"
+    :class="[`{{kebabCase name}}--${variant}`]"
+  >
+    <div v-if="$slots.default" class="{{kebabCase name}}__content">
+      <slot />
+    </div>
+  </div>
+</template>
+
+<script lang="ts" setup>
+export type {{pascalCase name}}Variant = 'default';
+
+export interface {{pascalCase name}}Props {
+  /** Visual style variant */
+  variant?: {{pascalCase name}}Variant;
+}
+
+withDefaults(defineProps<{{pascalCase name}}Props>(), {
+  variant: 'default',
+});
+</script>
+
+<style scoped lang="scss">
+@import '@bricks/tokens/scss';
+
+.{{kebabCase name}} {
+  display: block;
+
+  &__content {
+    // Content styles
+  }
+
+  // Interactive elements
+  a, button {
+    &:focus-visible {
+      outline: 2px solid $token-color-primary;
+      outline-offset: 2px;
+    }
+  }
+}
+</style>

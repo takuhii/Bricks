@@ -1,0 +1,184 @@
+@use 'tokens' as *;
+
+.w-radio {
+  display: inline-flex;
+  align-items: flex-start;
+  gap: $token-space-2;
+  cursor: pointer;
+  position: relative;
+
+  &__input {
+    position: absolute;
+    opacity: 0;
+    width: 0;
+    height: 0;
+    margin: 0;
+
+    &:focus + .w-radio__indicator {
+      outline: 2px solid $token-color-primary;
+      outline-offset: 2px;
+    }
+  }
+
+  &__indicator {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 1.25rem;
+    height: 1.25rem;
+    border: 2px solid $token-color-neutral-400;
+    border-radius: $token-radius-full;
+    background-color: $token-color-neutral-600;
+    transition: all $token-transition-base;
+    flex-shrink: 0;
+    margin-top: 0.125rem;
+  }
+
+  &__dot {
+    width: 0.5rem;
+    height: 0.5rem;
+    border-radius: $token-radius-full;
+    background-color: $token-color-primary;
+    transform: scale(0);
+    transition: transform $token-transition-base;
+  }
+
+  &__label {
+    color: $token-color-text;
+    font-size: $token-font-size-sm;
+    line-height: $token-line-height-relaxed;
+    user-select: none;
+  }
+
+  &--checked {
+    .w-radio__indicator {
+      border-color: $token-color-primary;
+      background-color: $token-color-neutral-600;
+    }
+
+    .w-radio__dot {
+      transform: scale(1);
+    }
+  }
+
+  &--disabled {
+    cursor: not-allowed;
+    opacity: 0.6;
+
+    .w-radio__indicator {
+      border-color: $token-color-gray-200;
+      background-color: $token-color-gray-50;
+    }
+
+    .w-radio__label {
+      color: $token-color-gray-400;
+    }
+  }
+
+  &--small {
+    gap: $token-space-1;
+
+    .w-radio__indicator {
+      width: 1rem;
+      height: 1rem;
+    }
+
+    .w-radio__dot {
+      width: 0.375rem;
+      height: 0.375rem;
+    }
+
+    .w-radio__label {
+      font-size: $token-font-size-xs;
+    }
+  }
+
+  &--large {
+    gap: $token-space-3;
+
+    .w-radio__indicator {
+      width: 1.5rem;
+      height: 1.5rem;
+    }
+
+    .w-radio__dot {
+      width: 0.75rem;
+      height: 0.75rem;
+    }
+
+    .w-radio__label {
+      font-size: $token-font-size-base;
+    }
+  }
+
+  &:hover:not(&--disabled) {
+    .w-radio__indicator {
+      border-color: $token-color-primary;
+    }
+  }
+}
+
+.w-radio-group {
+  border: none;
+  margin: 0;
+  padding: 0;
+
+  &__legend {
+    font-weight: $token-font-weight-semibold;
+    color: $token-color-text;
+    margin-bottom: $token-space-3;
+    font-size: $token-font-size-sm;
+  }
+
+  &__options {
+    display: flex;
+    flex-direction: column;
+    gap: $token-space-3;
+  }
+
+  &--horizontal {
+    .w-radio-group__options {
+      flex-direction: row;
+      flex-wrap: wrap;
+      gap: $token-space-5;
+    }
+  }
+
+  &--small {
+    .w-radio-group__legend {
+      font-size: $token-font-size-xs;
+      margin-bottom: $token-space-2;
+    }
+
+    .w-radio-group__options {
+      gap: $token-space-2;
+    }
+
+    &.w-radio-group--horizontal .w-radio-group__options {
+      gap: $token-space-4;
+    }
+  }
+
+  &--large {
+    .w-radio-group__legend {
+      font-size: $token-font-size-base;
+      margin-bottom: $token-space-4;
+    }
+
+    .w-radio-group__options {
+      gap: $token-space-4;
+    }
+
+    &.w-radio-group--horizontal .w-radio-group__options {
+      gap: $token-space-7;
+    }
+  }
+
+  &--disabled {
+    opacity: 0.6;
+
+    .w-radio-group__legend {
+      color: $token-color-gray-400;
+    }
+  }
+}

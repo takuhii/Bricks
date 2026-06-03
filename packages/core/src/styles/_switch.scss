@@ -1,0 +1,134 @@
+@use 'styled' as *;
+
+.w-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: $token-space-2;
+  cursor: pointer;
+  font-family: $token-font-family-body;
+  font-size: $token-font-size-base;
+  line-height: $token-line-height-relaxed;
+  user-select: none;
+
+  &--disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+
+  // Hidden native input
+  &__input {
+    position: absolute;
+    opacity: 0;
+    width: 0;
+    height: 0;
+    margin: 0;
+    padding: 0;
+
+    &:focus-visible + .w-switch__track {
+      outline: 2px solid $token-color-primary;
+      outline-offset: 2px;
+    }
+  }
+
+  // Track
+  &__track {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    border-radius: $token-radius-xl;
+    background: $token-color-neutral-400;
+    transition: background $token-transition-base;
+    flex-shrink: 0;
+
+    .w-switch--checked & {
+      background: $token-color-primary;
+    }
+
+    .w-switch:hover:not(.w-switch--disabled) & {
+      background: $token-color-neutral-300;
+    }
+
+    .w-switch--checked.w-switch:hover:not(.w-switch--disabled) & {
+      background: $token-color-primary-hover;
+    }
+  }
+
+  // Thumb
+  &__thumb {
+    position: absolute;
+    border-radius: 50%;
+    background: $token-color-neutral-600;
+    box-shadow: $token-shadow-sm;
+    transition: left $token-transition-base;
+  }
+
+  // Label
+  &__label {
+    color: $token-color-neutral-100;
+
+    .w-switch--disabled & {
+      color: $token-color-neutral-300;
+    }
+  }
+
+  // Size: small
+  &--small {
+    font-size: $token-font-size-sm;
+
+    .w-switch__track {
+      width: 32px;
+      height: 18px;
+    }
+
+    .w-switch__thumb {
+      width: 14px;
+      height: 14px;
+      top: 2px;
+      left: 2px;
+    }
+
+    &.w-switch--checked .w-switch__thumb {
+      left: 16px;
+    }
+  }
+
+  // Size: medium
+  &--medium {
+    .w-switch__track {
+      width: 40px;
+      height: 22px;
+    }
+
+    .w-switch__thumb {
+      width: 18px;
+      height: 18px;
+      top: 2px;
+      left: 2px;
+    }
+
+    &.w-switch--checked .w-switch__thumb {
+      left: 20px;
+    }
+  }
+
+  // Size: large
+  &--large {
+    font-size: $token-font-size-lg;
+
+    .w-switch__track {
+      width: 50px;
+      height: 28px;
+    }
+
+    .w-switch__thumb {
+      width: 24px;
+      height: 24px;
+      top: 2px;
+      left: 2px;
+    }
+
+    &.w-switch--checked .w-switch__thumb {
+      left: 24px;
+    }
+  }
+}

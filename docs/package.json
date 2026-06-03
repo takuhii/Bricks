@@ -1,0 +1,16 @@
+{
+  "name": "@bricks/brand-docs",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Documentation site for Bricks — architecture, guides, and design system docs",
+  "type": "module",
+  "scripts": {
+    "dev": "vitepress dev",
+    "build": "vitepress build",
+    "preview": "vitepress preview"
+  },
+  "devDependencies": {
+    "vitepress": "^1.6.3",
+    "vue": "^3.5.0"
+  }
+}

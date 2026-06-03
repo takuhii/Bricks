@@ -1,0 +1,68 @@
+@use 'styled' as *;
+
+// Accordion Group Styles
+.accordion-group {
+  @include accordion-group-styled();
+
+  &--default {
+    @include accordion-group-styled('default');
+  }
+  &--bordered {
+    @include accordion-group-styled('bordered');
+  }
+  &--filled {
+    @include accordion-group-styled('filled');
+  }
+}
+
+// Accordion Item Styles (legacy accordion + new accordion-item)
+.accordion,
+.accordion-item {
+  @include accordion-styled();
+
+  &__header {
+    width: 100%;
+    padding: $token-space-4;
+    background: $token-color-neutral-500;
+    border: none;
+    @include preset-flex-between;
+    cursor: pointer;
+    @include preset-body-medium;
+    font-weight: $token-font-weight-semibold;
+    text-align: left;
+    transition: background-color $token-transition-base;
+
+    &:hover {
+      background: $token-color-neutral-400;
+    }
+
+    &:focus-visible {
+      outline: 2px solid $token-color-primary;
+      outline-offset: -2px;
+    }
+  }
+
+  &__label {
+    font-weight: $token-font-weight-semibold;
+    color: $token-color-neutral-100;
+  }
+
+  &__icon {
+    transition: transform $token-transition-base;
+    font-size: $token-font-size-sm;
+    color: $token-color-neutral-300;
+
+    &--expanded {
+      transform: rotate(180deg);
+    }
+  }
+
+  &__content {
+    background: $token-color-neutral-600;
+  }
+
+  &__content-inner {
+    padding: $token-space-4;
+    @include preset-body-medium;
+  }
+}

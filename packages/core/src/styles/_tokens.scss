@@ -1,0 +1,286 @@
+// Design Tokens - Single source of truth for all design values
+// These tokens reference the CSS-custom-property-backed variables from the
+// theming system, so they stay in sync when a brand theme is swapped via
+// WThemeProvider.
+
+@use 'variables.accents' as *;
+@use 'variables.colors' as *;
+@use 'variables.fonts' as *;
+@use 'variables.spacing' as *;
+@forward 'variables.accents';
+@forward 'variables.colors';
+@forward 'variables.fonts';
+@forward 'variables.spacing';
+
+// =============================================================================
+// COLOR TOKENS (brand-swappable via WThemeProvider)
+// =============================================================================
+
+$token-color-primary: $brand-primary;
+$token-color-primary-hover: $brand-primary-dark;
+$token-color-primary-active: $brand-primary-active;
+$token-color-primary-light: $brand-primary-light;
+$token-color-primary-light-bg: $brand-primary-light-bg;
+$token-color-primary-a08: $brand-primary-a08;
+$token-color-primary-a10: $brand-primary-a10;
+$token-color-primary-a15: $brand-primary-a15;
+$token-color-info: $brand-primary;
+
+// Functional colors (fixed — not brand-swappable)
+$token-color-success: $brand-accent-green;
+$token-color-success-light-bg: $accent-green-light-bg;
+$token-color-success-dark: $accent-green-dark;
+$token-color-success-a10: $accent-green-a10;
+$token-color-success-a15: $accent-green-a15;
+
+$token-color-warning: $brand-accent-yellow;
+$token-color-warning-light-bg: $accent-yellow-light-bg;
+$token-color-warning-icon: $accent-yellow-icon;
+$token-color-warning-dark: $accent-yellow-dark;
+
+$token-color-error: $brand-accent-red;
+$token-color-error-light-bg: $accent-red-light-bg;
+$token-color-error-hover: $accent-red-hover;
+$token-color-error-dark-10: $accent-red-dark-10;
+$token-color-error-active: $accent-red-active;
+$token-color-error-dark: $accent-red-dark;
+$token-color-error-a10: $accent-red-a10;
+$token-color-error-a15: $accent-red-a15;
+
+$token-color-accent-orange: $brand-accent-orange;
+
+// Neutral Colors
+$token-color-neutral-100: $neutral-black;
+$token-color-neutral-200: $neutral-dark;
+$token-color-neutral-300: $neutral-mid;
+$token-color-neutral-400: $neutral-light;
+$token-color-neutral-500: $neutral-lighter;
+$token-color-neutral-600: $white;
+
+// Extended Gray Palette
+$token-color-gray-50: $gray-50;
+$token-color-gray-100: $gray-100;
+$token-color-gray-200: $gray-200;
+$token-color-gray-300: $gray-300;
+$token-color-gray-400: $gray-400;
+$token-color-gray-500: $gray-500;
+$token-color-gray-600: $gray-600;
+$token-color-gray-700: $gray-700;
+$token-color-gray-800: $gray-800;
+$token-color-gray-900: $gray-900;
+
+// Semantic Color Tokens
+$token-color-border: $border-color;
+$token-color-border-light: $border-color-light;
+$token-color-text: $text-color;
+$token-color-text-muted: $text-color-muted;
+$token-color-overlay: $background-overlay;
+
+// =============================================================================
+// TYPOGRAPHY TOKENS (brand-swappable via WThemeProvider)
+// =============================================================================
+
+$token-font-family-heading: $font-heading;
+$token-font-family-body: $font-body;
+
+$token-font-weight-normal: $font-weight-normal;
+$token-font-weight-medium: $font-weight-medium;
+$token-font-weight-semibold: $font-weight-semibold;
+$token-font-weight-bold: $font-weight-bold;
+
+$token-font-size-xs: type-size(xs);
+$token-font-size-sm: type-size(sm);
+$token-font-size-base: type-size(base);
+$token-font-size-lg: type-size(lg);
+$token-font-size-xl: type-size(xl);
+$token-font-size-2xl: type-size(2xl);
+$token-font-size-3xl: type-size(3xl);
+$token-font-size-4xl: type-size(4xl);
+$token-font-size-5xl: type-size(5xl);
+
+$token-line-height-tight: 1.2;
+$token-line-height-snug: 1.3;
+$token-line-height-normal: 1.4;
+$token-line-height-relaxed: 1.5;
+$token-line-height-loose: 1.6;
+
+// =============================================================================
+// SPACING TOKENS (references _variables.spacing.scss)
+// =============================================================================
+
+$token-space-0: $space-0;
+$token-space-1: $space-1;
+$token-space-2: $space-2;
+$token-space-3: $space-3;
+$token-space-4: $space-4;
+$token-space-5: $space-5;
+$token-space-6: $space-6;
+$token-space-7: $space-7;
+$token-space-8: 64px;
+
+// Border Radius Tokens
+$token-radius-none: 0;
+$token-radius-sm: $radius-sm;
+$token-radius-base: $radius-sm; // 4px — matches the base used across components
+$token-radius-md: $radius-md;
+$token-radius-lg: $radius-lg;
+$token-radius-xl: $radius-xl;
+$token-radius-full: 9999px;
+
+// Shadow Tokens
+$token-shadow-sm: $shadow-sm;
+$token-shadow-base: 0 2px 8px rgba(0, 0, 0, 0.1);
+$token-shadow-md: $shadow-md;
+$token-shadow-lg: $shadow-lg;
+$token-shadow-xl: $shadow-xl;
+$token-shadow-modal: $shadow-modal;
+
+// Transition Tokens
+$token-transition-fast: 0.15s ease;
+$token-transition-base: 0.2s ease;
+$token-transition-slow: 0.3s ease;
+
+// Z-Index Tokens
+$token-z-dropdown: $z-dropdown;
+$token-z-sticky: 1020;
+$token-z-fixed: 1030;
+$token-z-modal-backdrop: 1040;
+$token-z-modal: $z-modal;
+$token-z-overlay: $z-overlay;
+$token-z-popover: 1060;
+$token-z-tooltip: $z-tooltip;
+
+// =============================================================================
+// COMPONENT TOKENS
+// =============================================================================
+
+// Button Tokens
+$token-button-padding-sm: $token-space-2 $token-space-3;
+$token-button-padding-md: $token-space-3 $token-space-4;
+$token-button-padding-lg: $token-space-4 $token-space-6;
+
+$token-button-font-size-sm: $token-font-size-sm;
+$token-button-font-size-md: $token-font-size-base;
+$token-button-font-size-lg: $token-font-size-lg;
+
+$token-button-radius: $token-radius-base;
+$token-button-transition: $token-transition-base;
+
+// Form Tokens
+$token-form-field-padding: $token-space-3 $token-space-4;
+$token-form-field-radius: $token-radius-base;
+$token-form-field-border: 1px solid $token-color-neutral-400;
+$token-form-field-focus-shadow: 0 0 0 3px $token-color-primary-a10;
+
+// Card Tokens
+$token-card-padding: $token-space-4;
+$token-card-radius: $token-radius-lg;
+$token-card-shadow: $token-shadow-base;
+$token-card-shadow-hover: $token-shadow-md;
+
+// Banner Tokens
+$token-banner-padding: $token-space-4;
+$token-banner-radius: $token-radius-base;
+$token-banner-border-width: 4px;
+
+// =============================================================================
+// UTILITY FUNCTIONS
+// =============================================================================
+
+@function token($category, $name) {
+  @if $category == 'color' {
+    @if $name == 'primary' {
+      @return $token-color-primary;
+    }
+    @if $name == 'success' {
+      @return $token-color-success;
+    }
+    @if $name == 'warning' {
+      @return $token-color-warning;
+    }
+    @if $name == 'error' {
+      @return $token-color-error;
+    }
+    @if $name == 'neutral-100' {
+      @return $token-color-neutral-100;
+    }
+    @if $name == 'neutral-200' {
+      @return $token-color-neutral-200;
+    }
+    @if $name == 'neutral-300' {
+      @return $token-color-neutral-300;
+    }
+    @if $name == 'neutral-400' {
+      @return $token-color-neutral-400;
+    }
+    @if $name == 'neutral-500' {
+      @return $token-color-neutral-500;
+    }
+    @if $name == 'neutral-600' {
+      @return $token-color-neutral-600;
+    }
+  }
+
+  @if $category == 'space' {
+    @if $name == '0' {
+      @return $token-space-0;
+    }
+    @if $name == '1' {
+      @return $token-space-1;
+    }
+    @if $name == '2' {
+      @return $token-space-2;
+    }
+    @if $name == '3' {
+      @return $token-space-3;
+    }
+    @if $name == '4' {
+      @return $token-space-4;
+    }
+    @if $name == '5' {
+      @return $token-space-5;
+    }
+    @if $name == '6' {
+      @return $token-space-6;
+    }
+    @if $name == '7' {
+      @return $token-space-7;
+    }
+    @if $name == '8' {
+      @return $token-space-8;
+    }
+  }
+
+  @if $category == 'font-size' {
+    @if $name == 'xs' {
+      @return $token-font-size-xs;
+    }
+    @if $name == 'sm' {
+      @return $token-font-size-sm;
+    }
+    @if $name == 'base' {
+      @return $token-font-size-base;
+    }
+    @if $name == 'lg' {
+      @return $token-font-size-lg;
+    }
+    @if $name == 'xl' {
+      @return $token-font-size-xl;
+    }
+    @if $name == '2xl' {
+      @return $token-font-size-2xl;
+    }
+    @if $name == '3xl' {
+      @return $token-font-size-3xl;
+    }
+    @if $name == '4xl' {
+      @return $token-font-size-4xl;
+    }
+    @if $name == '5xl' {
+      @return $token-font-size-5xl;
+    }
+  }
+
+  @warn "Unknown token: #{$category}.#{$name}";
+  @return null;
+}

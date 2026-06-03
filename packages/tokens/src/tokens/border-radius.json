@@ -1,0 +1,39 @@
+{
+  "radius": {
+    "none": {
+      "$value": "0",
+      "$type": "dimension",
+      "$description": "No border radius"
+    },
+    "sm": {
+      "$value": "4px",
+      "$type": "dimension",
+      "$description": "Small border radius"
+    },
+    "base": {
+      "$value": "4px",
+      "$type": "dimension",
+      "$description": "Base border radius"
+    },
+    "md": {
+      "$value": "8px",
+      "$type": "dimension",
+      "$description": "Medium border radius"
+    },
+    "lg": {
+      "$value": "12px",
+      "$type": "dimension",
+      "$description": "Large border radius"
+    },
+    "xl": {
+      "$value": "16px",
+      "$type": "dimension",
+      "$description": "Extra large border radius"
+    },
+    "full": {
+      "$value": "9999px",
+      "$type": "dimension",
+      "$description": "Full border radius (pill shape)"
+    }
+  }
+}

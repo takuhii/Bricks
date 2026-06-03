@@ -1,0 +1,34 @@
+{
+  "name": "@bricks/tailwind",
+  "version": "0.3.1",
+  "description": "Tailwind CSS v4 preset backed by @bricks/tokens design tokens",
+  "license": "MIT",
+  "type": "module",
+  "main": "dist/preset.js",
+  "types": "dist/preset.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/preset.d.ts",
+      "import": "./dist/preset.js"
+    },
+    "./css": "./theme.css"
+  },
+  "files": [
+    "dist",
+    "theme.css"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "type:check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@bricks/tokens": "workspace:*"
+  },
+  "peerDependencies": {
+    "tailwindcss": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "typescript": "^5.9.2"
+  }
+}

@@ -1,0 +1,94 @@
+@use 'tokens' as *;
+
+.toolbar {
+  width: 100%;
+
+  &__inner {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 $token-space-4;
+    min-height: 32px;
+    gap: $token-space-2;
+  }
+
+  &__left {
+    margin-right: auto;
+  }
+
+  &__right {
+    display: flex;
+    align-items: center;
+    gap: $token-space-1;
+  }
+
+  // Dark variant
+  &--dark {
+    background: $token-color-neutral-100;
+
+    .icon-link,
+    .icon-link__label,
+    .icon-link__icon {
+      color: $token-color-neutral-600;
+    }
+
+    .icon-link:hover,
+    .icon-link:hover .icon-link__label,
+    .icon-link:hover .icon-link__icon {
+      color: $token-color-neutral-400;
+    }
+  }
+
+  // Light variant — white background, brand blue text
+  &--light {
+    background: $token-color-neutral-600;
+    border-bottom: 1px solid $token-color-border;
+
+    .icon-link,
+    .icon-link__label,
+    .icon-link__icon {
+      color: $token-color-primary;
+    }
+
+    .icon-link:hover,
+    .icon-link:hover .icon-link__label,
+    .icon-link:hover .icon-link__icon {
+      color: $token-color-primary-hover;
+    }
+  }
+
+  // Primary variant
+  &--primary {
+    background: $token-color-primary;
+
+    .icon-link,
+    .icon-link__label,
+    .icon-link__icon {
+      color: $token-color-neutral-600;
+    }
+
+    .icon-link:hover,
+    .icon-link:hover .icon-link__label,
+    .icon-link:hover .icon-link__icon {
+      opacity: 0.85;
+    }
+  }
+
+  @media (max-width: 768px) {
+    &__inner {
+      overflow-x: auto;
+      scrollbar-width: none;
+      justify-content: flex-start;
+
+      &::-webkit-scrollbar {
+        display: none;
+      }
+    }
+
+    &__right {
+      flex-shrink: 0;
+    }
+  }
+}

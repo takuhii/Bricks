@@ -1,0 +1,8 @@
+{
+  "codeConnect": {
+    "parser": "html",
+    "include": ["packages/core/src/components/**/*.figma.ts"],
+    "exclude": ["node_modules/**", "dist/**"],
+    "label": "Vue"
+  }
+}

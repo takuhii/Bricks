@@ -1,0 +1,109 @@
+@use 'styled' as *;
+
+.w-input {
+  display: flex;
+  flex-direction: column;
+  gap: $token-space-1;
+
+  &__label {
+    @include preset-form-label;
+  }
+
+  &__required {
+    color: $token-color-error;
+    margin-left: 0.15em;
+  }
+
+  &__wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+  }
+
+  &__icon {
+    position: absolute;
+    left: $token-space-3;
+    display: flex;
+    align-items: center;
+    pointer-events: none;
+    color: $token-color-neutral-300;
+  }
+
+  &__field {
+    @include form-field-styled();
+    width: 100%;
+    border-color: $token-color-neutral-300;
+
+    &--has-icon {
+      padding-left: $token-space-7;
+    }
+  }
+
+  // --- Sizes ---
+  &--small {
+    .w-input__field {
+      font-size: $token-font-size-sm;
+      padding: $token-space-1 $token-space-2;
+      min-height: 32px;
+    }
+    .w-input__label {
+      font-size: $token-font-size-xs;
+    }
+    .w-input__icon {
+      left: $token-space-2;
+    }
+    .w-input__field--has-icon {
+      padding-left: $token-space-6;
+    }
+  }
+
+  &--medium {
+    .w-input__field {
+      font-size: $token-font-size-base;
+      padding: $token-space-2 $token-space-3;
+      min-height: 40px;
+    }
+  }
+
+  &--large {
+    .w-input__field {
+      font-size: $token-font-size-lg;
+      padding: $token-space-3 $token-space-4;
+      min-height: 48px;
+    }
+    .w-input__label {
+      font-size: $token-font-size-base;
+    }
+  }
+
+  // --- States ---
+  &--valid {
+    .w-input__field {
+      @include form-field-styled('success');
+    }
+  }
+
+  &--invalid {
+    .w-input__field {
+      @include form-field-styled('invalid');
+    }
+  }
+
+  &--disabled {
+    opacity: 0.7;
+  }
+
+  // --- Assistive text ---
+  &__assistive {
+    font-size: $token-font-size-xs;
+    color: $token-color-neutral-300;
+    margin: 0;
+
+    &--valid {
+      color: $token-color-success;
+    }
+    &--invalid {
+      color: $token-color-error;
+    }
+  }
+}

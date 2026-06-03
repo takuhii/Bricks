@@ -1,0 +1,40 @@
+{
+  "name": "@bricks/vrt",
+  "version": "0.3.0",
+  "private": true,
+  "description": "Visual regression testing for Bricks — Playwright-based screenshot comparison",
+  "license": "MIT",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "bin": "./dist/index.js",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "type:check": "tsc --noEmit",
+    "vrt": "node dist/index.js"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.750.0",
+    "pixelmatch": "^6.0.0",
+    "pngjs": "^7.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "fast-check": "^3.22.0",
+    "typescript": "^5.9.2",
+    "vitest": "^4.1.2"
+  },
+  "peerDependencies": {
+    "playwright": "^1.59.0"
+  }
+}

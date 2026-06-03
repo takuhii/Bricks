@@ -1,0 +1,63 @@
+@use 'variables.accents' as *;
+
+// Brand colors — driven by CSS custom properties set by WThemeProvider.
+// Fallbacks ensure components render correctly if used outside a provider.
+$brand-primary: var(--brand-primary, #004e9b);
+$brand-primary-dark: var(--brand-primary-dark, #003c7a);
+$brand-primary-light: var(--brand-primary-light, #336fbf);
+
+// Pre-computed derived brand values (Sass can't darken/rgba a CSS var)
+$brand-primary-active: var(--brand-primary-active, #002c5c);
+$brand-primary-light-bg: var(--brand-primary-light-bg, #dce8f5);
+$brand-primary-a10: var(--brand-primary-a10, rgba(0, 78, 155, 0.1));
+$brand-primary-a15: var(--brand-primary-a15, rgba(0, 78, 155, 0.15));
+$brand-primary-a08: var(--brand-primary-a08, rgba(0, 78, 155, 0.08));
+
+// Functional accent colors
+$brand-accent-orange: $accent-orange;
+$brand-accent-yellow: $accent-yellow;
+$brand-accent-green: $accent-green;
+$brand-accent-red: $accent-red;
+
+// Neutral colors
+$neutral-black: #0c0f17;
+$neutral-dark: #2a2d33;
+$neutral-mid: #6b7280;
+$neutral-light: #d9dbe0;
+$neutral-lighter: #f5f6f7;
+$white: #ffffff;
+
+// Extended neutral palette for components
+$gray-50: #f9fafb;
+$gray-100: #f3f4f6;
+$gray-200: #e5e7eb;
+$gray-300: #d1d5db;
+$gray-400: #9ca3af;
+$gray-500: #6b7280;
+$gray-600: #4b5563;
+$gray-700: #374151;
+$gray-800: #1f2937;
+$gray-900: #111827;
+
+// Semantic mappings using brand colors
+$color-primary: $brand-primary;
+$color-primary-hover: $brand-primary-dark;
+$color-primary-active: $brand-primary-active;
+
+$color-secondary: $neutral-mid;
+$color-secondary-hover: $neutral-dark;
+$color-secondary-active: $neutral-black;
+
+$color-success: $brand-accent-green;
+$color-warning: $brand-accent-yellow;
+$color-danger: $brand-accent-red;
+
+$color-outline: $brand-primary;
+$color-ghost: $brand-primary;
+
+// Component-specific colors
+$border-color: $gray-200;
+$border-color-light: $gray-100;
+$text-color: $gray-700;
+$text-color-muted: $gray-500;
+$background-overlay: rgba(0, 0, 0, 0.5);

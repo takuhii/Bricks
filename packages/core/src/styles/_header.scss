@@ -1,0 +1,122 @@
+@use 'tokens' as *;
+
+.header {
+  width: 100%;
+  border-bottom: 1px solid $token-color-border;
+
+  // =========================================================================
+  // Utility bar (optional top strip)
+  // =========================================================================
+  &__utility {
+    background: $token-color-neutral-100;
+  }
+
+  &__utility-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: $token-space-1 $token-space-4;
+    font-size: $token-font-size-xs;
+    color: rgba(255, 255, 255, 0.5);
+  }
+
+  // =========================================================================
+  // Blue bar: logo + search + actions
+  // =========================================================================
+  &__bar {
+    background: $token-color-primary;
+  }
+
+  &__bar-inner {
+    display: flex;
+    align-items: center;
+    gap: $token-space-5;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: $token-space-3 $token-space-4;
+  }
+
+  &__logo {
+    flex-shrink: 0;
+    display: block;
+    line-height: 0;
+    text-decoration: none;
+  }
+
+  &__search {
+    flex: 1;
+    min-width: 0;
+  }
+
+  &__actions {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    gap: $token-space-3;
+    color: $token-color-neutral-600;
+
+    .icon-link,
+    .icon-link__label,
+    .icon-link__icon {
+      color: $token-color-neutral-600;
+    }
+  }
+
+  // =========================================================================
+  // USP bar
+  // =========================================================================
+  &__usp {
+    display: flex;
+    justify-content: center;
+    gap: $token-space-5;
+    padding: $token-space-2 $token-space-4;
+    background: $token-color-neutral-500;
+    font-family: $token-font-family-body;
+    font-size: $token-font-size-xs;
+    font-weight: $token-font-weight-semibold;
+    color: $token-color-neutral-300;
+  }
+
+  &__usp-item {
+    white-space: nowrap;
+  }
+
+  // =========================================================================
+  // Responsive
+  // =========================================================================
+  @media (max-width: 768px) {
+    &__bar-inner {
+      flex-wrap: wrap;
+      gap: $token-space-3;
+      padding: $token-space-2 $token-space-3;
+    }
+
+    &__logo {
+      order: 1;
+    }
+
+    &__actions {
+      order: 2;
+      margin-left: auto;
+      gap: $token-space-2;
+    }
+
+    &__search {
+      order: 3;
+      flex-basis: 100%;
+    }
+
+    &__usp {
+      gap: $token-space-3;
+      font-size: $token-font-size-xs;
+      overflow-x: auto;
+      scrollbar-width: none;
+
+      &::-webkit-scrollbar {
+        display: none;
+      }
+    }
+  }
+}

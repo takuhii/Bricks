@@ -1,0 +1,120 @@
+{
+  "font": {
+    "family": {
+      "heading": {
+        "$value": "'Helvetica Neue', Arial, sans-serif",
+        "$type": "fontFamily",
+        "$description": "Heading font family",
+        "$extensions": {
+          "brand-swappable": true,
+          "css-var": "--font-heading"
+        }
+      },
+      "body": {
+        "$value": "'Helvetica Neue', Arial, sans-serif",
+        "$type": "fontFamily",
+        "$description": "Body font family",
+        "$extensions": {
+          "brand-swappable": true,
+          "css-var": "--font-body"
+        }
+      }
+    },
+    "weight": {
+      "normal": {
+        "$value": "400",
+        "$type": "fontWeight",
+        "$description": "Normal font weight"
+      },
+      "medium": {
+        "$value": "500",
+        "$type": "fontWeight",
+        "$description": "Medium font weight"
+      },
+      "semibold": {
+        "$value": "600",
+        "$type": "fontWeight",
+        "$description": "Semibold font weight"
+      },
+      "bold": {
+        "$value": "700",
+        "$type": "fontWeight",
+        "$description": "Bold font weight"
+      }
+    },
+    "size": {
+      "xs": {
+        "$value": "12px",
+        "$type": "dimension",
+        "$description": "Extra small font size"
+      },
+      "sm": {
+        "$value": "14px",
+        "$type": "dimension",
+        "$description": "Small font size"
+      },
+      "base": {
+        "$value": "16px",
+        "$type": "dimension",
+        "$description": "Base font size"
+      },
+      "lg": {
+        "$value": "18px",
+        "$type": "dimension",
+        "$description": "Large font size"
+      },
+      "xl": {
+        "$value": "20px",
+        "$type": "dimension",
+        "$description": "Extra large font size"
+      },
+      "2xl": {
+        "$value": "24px",
+        "$type": "dimension",
+        "$description": "2x large font size"
+      },
+      "3xl": {
+        "$value": "28px",
+        "$type": "dimension",
+        "$description": "3x large font size"
+      },
+      "4xl": {
+        "$value": "34px",
+        "$type": "dimension",
+        "$description": "4x large font size"
+      },
+      "5xl": {
+        "$value": "44px",
+        "$type": "dimension",
+        "$description": "5x large font size"
+      }
+    }
+  },
+  "line-height": {
+    "tight": {
+      "$value": "1.2",
+      "$type": "number",
+      "$description": "Tight line height"
+    },
+    "snug": {
+      "$value": "1.3",
+      "$type": "number",
+      "$description": "Snug line height"
+    },
+    "normal": {
+      "$value": "1.4",
+      "$type": "number",
+      "$description": "Normal line height"
+    },
+    "relaxed": {
+      "$value": "1.5",
+      "$type": "number",
+      "$description": "Relaxed line height"
+    },
+    "loose": {
+      "$value": "1.6",
+      "$type": "number",
+      "$description": "Loose line height"
+    }
+  }
+}

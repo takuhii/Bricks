@@ -1,0 +1,676 @@
+@use 'tokens' as *;
+@use 'presets' as *;
+@forward 'tokens';
+@forward 'presets';
+
+// Styled System - Component variant definitions
+// Component styling mixins and variants using SCSS
+
+// Button Styled Variants
+@mixin button-styled($variant: 'primary', $size: 'medium') {
+  @include preset-interactive-base;
+
+  // Size variants
+  @if $size == 'small' {
+    padding: $token-space-2 $token-space-3;
+    font-size: $token-font-size-sm;
+    line-height: 1.25;
+  } @else if $size == 'large' {
+    padding: $token-space-4 $token-space-6;
+    font-size: $token-font-size-lg;
+    line-height: 1.5;
+  } @else {
+    padding: $token-space-3 $token-space-4;
+    font-size: $token-font-size-base;
+    line-height: 1.5;
+  }
+
+  // Style variants
+  @if $variant == 'primary' {
+    @include preset-button-primary;
+  } @else if $variant == 'secondary' {
+    @include preset-button-secondary;
+  } @else if $variant == 'outline' {
+    @include preset-button-outline;
+  } @else if $variant == 'ghost' {
+    @include preset-button-ghost;
+  } @else if $variant == 'danger' {
+    @include preset-interactive-base;
+    background: $token-color-error;
+    color: $token-color-neutral-600;
+    border: 1px solid $token-color-error;
+
+    &:hover:not(:disabled) {
+      background: $token-color-error-dark-10;
+      border-color: $token-color-error-dark-10;
+    }
+
+    &:active:not(:disabled) {
+      background: $token-color-error-dark;
+    }
+  }
+
+  border-radius: $token-radius-base;
+  font-family: $token-font-family-body;
+  font-weight: $token-font-weight-semibold;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+}
+
+// Card Styled Variants
+@mixin card-styled($variant: 'elevated') {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+
+  @if $variant == 'elevated' {
+    @include preset-card-elevated;
+  } @else if $variant == 'outlined' {
+    @include preset-card-outlined;
+  } @else if $variant == 'filled' {
+    @include preset-card-filled;
+  }
+}
+
+// Banner Styled Variants
+@mixin banner-styled($variant: 'info') {
+  display: flex;
+  align-items: center;
+  padding: $token-space-4;
+  border-radius: $token-radius-base;
+  gap: $token-space-3;
+  font-size: $token-font-size-sm;
+  font-family: $token-font-family-body;
+
+  @if $variant == 'info' {
+    @include preset-status-info;
+  } @else if $variant == 'success' {
+    @include preset-status-success;
+  } @else if $variant == 'warning' {
+    @include preset-status-warning;
+  } @else if $variant == 'error' {
+    @include preset-status-error;
+  }
+}
+
+// Accordion Styled Variants
+@mixin accordion-styled($variant: 'default') {
+  border: 1px solid $token-color-neutral-400;
+  border-radius: $token-radius-base;
+  overflow: hidden;
+
+  @if $variant == 'filled' {
+    background: $token-color-neutral-500;
+  }
+}
+
+@mixin accordion-group-styled($variant: 'default') {
+  display: flex;
+  flex-direction: column;
+
+  @if $variant == 'bordered' {
+    gap: 1px;
+    border: 1px solid $token-color-neutral-400;
+    border-radius: $token-radius-base;
+    overflow: hidden;
+
+    .accordion-item {
+      border: none;
+      border-radius: 0;
+
+      &:not(:last-child) {
+        border-bottom: 1px solid $token-color-neutral-400;
+      }
+    }
+  } @else if $variant == 'filled' {
+    gap: $token-space-2;
+
+    .accordion-item {
+      background: $token-color-neutral-500;
+      border-radius: $token-radius-base;
+    }
+  }
+}
+
+// Checkbox Styled Variants
+@mixin checkbox-styled($state: 'default') {
+  display: inline-flex;
+  align-items: flex-start;
+  gap: $token-space-2;
+  cursor: pointer;
+  font-family: $token-font-family-body;
+  font-size: $token-font-size-base;
+  line-height: $token-line-height-relaxed;
+
+  @if $state == 'disabled' {
+    opacity: 0.6;
+    cursor: not-allowed;
+  }
+
+  .checkbox__box {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 18px;
+    height: 18px;
+    border: 2px solid $token-color-neutral-300;
+    border-radius: 3px;
+    background: $token-color-neutral-600;
+    transition: all $token-transition-base;
+    flex-shrink: 0;
+    margin-top: 2px;
+
+    @if $state == 'invalid' {
+      border-color: $token-color-error;
+    }
+  }
+}
+
+// Grid Styled Variants (Simple Grid)
+@mixin grid-styled($variant: 'default') {
+  display: grid;
+
+  @if $variant == 'compact' {
+    gap: $token-space-2;
+  } @else if $variant == 'default' {
+    gap: $token-space-4;
+  } @else if $variant == 'comfortable' {
+    gap: $token-space-6;
+  }
+}
+
+// Responsive grid columns
+@mixin grid-responsive-columns($columns) {
+  @if map-has-key($columns, xs) {
+    grid-template-columns: repeat(#{map-get($columns, xs)}, 1fr);
+  }
+
+  @media (min-width: 640px) {
+    @if map-has-key($columns, sm) {
+      grid-template-columns: repeat(#{map-get($columns, sm)}, 1fr);
+    }
+  }
+
+  @media (min-width: 768px) {
+    @if map-has-key($columns, md) {
+      grid-template-columns: repeat(#{map-get($columns, md)}, 1fr);
+    }
+  }
+
+  @media (min-width: 1024px) {
+    @if map-has-key($columns, lg) {
+      grid-template-columns: repeat(#{map-get($columns, lg)}, 1fr);
+    }
+  }
+
+  @media (min-width: 1280px) {
+    @if map-has-key($columns, xl) {
+      grid-template-columns: repeat(#{map-get($columns, xl)}, 1fr);
+    }
+  }
+}
+
+// Grid Layout Styled Variants
+@mixin grid-layout-styled($variant: 'default') {
+  display: grid;
+
+  @if $variant == 'compact' {
+    gap: $token-space-2;
+  } @else if $variant == 'default' {
+    gap: $token-space-4;
+  } @else if $variant == 'comfortable' {
+    gap: $token-space-6;
+  }
+}
+
+@mixin grid-item-styled {
+  min-width: 0;
+  min-height: 0;
+}
+
+// Responsive grid mixins
+@mixin grid-responsive($property, $values) {
+  @if map-has-key($values, xs) {
+    #{$property}: map-get($values, xs);
+  }
+
+  @media (min-width: 640px) {
+    @if map-has-key($values, sm) {
+      #{$property}: map-get($values, sm);
+    }
+  }
+
+  @media (min-width: 768px) {
+    @if map-has-key($values, md) {
+      #{$property}: map-get($values, md);
+    }
+  }
+
+  @media (min-width: 1024px) {
+    @if map-has-key($values, lg) {
+      #{$property}: map-get($values, lg);
+    }
+  }
+
+  @media (min-width: 1280px) {
+    @if map-has-key($values, xl) {
+      #{$property}: map-get($values, xl);
+    }
+  }
+}
+
+// Flag Styled Variants
+@mixin flag-styled($variant: 'default', $size: 'medium') {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: $token-radius-base;
+  font-weight: $token-font-weight-medium;
+  white-space: nowrap;
+
+  @if $size == 'small' {
+    padding: $token-space-1 $token-space-2;
+    font-size: $token-font-size-xs;
+    line-height: $token-line-height-tight;
+  } @else if $size == 'medium' {
+    padding: $token-space-2 $token-space-3;
+    font-size: $token-font-size-sm;
+    line-height: $token-line-height-snug;
+  } @else if $size == 'large' {
+    padding: $token-space-3 $token-space-4;
+    font-size: $token-font-size-base;
+    line-height: $token-line-height-normal;
+  }
+
+  @if $variant == 'default' {
+    background: $token-color-neutral-500;
+    color: $token-color-neutral-100;
+    border: 1px solid $token-color-neutral-400;
+  } @else if $variant == 'primary' {
+    background: $token-color-primary;
+    color: $token-color-neutral-600;
+  } @else if $variant == 'secondary' {
+    background: $token-color-neutral-300;
+    color: $token-color-neutral-600;
+  } @else if $variant == 'success' {
+    background: $token-color-success;
+    color: $token-color-neutral-600;
+  } @else if $variant == 'warning' {
+    background: $token-color-accent-orange;
+    color: $token-color-neutral-600;
+  } @else if $variant == 'error' {
+    background: $token-color-error;
+    color: $token-color-neutral-600;
+  } @else if $variant == 'info' {
+    background: $token-color-primary-light;
+    color: $token-color-primary-hover;
+    border: 1px solid $token-color-primary;
+  }
+
+  &.flag--disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+}
+
+// Fieldset Styled Variants
+@mixin fieldset-styled($size: 'medium') {
+  border: 1px solid $token-color-neutral-400;
+  border-radius: $token-radius-md;
+  margin: 0;
+
+  @if $size == 'small' {
+    padding: $token-space-3;
+  } @else if $size == 'medium' {
+    padding: $token-space-4;
+  } @else if $size == 'large' {
+    padding: $token-space-6;
+  }
+
+  &.fieldset--disabled {
+    opacity: 0.6;
+    background: $token-color-neutral-500;
+  }
+}
+
+@mixin fieldset-legend-styled($size: 'medium') {
+  font-weight: $token-font-weight-semibold;
+  color: $token-color-neutral-100;
+  padding: 0 $token-space-2;
+  margin-left: -$token-space-2;
+
+  @if $size == 'small' {
+    font-size: $token-font-size-sm;
+    margin-bottom: $token-space-2;
+  } @else if $size == 'medium' {
+    font-size: $token-font-size-base;
+    margin-bottom: $token-space-3;
+  } @else if $size == 'large' {
+    font-size: $token-font-size-lg;
+    margin-bottom: $token-space-4;
+  }
+}
+
+@mixin fieldset-content-styled($size: 'medium') {
+  display: flex;
+  flex-direction: column;
+
+  @if $size == 'small' {
+    gap: $token-space-2;
+  } @else if $size == 'medium' {
+    gap: $token-space-3;
+  } @else if $size == 'large' {
+    gap: $token-space-4;
+  }
+}
+
+// Drawer Styled Variants
+@mixin drawer-styled($placement: 'right', $size: 'medium') {
+  position: fixed;
+  background: $token-color-neutral-600;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+
+  @if $placement == 'left' {
+    top: 0;
+    left: 0;
+    height: 100vh;
+    transform: translateX(-100%);
+    &.drawer--visible {
+      transform: translateX(0);
+    }
+  } @else if $placement == 'right' {
+    top: 0;
+    right: 0;
+    height: 100vh;
+    transform: translateX(100%);
+    &.drawer--visible {
+      transform: translateX(0);
+    }
+  } @else if $placement == 'top' {
+    top: 0;
+    left: 0;
+    width: 100vw;
+    transform: translateY(-100%);
+    &.drawer--visible {
+      transform: translateY(0);
+    }
+  } @else if $placement == 'bottom' {
+    top: auto;
+    bottom: 0;
+    left: 0;
+    width: 100vw;
+    transform: translateY(100%);
+    &.drawer--visible {
+      transform: translateY(0);
+    }
+  }
+
+  @if $placement == 'left' or $placement == 'right' {
+    @if $size == 'small' {
+      width: 320px;
+    } @else if $size == 'medium' {
+      width: 480px;
+    } @else if $size == 'large' {
+      width: 640px;
+    } @else if $size == 'full' {
+      width: 100vw;
+    }
+  } @else {
+    @if $size == 'small' {
+      height: 200px;
+    } @else if $size == 'medium' {
+      height: 400px;
+    } @else if $size == 'large' {
+      height: 600px;
+    } @else if $size == 'full' {
+      height: 100vh;
+    }
+  }
+
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+@mixin drawer-overlay-styled {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 999;
+  opacity: 0;
+  transition: opacity 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+
+  &.drawer-overlay--visible {
+    opacity: 1;
+  }
+}
+
+@mixin drawer-header-styled {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: $token-space-4;
+  border-bottom: 1px solid $token-color-neutral-400;
+  background: $token-color-neutral-500;
+}
+
+@mixin drawer-content-styled {
+  flex: 1;
+  padding: $token-space-4;
+  overflow-y: auto;
+}
+
+@mixin drawer-footer-styled {
+  padding: $token-space-4;
+  border-top: 1px solid $token-color-neutral-400;
+  background: $token-color-neutral-500;
+}
+
+// Form Styled Variants
+@mixin form-styled($spacing: 'default') {
+  display: flex;
+  flex-direction: column;
+
+  @if $spacing == 'compact' {
+    gap: $token-space-2;
+  } @else if $spacing == 'default' {
+    gap: $token-space-4;
+  } @else if $spacing == 'comfortable' {
+    gap: $token-space-6;
+  }
+
+  &.form--disabled {
+    opacity: 0.6;
+    pointer-events: none;
+  }
+}
+
+@mixin form-field-group-styled {
+  display: flex;
+  flex-direction: column;
+  gap: $token-space-2;
+}
+
+@mixin form-actions-styled($alignment: 'left') {
+  display: flex;
+  gap: $token-space-3;
+  margin-top: $token-space-4;
+
+  @if $alignment == 'right' {
+    justify-content: flex-end;
+  } @else if $alignment == 'center' {
+    justify-content: center;
+  } @else if $alignment == 'space-between' {
+    justify-content: space-between;
+  }
+}
+
+// Divider Styled Variants
+@mixin divider-styled($variant: 'solid', $size: 'medium') {
+  border: none;
+  margin: 0;
+
+  @if $variant == 'solid' {
+    border-top: 1px solid $token-color-neutral-400;
+  } @else if $variant == 'dashed' {
+    border-top: 1px dashed $token-color-neutral-400;
+  } @else if $variant == 'dotted' {
+    border-top: 1px dotted $token-color-neutral-400;
+  }
+
+  @if $size == 'small' {
+    margin: $token-space-2 0;
+  } @else if $size == 'medium' {
+    margin: $token-space-4 0;
+  } @else if $size == 'large' {
+    margin: $token-space-6 0;
+  }
+
+  &.divider--vertical {
+    border-top: none;
+    display: inline-block;
+    height: 1em;
+    vertical-align: middle;
+
+    @if $variant == 'solid' {
+      border-left: 1px solid $token-color-neutral-400;
+    } @else if $variant == 'dashed' {
+      border-left: 1px dashed $token-color-neutral-400;
+    } @else if $variant == 'dotted' {
+      border-left: 1px dotted $token-color-neutral-400;
+    }
+
+    @if $size == 'small' {
+      margin: 0 $token-space-2;
+    } @else if $size == 'medium' {
+      margin: 0 $token-space-4;
+    } @else if $size == 'large' {
+      margin: 0 $token-space-6;
+    }
+  }
+}
+
+// Breadcrumbs Styled Variants
+@mixin breadcrumbs-styled {
+  .breadcrumbs__list {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    flex-wrap: wrap;
+    gap: $token-space-2;
+  }
+
+  .breadcrumbs__item {
+    display: flex;
+    align-items: center;
+    gap: $token-space-2;
+  }
+
+  .breadcrumbs__link {
+    @include preset-body-small;
+    color: $token-color-neutral-300;
+    text-decoration: none;
+    transition: color $token-transition-base;
+
+    &:hover:not(.breadcrumbs__link--current) {
+      color: $token-color-primary;
+      text-decoration: underline;
+    }
+
+    &:focus {
+      outline: 2px solid $token-color-primary;
+      outline-offset: 2px;
+      border-radius: 2px;
+    }
+
+    &--current {
+      color: $token-color-neutral-100;
+      font-weight: $token-font-weight-semibold;
+      cursor: default;
+    }
+  }
+
+  .breadcrumbs__separator {
+    color: $token-color-neutral-400;
+    font-size: $token-font-size-sm;
+    user-select: none;
+  }
+}
+
+// Form Field Styled Variants
+@mixin form-field-styled($variant: 'default') {
+  @include preset-form-field;
+
+  @if $variant == 'invalid' {
+    border-color: $token-color-error;
+
+    &:focus {
+      border-color: $token-color-error;
+      box-shadow: 0 0 0 3px $token-color-error-a10;
+    }
+  } @else if $variant == 'success' {
+    border-color: $token-color-success;
+
+    &:focus {
+      border-color: $token-color-success;
+      box-shadow: 0 0 0 3px $token-color-success-a10;
+    }
+  }
+}
+
+// Utility Classes Generator
+@mixin generate-styled-utilities {
+  .text-heading-large {
+    @include preset-heading-large;
+  }
+  .text-heading-medium {
+    @include preset-heading-medium;
+  }
+  .text-heading-small {
+    @include preset-heading-small;
+  }
+  .text-body-large {
+    @include preset-body-large;
+  }
+  .text-body-medium {
+    @include preset-body-medium;
+  }
+  .text-body-small {
+    @include preset-body-small;
+  }
+  .text-caption {
+    @include preset-caption;
+  }
+
+  .flex-center {
+    @include preset-flex-center;
+  }
+  .flex-between {
+    @include preset-flex-between;
+  }
+  .flex-column {
+    @include preset-flex-column;
+  }
+  .container {
+    @include preset-container;
+  }
+
+  .transition-fast {
+    @include preset-transition-fast;
+  }
+  .transition-medium {
+    @include preset-transition-medium;
+  }
+  .transition-slow {
+    @include preset-transition-slow;
+  }
+}

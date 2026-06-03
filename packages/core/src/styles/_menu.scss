@@ -1,0 +1,212 @@
+@use 'tokens' as *;
+
+.menu {
+  display: flex;
+
+  &--vertical {
+    flex-direction: column;
+
+    .menu__list {
+      flex-direction: column;
+      align-items: stretch;
+    }
+
+    .menu-item__link,
+    .menu-sub__trigger {
+      width: 100%;
+    }
+
+    .menu-sub__menu {
+      position: static;
+      margin-top: $token-space-1;
+      margin-left: $token-space-4;
+      padding: 0;
+      border: none;
+      border-left: 2px solid $token-color-primary-light;
+      border-radius: 0;
+      box-shadow: none;
+      background: transparent;
+    }
+  }
+
+  &__list {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    gap: $token-space-1;
+    align-items: center;
+  }
+
+  &--small .menu__list {
+    gap: $token-space-1;
+  }
+  &--medium .menu__list {
+    gap: $token-space-1;
+  }
+  &--large .menu__list {
+    gap: $token-space-2;
+  }
+}
+
+.menu-item {
+  &__link {
+    display: flex;
+    align-items: center;
+    gap: $token-space-2;
+    padding: $token-space-2 $token-space-3;
+    text-decoration: none;
+    color: $token-color-gray-700;
+    border-radius: $token-radius-sm;
+    transition: all $token-transition-fast;
+    cursor: pointer;
+    border: none;
+    background: transparent;
+    font-family: $token-font-family-body;
+    font-size: $token-font-size-base;
+
+    &:hover {
+      background-color: $token-color-gray-100;
+      color: $token-color-gray-800;
+    }
+
+    &:focus-visible {
+      outline: 2px solid $token-color-primary;
+      outline-offset: 2px;
+    }
+
+    &--selected {
+      background-color: $token-color-primary-a08;
+      color: $token-color-primary;
+      font-weight: $token-font-weight-semibold;
+    }
+  }
+
+  &__icon {
+    flex-shrink: 0;
+  }
+  &__content {
+    flex: 1;
+    text-align: left;
+  }
+}
+
+// --- Size modifiers for items ---
+.menu--small {
+  .menu-item__link,
+  .menu-sub__trigger {
+    padding: $token-space-1 $token-space-2;
+    font-size: $token-font-size-sm;
+  }
+
+  .menu-group__title {
+    font-size: $token-font-size-xs;
+  }
+}
+
+.menu--large {
+  .menu-item__link,
+  .menu-sub__trigger {
+    padding: $token-space-3 $token-space-4;
+    font-size: $token-font-size-lg;
+  }
+
+  .menu-group__title {
+    font-size: $token-font-size-base;
+  }
+}
+
+// --- Group ---
+.menu-group {
+  &__title {
+    font-family: $token-font-family-body;
+    font-weight: $token-font-weight-semibold;
+    font-size: $token-font-size-sm;
+    color: $token-color-neutral-300;
+    padding: $token-space-1 $token-space-3;
+    margin-bottom: $token-space-1;
+  }
+
+  &__list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: $token-space-1;
+  }
+}
+
+// --- Divider ---
+.menu-divider {
+  padding: $token-space-1 0;
+
+  &__line {
+    border: none;
+    border-top: 1px solid $token-color-neutral-400;
+    margin: 0;
+  }
+}
+
+// --- Submenu ---
+.menu-sub {
+  position: relative;
+
+  &__trigger {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: $token-space-2;
+    padding: $token-space-2 $token-space-3;
+    background: transparent;
+    border: none;
+    color: $token-color-gray-700;
+    cursor: pointer;
+    border-radius: $token-radius-sm;
+    transition: all $token-transition-fast;
+    font-family: $token-font-family-body;
+    font-size: $token-font-size-base;
+
+    &:hover {
+      background-color: $token-color-gray-100;
+      color: $token-color-gray-800;
+    }
+
+    &:focus-visible {
+      outline: 2px solid $token-color-primary;
+      outline-offset: 2px;
+    }
+
+    &--expanded {
+      background-color: $token-color-primary-a08;
+      color: $token-color-primary;
+    }
+  }
+
+  &__title {
+    text-align: left;
+  }
+
+  &__chevron {
+    flex-shrink: 0;
+    transition: transform $token-transition-base;
+  }
+
+  &__menu {
+    list-style: none;
+    margin: 0;
+    padding: $token-space-2;
+    background: $token-color-neutral-600;
+    border: 1px solid $token-color-border;
+    border-radius: $token-radius-md;
+    box-shadow: $token-shadow-md;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 200px;
+    z-index: $token-z-dropdown;
+    display: flex;
+    flex-direction: column;
+    gap: $token-space-1;
+  }
+}

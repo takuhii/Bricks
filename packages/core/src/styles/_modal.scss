@@ -1,0 +1,108 @@
+@use 'tokens' as *;
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: $token-color-overlay;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: $token-z-modal;
+}
+
+.modal {
+  // Reset native <dialog> styles
+  border: none;
+  padding: 0;
+  margin: 0;
+  max-width: none;
+  inset: auto;
+
+  background: $token-color-neutral-600;
+  border-radius: $token-radius-md;
+  box-shadow: $token-shadow-modal;
+  max-height: 90vh;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+
+  // Size variants
+  &--small {
+    width: 90%;
+    max-width: 400px;
+  }
+  &--medium {
+    width: 90%;
+    max-width: 600px;
+  }
+  &--large {
+    width: 90%;
+    max-width: 800px;
+  }
+  &--full {
+    width: 95%;
+    height: 95%;
+    max-width: none;
+    max-height: none;
+  }
+
+  &__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: $token-space-4 $token-space-6;
+    border-bottom: 1px solid $token-color-border;
+
+    &--close-left {
+      flex-direction: row-reverse;
+    }
+  }
+
+  &__title {
+    font-weight: $token-font-weight-semibold;
+    font-size: $token-font-size-lg;
+    color: $token-color-text;
+    margin: 0;
+  }
+
+  &__close {
+    background: none;
+    border: none;
+    font-size: $token-font-size-xl;
+    color: $token-color-text-muted;
+    cursor: pointer;
+    padding: $token-space-2;
+    border-radius: $token-radius-sm;
+    transition:
+      color $token-transition-base,
+      background-color $token-transition-base;
+    line-height: 1;
+
+    &:hover {
+      color: $token-color-text;
+      background-color: $token-color-gray-100;
+    }
+
+    &:focus {
+      outline: 2px solid $token-color-primary;
+      outline-offset: 2px;
+    }
+  }
+
+  &__content {
+    padding: $token-space-6;
+    overflow-y: auto;
+    flex: 1;
+  }
+
+  &__footer {
+    padding: $token-space-4 $token-space-6;
+    border-top: 1px solid $token-color-border;
+    display: flex;
+    gap: $token-space-3;
+    justify-content: flex-end;
+  }
+}

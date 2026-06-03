@@ -1,0 +1,45 @@
+@use 'styled' as *;
+
+.flag {
+  @include flag-styled();
+
+  &--default {
+    @include flag-styled('default');
+  }
+
+  &--primary {
+    @include flag-styled('primary');
+  }
+
+  &--secondary {
+    @include flag-styled('secondary');
+  }
+
+  &--success {
+    @include flag-styled('success');
+  }
+
+  &--warning {
+    @include flag-styled('warning');
+  }
+
+  &--error {
+    @include flag-styled('error');
+  }
+
+  &--info {
+    @include flag-styled('info');
+  }
+
+  &--small {
+    // Size handled in mixin
+  }
+
+  &--medium {
+    // Size handled in mixin
+  }
+
+  &--large {
+    // Size handled in mixin
+  }
+}

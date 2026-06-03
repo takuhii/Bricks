@@ -1,0 +1,49 @@
+@use 'tokens' as *;
+
+.unordered-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+
+  // Size variants
+  &--small {
+    font-size: $token-font-size-sm;
+    gap: $token-space-2;
+  }
+  &--medium {
+    font-size: $token-font-size-base;
+    gap: $token-space-3;
+  }
+  &--large {
+    font-size: $token-font-size-lg;
+    gap: $token-space-4;
+  }
+
+  // Variant styles
+  &--compact {
+    gap: $token-space-2;
+  }
+  &--comfortable {
+    gap: $token-space-5;
+  }
+
+  // List item
+  &__item {
+    display: flex;
+    align-items: flex-start;
+    color: $token-color-text;
+    margin-bottom: $token-space-3;
+
+    &::before {
+      content: '';
+      display: inline-block;
+      width: 6px;
+      height: 6px;
+      background-color: $token-color-text-muted;
+      border-radius: 50%;
+      margin-right: $token-space-4;
+      margin-top: $token-space-2;
+      flex-shrink: 0;
+    }
+  }
+}

@@ -1,0 +1,32 @@
+// Functional accent colors and their pre-computed derived values.
+// These are NOT brand-swappable — they represent semantic meaning
+// (success, warning, error) and stay consistent across themes.
+//
+// Derived values are pre-computed here instead of using Sass darken()/lighten()
+// so they can be safely moved to CSS custom properties in the future.
+
+// --- Green (success) ---
+$accent-green: #00a651;
+$accent-green-light-bg: #8dffc4; // lighten(#00a651, 45%)
+$accent-green-dark: #000d06; // darken(#00a651, 30%)
+$accent-green-a10: rgba(0, 166, 81, 0.1);
+$accent-green-a15: rgba(0, 166, 81, 0.15);
+
+// --- Red (error / danger) ---
+$accent-red: #d62828;
+$accent-red-light-bg: #f7d3d3; // lighten(#d62828, 40%)
+$accent-red-hover: #b42222; // darken(#d62828, 8%)
+$accent-red-dark-10: #ab2020; // darken(#d62828, 10%)
+$accent-red-active: #911b1b; // darken(#d62828, 16%)
+$accent-red-dark: #801818; // darken(#d62828, 20%)
+$accent-red-a10: rgba(214, 40, 40, 0.1);
+$accent-red-a15: rgba(214, 40, 40, 0.15);
+
+// --- Yellow (warning / notice) ---
+$accent-yellow: #ffcc00;
+$accent-yellow-light-bg: #fff0b3; // lighten(#ffcc00, 35%)
+$accent-yellow-icon: #b38f00; // darken(#ffcc00, 15%)
+$accent-yellow-dark: #332900; // darken(#ffcc00, 40%)
+
+// --- Orange ---
+$accent-orange: #ff7f00;

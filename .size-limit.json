@@ -1,0 +1,757 @@
+[
+  {
+    "name": "@bricks/core (full)",
+    "path": "packages/core/dist/index.mjs",
+    "limit": "50 kB",
+    "import": "*",
+    "ignore": [
+      "vue",
+      "@iconify/vue"
+    ]
+  },
+  {
+    "name": "@bricks/brand (full)",
+    "path": "packages/brand/dist/bricks-brand.es.js",
+    "limit": "52 kB",
+    "import": "*",
+    "ignore": [
+      "vue",
+      "@iconify/vue"
+    ]
+  },
+  {
+    "name": "WAccordion",
+    "path": "packages/core/dist/index.mjs",
+    "limit": "22 kB",
+    "import": "{ WAccordion }",
+    "ignore": [
+      "vue",
+      "@iconify/vue"
+    ]
+  },
+  {
+    "name": "WAccordionGroup",
+    "path": "packages/core/dist/index.mjs",
+    "limit": "22 kB",
+    "import": "{ WAccordionGroup }",
+    "ignore": [
+      "vue",
+      "@iconify/vue"
+    ]
+  },
+  {
+    "name": "WAccordionItem",
+    "path": "packages/core/dist/index.mjs",
+    "limit": "22 kB",
+    "import": "{ WAccordionItem }",
+    "ignore": [
+      "vue",
+      "@iconify/vue"
+    ]
+  },
+  {
+    "name": "WBackToTop",
+    "path": "packages/core/dist/index.mjs",
+    "limit": "22 kB",
+    "import": "{ WBackToTop }",
+    "ignore": [
+      "vue",
+      "@iconify/vue"
+    ]
+  },
+  {
+    "name": "WBanner",
+    "path": "packages/core/dist/index.mjs",
+    "limit": "22 kB",
+    "import": "{ WBanner }",
+    "ignore": [
+      "vue",
+      "@iconify/vue"
+    ]
+  },
+  {
+    "name": "WBreadcrumbs",
+    "path": "packages/core/dist/index.mjs",
+    "limit": "22 kB",
+    "import": "{ WBreadcrumbs }",
+    "ignore": [
+      "vue",
+      "@iconify/vue"
+    ]
+  },
+  {
+    "name": "WButton",
+    "path": "packages/core/dist/index.mjs",
+    "limit": "22 kB",
+    "import": "{ WButton }",
+    "ignore": [
+      "vue",
+      "@iconify/vue"
+    ]
+  },
+  {
+    "name": "WCard",
+    "path": "packages/core/dist/index.mjs",
+    "limit": "22 kB",
+    "import": "{ WCard }",
+    "ignore": [
+      "vue",
+      "@iconify/vue"
+    ]
+  },
+  {
+    "name": "WCarousel",
+    "path": "packages/core/dist/index.mjs",
+    "limit": "22 kB",
+    "import": "{ WCarousel }",
+    "ignore": [
+      "vue",
+      "@iconify/vue"
+    ]
+  },
+  {
+    "name": "WCategoryBubble",
+    "path": "packages/core/dist/index.mjs",
+    "limit": "22 kB",
+    "import": "{ WCategoryBubble }",
+    "ignore": [
+      "vue",
+      "@iconify/vue"
+    ]
+  },
+  {
+    "name": "WCheckbox",
+    "path": "packages/core/dist/index.mjs",
+    "limit": "22 kB",
+    "import": "{ WCheckbox }",
+    "ignore": [
+      "vue",
+      "@iconify/vue"
+    ]
+  },
+  {
+    "name": "WCloudinary",
+    "path": "packages/core/dist/index.mjs",
+    "limit": "22 kB",
+    "import": "{ WCloudinary }",
+    "ignore": [
+      "vue",
+      "@iconify/vue"
+    ]
+  },
+  {
+    "name": "WCloudinaryGallery",
+    "path": "packages/core/dist/index.mjs",
+    "limit": "22 kB",
+    "import": "{ WCloudinaryGallery }",
+    "ignore": [
+      "vue",
+      "@iconify/vue"
+    ]
+  },
+  {
+    "name": "WContentPanel",
+    "path": "packages/core/dist/index.mjs",
+    "limit": "22 kB",
+    "import": "{ WContentPanel }",
+    "ignore": [
+      "vue",
+      "@iconify/vue"
+    ]
+  },
+  {
+    "name": "WContentStrip",
+    "path": "packages/core/dist/index.mjs",
+    "limit": "22 kB",
+    "import": "{ WContentStrip }",
+    "ignore": [
+      "vue",
+      "@iconify/vue"
+    ]
+  },
+  {
+    "name": "WDivider",
+    "path": "packages/core/dist/index.mjs",
+    "limit": "22 kB",
+    "import": "{ WDivider }",
+    "ignore": [
+      "vue",
+      "@iconify/vue"
+    ]
+  },
+  {
+    "name": "WDrawer",
+    "path": "packages/core/dist/index.mjs",
+    "limit": "22 kB",
+    "import": "{ WDrawer }",
+    "ignore": [
+      "vue",
+      "@iconify/vue"
+    ]
+  },
+  {
+    "name": "WFieldset",
+    "path": "packages/core/dist/index.mjs",
+    "limit": "22 kB",
+    "import": "{ WFieldset }",
+    "ignore": [
+      "vue",
+      "@iconify/vue"
+    ]
+  },
+  {
+    "name": "WFilterSidebar",
+    "path": "packages/core/dist/index.mjs",
+    "limit": "22 kB",
+    "import": "{ WFilterSidebar }",
+    "ignore": [
+      "vue",
+      "@iconify/vue"
+    ]
+  },
+  {
+    "name": "WFlag",
+    "path": "packages/core/dist/index.mjs",
+    "limit": "22 kB",
+    "import": "{ WFlag }",
+    "ignore": [
+      "vue",
+      "@iconify/vue"
+    ]
+  },
+  {
+    "name": "WFooter",
+    "path": "packages/core/dist/index.mjs",
+    "limit": "22 kB",
+    "import": "{ WFooter }",
+    "ignore": [
+      "vue",
+      "@iconify/vue"
+    ]
+  },
+  {
+    "name": "WForm",
+    "path": "packages/core/dist/index.mjs",
+    "limit": "22 kB",
+    "import": "{ WForm }",
+    "ignore": [
+      "vue",
+      "@iconify/vue"
+    ]
+  },
+  {
+    "name": "WFormActions",
+    "path": "packages/core/dist/index.mjs",
+    "limit": "22 kB",
+    "import": "{ WFormActions }",
+    "ignore": [
+      "vue",
+      "@iconify/vue"
+    ]
+  },
+  {
+    "name": "WFormFieldGroup",
+    "path": "packages/core/dist/index.mjs",
+    "limit": "22 kB",
+    "import": "{ WFormFieldGroup }",
+    "ignore": [
+      "vue",
+      "@iconify/vue"
+    ]
+  },
+  {
+    "name": "WGrid",
+    "path": "packages/core/dist/index.mjs",
+    "limit": "22 kB",
+    "import": "{ WGrid }",
+    "ignore": [
+      "vue",
+      "@iconify/vue"
+    ]
+  },
+  {
+    "name": "WGridItem",
+    "path": "packages/core/dist/index.mjs",
+    "limit": "22 kB",
+    "import": "{ WGridItem }",
+    "ignore": [
+      "vue",
+      "@iconify/vue"
+    ]
+  },
+  {
+    "name": "WGridLayout",
+    "path": "packages/core/dist/index.mjs",
+    "limit": "22 kB",
+    "import": "{ WGridLayout }",
+    "ignore": [
+      "vue",
+      "@iconify/vue"
+    ]
+  },
+  {
+    "name": "WHeader",
+    "path": "packages/core/dist/index.mjs",
+    "limit": "22 kB",
+    "import": "{ WHeader }",
+    "ignore": [
+      "vue",
+      "@iconify/vue"
+    ]
+  },
+  {
+    "name": "WHomepageHero",
+    "path": "packages/core/dist/index.mjs",
+    "limit": "22 kB",
+    "import": "{ WHomepageHero }",
+    "ignore": [
+      "vue",
+      "@iconify/vue"
+    ]
+  },
+  {
+    "name": "WIconButton",
+    "path": "packages/core/dist/index.mjs",
+    "limit": "22 kB",
+    "import": "{ WIconButton }",
+    "ignore": [
+      "vue",
+      "@iconify/vue"
+    ]
+  },
+  {
+    "name": "WIconLink",
+    "path": "packages/core/dist/index.mjs",
+    "limit": "22 kB",
+    "import": "{ WIconLink }",
+    "ignore": [
+      "vue",
+      "@iconify/vue"
+    ]
+  },
+  {
+    "name": "WIcons",
+    "path": "packages/core/dist/index.mjs",
+    "limit": "22 kB",
+    "import": "{ WIcons }",
+    "ignore": [
+      "vue",
+      "@iconify/vue"
+    ]
+  },
+  {
+    "name": "WImage",
+    "path": "packages/core/dist/index.mjs",
+    "limit": "22 kB",
+    "import": "{ WImage }",
+    "ignore": [
+      "vue",
+      "@iconify/vue"
+    ]
+  },
+  {
+    "name": "WImageGallery",
+    "path": "packages/core/dist/index.mjs",
+    "limit": "22 kB",
+    "import": "{ WImageGallery }",
+    "ignore": [
+      "vue",
+      "@iconify/vue"
+    ]
+  },
+  {
+    "name": "WInput",
+    "path": "packages/core/dist/index.mjs",
+    "limit": "22 kB",
+    "import": "{ WInput }",
+    "ignore": [
+      "vue",
+      "@iconify/vue"
+    ]
+  },
+  {
+    "name": "WLink",
+    "path": "packages/core/dist/index.mjs",
+    "limit": "22 kB",
+    "import": "{ WLink }",
+    "ignore": [
+      "vue",
+      "@iconify/vue"
+    ]
+  },
+  {
+    "name": "WLogo",
+    "path": "packages/core/dist/index.mjs",
+    "limit": "22 kB",
+    "import": "{ WLogo }",
+    "ignore": [
+      "vue",
+      "@iconify/vue"
+    ]
+  },
+  {
+    "name": "WMegaNav",
+    "path": "packages/core/dist/index.mjs",
+    "limit": "22 kB",
+    "import": "{ WMegaNav }",
+    "ignore": [
+      "vue",
+      "@iconify/vue"
+    ]
+  },
+  {
+    "name": "WMenu",
+    "path": "packages/core/dist/index.mjs",
+    "limit": "22 kB",
+    "import": "{ WMenu }",
+    "ignore": [
+      "vue",
+      "@iconify/vue"
+    ]
+  },
+  {
+    "name": "WMessages",
+    "path": "packages/core/dist/index.mjs",
+    "limit": "22 kB",
+    "import": "{ WMessages }",
+    "ignore": [
+      "vue",
+      "@iconify/vue"
+    ]
+  },
+  {
+    "name": "WModal",
+    "path": "packages/core/dist/index.mjs",
+    "limit": "22 kB",
+    "import": "{ WModal }",
+    "ignore": [
+      "vue",
+      "@iconify/vue"
+    ]
+  },
+  {
+    "name": "WNewsletter",
+    "path": "packages/core/dist/index.mjs",
+    "limit": "22 kB",
+    "import": "{ WNewsletter }",
+    "ignore": [
+      "vue",
+      "@iconify/vue"
+    ]
+  },
+  {
+    "name": "WOrderedList",
+    "path": "packages/core/dist/index.mjs",
+    "limit": "22 kB",
+    "import": "{ WOrderedList }",
+    "ignore": [
+      "vue",
+      "@iconify/vue"
+    ]
+  },
+  {
+    "name": "WPageTitle",
+    "path": "packages/core/dist/index.mjs",
+    "limit": "22 kB",
+    "import": "{ WPageTitle }",
+    "ignore": [
+      "vue",
+      "@iconify/vue"
+    ]
+  },
+  {
+    "name": "WPagination",
+    "path": "packages/core/dist/index.mjs",
+    "limit": "22 kB",
+    "import": "{ WPagination }",
+    "ignore": [
+      "vue",
+      "@iconify/vue"
+    ]
+  },
+  {
+    "name": "WPriceBlock",
+    "path": "packages/core/dist/index.mjs",
+    "limit": "22 kB",
+    "import": "{ WPriceBlock }",
+    "ignore": [
+      "vue",
+      "@iconify/vue"
+    ]
+  },
+  {
+    "name": "WProductCard",
+    "path": "packages/core/dist/index.mjs",
+    "limit": "22 kB",
+    "import": "{ WProductCard }",
+    "ignore": [
+      "vue",
+      "@iconify/vue"
+    ]
+  },
+  {
+    "name": "WProductGrid",
+    "path": "packages/core/dist/index.mjs",
+    "limit": "22 kB",
+    "import": "{ WProductGrid }",
+    "ignore": [
+      "vue",
+      "@iconify/vue"
+    ]
+  },
+  {
+    "name": "WPromoGrid",
+    "path": "packages/core/dist/index.mjs",
+    "limit": "22 kB",
+    "import": "{ WPromoGrid }",
+    "ignore": [
+      "vue",
+      "@iconify/vue"
+    ]
+  },
+  {
+    "name": "WPromoItem",
+    "path": "packages/core/dist/index.mjs",
+    "limit": "22 kB",
+    "import": "{ WPromoItem }",
+    "ignore": [
+      "vue",
+      "@iconify/vue"
+    ]
+  },
+  {
+    "name": "WQuantitySelector",
+    "path": "packages/core/dist/index.mjs",
+    "limit": "22 kB",
+    "import": "{ WQuantitySelector }",
+    "ignore": [
+      "vue",
+      "@iconify/vue"
+    ]
+  },
+  {
+    "name": "WRadio",
+    "path": "packages/core/dist/index.mjs",
+    "limit": "22 kB",
+    "import": "{ WRadio }",
+    "ignore": [
+      "vue",
+      "@iconify/vue"
+    ]
+  },
+  {
+    "name": "WRadioGroup",
+    "path": "packages/core/dist/index.mjs",
+    "limit": "22 kB",
+    "import": "{ WRadioGroup }",
+    "ignore": [
+      "vue",
+      "@iconify/vue"
+    ]
+  },
+  {
+    "name": "WRatingStars",
+    "path": "packages/core/dist/index.mjs",
+    "limit": "22 kB",
+    "import": "{ WRatingStars }",
+    "ignore": [
+      "vue",
+      "@iconify/vue"
+    ]
+  },
+  {
+    "name": "WScreenReaderOnly",
+    "path": "packages/core/dist/index.mjs",
+    "limit": "22 kB",
+    "import": "{ WScreenReaderOnly }",
+    "ignore": [
+      "vue",
+      "@iconify/vue"
+    ]
+  },
+  {
+    "name": "WSearch",
+    "path": "packages/core/dist/index.mjs",
+    "limit": "22 kB",
+    "import": "{ WSearch }",
+    "ignore": [
+      "vue",
+      "@iconify/vue"
+    ]
+  },
+  {
+    "name": "WSelect",
+    "path": "packages/core/dist/index.mjs",
+    "limit": "22 kB",
+    "import": "{ WSelect }",
+    "ignore": [
+      "vue",
+      "@iconify/vue"
+    ]
+  },
+  {
+    "name": "WSlider",
+    "path": "packages/core/dist/index.mjs",
+    "limit": "22 kB",
+    "import": "{ WSlider }",
+    "ignore": [
+      "vue",
+      "@iconify/vue"
+    ]
+  },
+  {
+    "name": "WStatusLink",
+    "path": "packages/core/dist/index.mjs",
+    "limit": "22 kB",
+    "import": "{ WStatusLink }",
+    "ignore": [
+      "vue",
+      "@iconify/vue"
+    ]
+  },
+  {
+    "name": "WStickyBanner",
+    "path": "packages/core/dist/index.mjs",
+    "limit": "22 kB",
+    "import": "{ WStickyBanner }",
+    "ignore": [
+      "vue",
+      "@iconify/vue"
+    ]
+  },
+  {
+    "name": "WSwitch",
+    "path": "packages/core/dist/index.mjs",
+    "limit": "22 kB",
+    "import": "{ WSwitch }",
+    "ignore": [
+      "vue",
+      "@iconify/vue"
+    ]
+  },
+  {
+    "name": "WTabs",
+    "path": "packages/core/dist/index.mjs",
+    "limit": "22 kB",
+    "import": "{ WTabs }",
+    "ignore": [
+      "vue",
+      "@iconify/vue"
+    ]
+  },
+  {
+    "name": "WTagManager",
+    "path": "packages/core/dist/index.mjs",
+    "limit": "22 kB",
+    "import": "{ WTagManager }",
+    "ignore": [
+      "vue",
+      "@iconify/vue"
+    ]
+  },
+  {
+    "name": "WTextarea",
+    "path": "packages/core/dist/index.mjs",
+    "limit": "22 kB",
+    "import": "{ WTextarea }",
+    "ignore": [
+      "vue",
+      "@iconify/vue"
+    ]
+  },
+  {
+    "name": "WTextBlock",
+    "path": "packages/core/dist/index.mjs",
+    "limit": "22 kB",
+    "import": "{ WTextBlock }",
+    "ignore": [
+      "vue",
+      "@iconify/vue"
+    ]
+  },
+  {
+    "name": "WThemeProvider",
+    "path": "packages/core/dist/index.mjs",
+    "limit": "22 kB",
+    "import": "{ WThemeProvider }",
+    "ignore": [
+      "vue",
+      "@iconify/vue"
+    ]
+  },
+  {
+    "name": "WTitleBar",
+    "path": "packages/core/dist/index.mjs",
+    "limit": "22 kB",
+    "import": "{ WTitleBar }",
+    "ignore": [
+      "vue",
+      "@iconify/vue"
+    ]
+  },
+  {
+    "name": "WToast",
+    "path": "packages/core/dist/index.mjs",
+    "limit": "22 kB",
+    "import": "{ WToast }",
+    "ignore": [
+      "vue",
+      "@iconify/vue"
+    ]
+  },
+  {
+    "name": "WToolbar",
+    "path": "packages/core/dist/index.mjs",
+    "limit": "22 kB",
+    "import": "{ WToolbar }",
+    "ignore": [
+      "vue",
+      "@iconify/vue"
+    ]
+  },
+  {
+    "name": "WTooltip",
+    "path": "packages/core/dist/index.mjs",
+    "limit": "22 kB",
+    "import": "{ WTooltip }",
+    "ignore": [
+      "vue",
+      "@iconify/vue"
+    ]
+  },
+  {
+    "name": "WUnorderedList",
+    "path": "packages/core/dist/index.mjs",
+    "limit": "22 kB",
+    "import": "{ WUnorderedList }",
+    "ignore": [
+      "vue",
+      "@iconify/vue"
+    ]
+  },
+  {
+    "name": "WUSPBar",
+    "path": "packages/core/dist/index.mjs",
+    "limit": "22 kB",
+    "import": "{ WUSPBar }",
+    "ignore": [
+      "vue",
+      "@iconify/vue"
+    ]
+  },
+  {
+    "name": "WVideoPlayer",
+    "path": "packages/core/dist/index.mjs",
+    "limit": "22 kB",
+    "import": "{ WVideoPlayer }",
+    "ignore": [
+      "vue",
+      "@iconify/vue"
+    ]
+  },
+  {
+    "name": "CSS (core)",
+    "path": "packages/core/dist/**/*.css",
+    "limit": "17 kB"
+  }
+]

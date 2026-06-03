@@ -1,0 +1,54 @@
+import type { Meta, StoryObj } from '@storybook/vue3-vite';
+import WThemeProvider from '../../packages/core/src/components/WThemeProvider/WThemeProvider.vue';
+import WButton from '../../packages/core/src/components/WButton/WButton.vue';
+import WInput from '../../packages/core/src/components/WInput/WInput.vue';
+import WLink from '../../packages/core/src/components/WLink/WLink.vue';
+import { {{camelCase name}}Theme } from '../../packages/brand/src/themes';
+
+const meta: Meta<typeof WThemeProvider> = {
+  title: 'Themes/{{titleCase name}}',
+  component: WThemeProvider,
+  tags: ['autodocs'],
+  parameters: {
+    layout: 'fullscreen',
+    docs: {
+      description: {
+        component: `
+{{titleCase name}} brand theme. Uses \`{{primaryColor}}\` as the primary colour.
+
+\`\`\`vue
+import { WThemeProvider } from '@bricks/brand'
+import { {{camelCase name}}Theme } from '@bricks/brand'
+
+<WThemeProvider :theme="{{camelCase name}}Theme">
+  <!-- All child components use the {{titleCase name}} brand -->
+</WThemeProvider>
+\`\`\`
+        `,
+      },
+    },
+  },
+};
+
+export default meta;
+type Story = StoryObj<typeof WThemeProvider>;
+
+export const Default: Story = {
+  render: () => ({
+    components: { WThemeProvider, WButton, WInput, WLink },
+    setup() {
+      return { {{camelCase name}}Theme };
+    },
+    template: `
+      <WThemeProvider :theme="{{camelCase name}}Theme">
+        <div style="display: flex; flex-direction: column; gap: 16px; max-width: 400px; padding: 2rem;">
+          <h3>{{titleCase name}} theme</h3>
+          <WButton variant="primary">Primary button</WButton>
+          <WButton variant="outline">Outline button</WButton>
+          <WInput label="Email" placeholder="you@example.com" />
+          <WLink href="#">Standalone link</WLink>
+        </div>
+      </WThemeProvider>
+    `,
+  }),
+};

@@ -1,0 +1,31 @@
+@use 'styled' as *;
+
+.fieldset {
+  @include fieldset-styled();
+  width: 100%;
+  min-inline-size: 0;
+  box-sizing: border-box;
+
+  &--disabled {
+    opacity: 0.6;
+    background: $token-color-neutral-500;
+  }
+
+  &--small {
+    @include fieldset-styled('small');
+  }
+  &--medium {
+    @include fieldset-styled('medium');
+  }
+  &--large {
+    @include fieldset-styled('large');
+  }
+
+  &__legend {
+    @include fieldset-legend-styled();
+  }
+
+  &__content {
+    @include fieldset-content-styled();
+  }
+}

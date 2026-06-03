@@ -1,0 +1,25 @@
+import figma, { html } from '@figma/code-connect/html';
+
+/**
+ * Figma Code Connect for W{{pascalCase name}}.
+ * Replace the URL below with the link to the master component in your Figma library.
+ * Right-click the component → "Copy link".
+ */
+figma.connect(
+  'https://www.figma.com/design/REPLACE_WITH_FILE_ID?node-id=REPLACE_WITH_NODE_ID',
+  {
+    props: {
+      variant: figma.enum('Variant', {
+        Default: 'default',
+      }),
+    },
+    example: (props) =>
+      html`<script setup>
+          import { W{{pascalCase name}} } from '@bricks/core';
+        </script>
+
+        <W{{pascalCase name}} variant="${props.variant}">
+          Content
+        </W{{pascalCase name}}>`,
+  }
+);

@@ -1,0 +1,32 @@
+{
+  "name": "@bricks/figma-plugin",
+  "version": "0.1.1",
+  "private": true,
+  "description": "Figma plugin for bricks-bricks-v2 — design token sync, component audit, icon management, and theme preview",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "build": "vite build --config vite.config.plugin.ts && vite build --config vite.config.ui.ts",
+    "build:plugin": "vite build --config vite.config.plugin.ts",
+    "build:ui": "vite build --config vite.config.ui.ts",
+    "dev": "vite build --config vite.config.plugin.ts --watch",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "@bricks/tokens": "workspace:*",
+    "vue": "^3.5.0"
+  },
+  "devDependencies": {
+    "@figma/plugin-typings": "*",
+    "@tailwindcss/vite": "^4.1.0",
+    "@types/node": "^25.6.0",
+    "@vitejs/plugin-vue": "^6.0.1",
+    "fast-check": "^3.22.0",
+    "tailwindcss": "^4.1.0",
+    "typescript": "^5.9.2",
+    "vite": "^7.1.3",
+    "vite-plugin-singlefile": "^2.0.0",
+    "vitest": "^4.1.2"
+  }
+}

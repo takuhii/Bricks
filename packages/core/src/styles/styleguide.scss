@@ -1,0 +1,80 @@
+// Master styleguide entrypoint
+// Base tokens from the generated tokens package (replaces legacy _tokens.scss)
+@use '@bricks/tokens/scss';
+
+// Component-level tokens and utility functions (built on top of base tokens)
+@use 'component-tokens';
+
+// Style system (presets and styled import tokens internally)
+@use 'presets';
+@use 'styled' as styled;
+
+// Component styles
+@use 'typography';
+@use 'layout';
+@use 'buttons';
+@use 'cards';
+@use 'accordion';
+@use 'banner';
+@use 'breadcrumbs';
+@use 'checkbox';
+@use 'cloudinary';
+@use 'content-strip';
+@use 'carousel';
+@use 'category-bubble';
+@use 'divider';
+@use 'drawer';
+@use 'fieldset';
+@use 'flag';
+@use 'forms';
+@use 'footer';
+@use 'grid';
+@use 'grid-layout';
+@use 'gtm';
+@use 'header';
+@use 'homepage-hero';
+@use 'icon-button';
+@use 'icon-link';
+@use 'icons';
+@use 'image';
+@use 'image-gallery';
+@use 'input';
+@use 'link';
+@use 'logo';
+@use 'menu';
+@use 'mega-nav';
+@use 'messages';
+@use 'modal';
+@use 'newsletter';
+@use 'ordered-list';
+@use 'page-title';
+@use 'pagination';
+@use 'price-block';
+@use 'product-card';
+@use 'product-grid';
+@use 'promo-grid';
+@use 'quantity-selector';
+@use 'radio';
+@use 'rating-stars';
+@use 'screen-reader-only';
+@use 'search';
+@use 'select';
+@use 'slider';
+@use 'switch';
+@use 'sticky-banner';
+@use 'tabs';
+@use 'text-block';
+@use 'textarea';
+@use 'title-bar';
+@use 'toast';
+@use 'tooltip';
+@use 'toolbar';
+@use 'video-player';
+@use 'unordered-list';
+@use 'usp-bar';
+@use 'back-to-top';
+@use 'status-link';
+@use 'utilities';
+
+// Generate utility classes
+@include styled.generate-styled-utilities();

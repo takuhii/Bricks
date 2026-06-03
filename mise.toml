@@ -1,0 +1,3 @@
+[tools]
+node = "24"
+sonar-scanner-cli = "latest"

@@ -1,0 +1,26 @@
+import { mount } from '@vue/test-utils';
+import W{{pascalCase name}} from './W{{pascalCase name}}.vue';
+
+describe('W{{pascalCase name}}', () => {
+  it('renders with root class', () => {
+    const wrapper = mount(W{{pascalCase name}});
+    expect(wrapper.find('.{{kebabCase name}}').exists()).toBe(true);
+  });
+
+  it('applies default variant class', () => {
+    const wrapper = mount(W{{pascalCase name}});
+    expect(wrapper.classes()).toContain('{{kebabCase name}}--default');
+  });
+
+  it('renders default slot content', () => {
+    const wrapper = mount(W{{pascalCase name}}, {
+      slots: { default: '<p>Test content</p>' },
+    });
+    expect(wrapper.find('.{{kebabCase name}}__content p').text()).toBe('Test content');
+  });
+
+  it('does not render content wrapper when no slot', () => {
+    const wrapper = mount(W{{pascalCase name}});
+    expect(wrapper.find('.{{kebabCase name}}__content').exists()).toBe(false);
+  });
+});

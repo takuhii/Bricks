@@ -1,0 +1,100 @@
+@use 'tokens' as *;
+
+.sticky-banner {
+  width: 100%;
+  position: relative;
+  z-index: $token-z-sticky;
+  transition: box-shadow $token-transition-base;
+  will-change: position, top;
+
+  &--stuck {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    box-shadow: $token-shadow-md;
+  }
+
+  &__inner {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: $token-space-1;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: $token-space-2 $token-space-4;
+    min-height: 36px;
+  }
+
+  &__link {
+    display: flex;
+    align-items: center;
+    gap: $token-space-1;
+    text-decoration: none;
+    color: inherit;
+
+    &:hover {
+      opacity: 0.9;
+    }
+
+    &:focus-visible {
+      outline: 2px solid currentColor;
+      outline-offset: 2px;
+    }
+  }
+
+  &__text {
+    font-family: $token-font-family-body;
+    font-size: $token-font-size-sm;
+    font-weight: $token-font-weight-semibold;
+    text-align: center;
+  }
+
+  &__arrow {
+    flex-shrink: 0;
+  }
+
+  &__close {
+    position: absolute;
+    right: $token-space-3;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: none;
+    border: none;
+    color: inherit;
+    cursor: pointer;
+    padding: $token-space-1;
+    border-radius: $token-radius-sm;
+    opacity: 0.7;
+    transition: opacity $token-transition-base;
+
+    &:hover {
+      opacity: 1;
+    }
+
+    &:focus-visible {
+      outline: 2px solid currentColor;
+      outline-offset: 2px;
+    }
+  }
+
+  // Variant: primary (red)
+  &--primary {
+    background: #c8102e;
+    color: $token-color-neutral-600;
+  }
+
+  // Variant: dark
+  &--dark {
+    background: $token-color-neutral-100;
+    color: $token-color-neutral-600;
+  }
+
+  // Variant: custom — styled via inline styles
+  &--custom {
+    background-repeat: no-repeat;
+  }
+}

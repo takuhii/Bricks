@@ -1,0 +1,80 @@
+@use 'styled' as *;
+
+.button {
+  @include button-styled();
+
+  // --- Sizes ---
+  &--small {
+    @include button-styled('primary', 'small');
+    min-height: 32px;
+  }
+
+  &--medium {
+    @include button-styled('primary', 'medium');
+    min-height: 40px;
+  }
+
+  &--large {
+    @include button-styled('primary', 'large');
+    min-height: 48px;
+  }
+
+  // --- Variants (colors only, no sizing) ---
+  &--primary {
+    @include preset-button-primary;
+  }
+
+  &--secondary {
+    @include preset-button-secondary;
+  }
+
+  &--outline {
+    @include preset-button-outline;
+  }
+
+  &--ghost {
+    @include preset-button-ghost;
+  }
+
+  &--danger {
+    background: $token-color-error;
+    color: $token-color-neutral-600;
+    border-color: $token-color-error;
+
+    &:hover:not(:disabled) {
+      background: $token-color-error-hover;
+      border-color: $token-color-error-hover;
+    }
+
+    &:active:not(:disabled) {
+      background: $token-color-error-active;
+    }
+  }
+
+  // --- Loading ---
+  &--loading {
+    pointer-events: none;
+  }
+
+  &__spinner {
+    position: absolute;
+    animation: spin 1s linear infinite;
+  }
+
+  &__content {
+    transition: opacity $token-transition-base;
+
+    &--hidden {
+      opacity: 0;
+    }
+  }
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}

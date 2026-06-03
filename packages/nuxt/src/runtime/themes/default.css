@@ -1,0 +1,12 @@
+:root {
+  --brand-primary: #004E9B;
+  --brand-primary-dark: #003c7a;
+  --brand-primary-light: #336fbf;
+  --brand-primary-active: #002c5c;
+  --brand-primary-light-bg: #dce8f5;
+  --brand-primary-a10: rgba(0, 78, 155, 0.10);
+  --brand-primary-a15: rgba(0, 78, 155, 0.15);
+  --brand-primary-a08: rgba(0, 78, 155, 0.08);
+  --font-heading: "Helvetica Neue", Arial, sans-serif;
+  --font-body: "Helvetica Neue", Arial, sans-serif;
+}

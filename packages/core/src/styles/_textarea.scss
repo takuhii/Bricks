@@ -1,0 +1,97 @@
+@use 'styled' as *;
+
+.w-textarea {
+  display: flex;
+  flex-direction: column;
+  gap: $token-space-1;
+
+  &__label {
+    @include preset-form-label;
+  }
+
+  &__required {
+    color: $token-color-error;
+    margin-left: 0.15em;
+  }
+
+  &__wrapper {
+    display: flex;
+  }
+
+  &__input {
+    @include form-field-styled();
+    width: 100%;
+    border-color: $token-color-neutral-300;
+  }
+
+  // --- Sizes ---
+  &--small {
+    .w-textarea__input {
+      font-size: $token-font-size-sm;
+      padding: $token-space-1 $token-space-2;
+    }
+    .w-textarea__label {
+      font-size: $token-font-size-sm;
+    }
+  }
+
+  &--medium {
+    .w-textarea__input {
+      font-size: $token-font-size-base;
+    }
+  }
+
+  &--large {
+    .w-textarea__input {
+      font-size: $token-font-size-lg;
+      padding: $token-space-3 $token-space-4;
+    }
+    .w-textarea__label {
+      font-size: $token-font-size-lg;
+    }
+  }
+
+  // --- States ---
+  &--valid {
+    .w-textarea__input {
+      @include form-field-styled('success');
+    }
+  }
+
+  &--invalid {
+    .w-textarea__input {
+      @include form-field-styled('invalid');
+    }
+  }
+
+  &--disabled {
+    opacity: 0.7;
+  }
+
+  // --- Footer ---
+  &__footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: $token-space-2;
+  }
+
+  &__helper {
+    font-size: $token-font-size-sm;
+    color: $token-color-neutral-300;
+    margin: 0;
+
+    &--valid {
+      color: $token-color-success;
+    }
+    &--invalid {
+      color: $token-color-error;
+    }
+  }
+
+  &__count {
+    font-size: $token-font-size-xs;
+    color: $token-color-neutral-300;
+    margin-left: auto;
+  }
+}

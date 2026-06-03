@@ -1,0 +1,48 @@
+@use 'styled' as *;
+
+.form {
+  @include form-styled();
+
+  &--compact {
+    @include form-styled('compact');
+  }
+  &--default {
+    @include form-styled('default');
+  }
+  &--comfortable {
+    @include form-styled('comfortable');
+  }
+}
+
+.form-field-group {
+  @include form-field-group-styled;
+}
+
+.form-actions {
+  @include form-actions-styled();
+
+  &--left {
+    @include form-actions-styled('left');
+  }
+  &--right {
+    @include form-actions-styled('right');
+  }
+  &--center {
+    @include form-actions-styled('center');
+  }
+  &--space-between {
+    @include form-actions-styled('space-between');
+  }
+}
+
+// Legacy form field styles
+.input,
+.select,
+textarea {
+  @include form-field-styled();
+  width: 100%;
+}
+
+.label {
+  @include preset-form-label;
+}

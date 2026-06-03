@@ -1,0 +1,12 @@
+@use 'styled' as *;
+
+.breadcrumbs {
+  @include breadcrumbs-styled;
+
+  &__arrow {
+    display: inline-block;
+    vertical-align: middle;
+    color: $token-color-neutral-300;
+    transition: color $token-transition-base;
+  }
+}

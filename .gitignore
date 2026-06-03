@@ -1,0 +1,66 @@
+# Dependencies
+node_modules
+.pnpm-store
+.pnp.*
+
+# Build outputs
+dist
+storybook-static
+docs/.vitepress/dist
+docs/.vitepress/cache
+
+# Turborepo
+.turbo
+
+# SonarQube
+.scannerwork
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# IDE files
+.idea
+.antigravity
+.kiro
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage
+
+# Test results
+test-results.json
+jest-test-results.json
+
+# Compatibility symlink (created by CI and local dev)
+/src
+
+# VRT reports (generated, not tracked)
+vrt-report/
+
+# Generated files
+dependency-graph.html
+
+# VRT baselines (stored in S3, not git)
+__screenshots__/
+.vrt-cache/
+
+# VRT manifest — this file IS tracked (do not ignore)
+# vrt-baselines.json is committed alongside code changes
+!vrt-baselines.json
+
+# TODO
+TODO.md
+docs/PROJECT_IMPROVEMENTS.md
+
+# Publishing
+scripts/publish.sh

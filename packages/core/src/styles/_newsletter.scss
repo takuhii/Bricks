@@ -1,0 +1,39 @@
+@use 'tokens' as *;
+
+.newsletter {
+  width: 100%;
+  background: $token-color-primary;
+  padding: $token-space-5 $token-space-4;
+
+  &__inner {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  &__error {
+    display: flex;
+    align-items: center;
+    gap: $token-space-2;
+    margin: $token-space-2 0 0;
+    font-family: $token-font-family-body;
+    font-size: $token-font-size-sm;
+    color: $token-color-neutral-600;
+  }
+
+  &__success {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: $token-space-3;
+    padding: $token-space-4 0;
+  }
+
+  &__success-icon {
+    color: $token-color-success;
+  }
+
+  @media (max-width: 480px) {
+    padding: $token-space-4 $token-space-3;
+  }
+}

@@ -1,0 +1,118 @@
+@use 'tokens' as *;
+
+.image-gallery {
+  display: flex;
+  flex-direction: column;
+  gap: $token-space-3;
+  width: 100%;
+
+  // Main image area
+  &__main {
+    position: relative;
+    display: flex;
+    align-items: center;
+    background: $token-color-neutral-500;
+    border-radius: $token-radius-md;
+    overflow: hidden;
+  }
+
+  &__image {
+    width: 100%;
+  }
+
+  // Nav arrows
+  &__nav {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: $token-radius-full;
+    border: none;
+    background: rgba(255, 255, 255, 0.9);
+    color: $token-color-neutral-200;
+    cursor: pointer;
+    box-shadow: $token-shadow-sm;
+    transition: all $token-transition-base;
+
+    &:hover:not(:disabled) {
+      background: $token-color-neutral-600;
+      box-shadow: $token-shadow-md;
+    }
+
+    &:disabled {
+      opacity: 0.3;
+      cursor: not-allowed;
+    }
+
+    &:focus-visible {
+      outline: 2px solid $token-color-primary;
+      outline-offset: 2px;
+    }
+
+    &--prev {
+      left: $token-space-3;
+    }
+
+    &--next {
+      right: $token-space-3;
+    }
+  }
+
+  // Thumbnails
+  &__thumbnails {
+    display: flex;
+    gap: $token-space-2;
+    overflow-x: auto;
+    scrollbar-width: none;
+
+    &::-webkit-scrollbar {
+      display: none;
+    }
+  }
+
+  &__thumb {
+    flex: 0 0 auto;
+    width: 64px;
+    height: 64px;
+    padding: 0;
+    border: 2px solid transparent;
+    border-radius: $token-radius-sm;
+    overflow: hidden;
+    cursor: pointer;
+    background: $token-color-neutral-500;
+    transition: border-color $token-transition-base;
+
+    &:hover {
+      border-color: $token-color-neutral-300;
+    }
+
+    &--active {
+      border-color: $token-color-primary;
+    }
+
+    &:focus-visible {
+      outline: 2px solid $token-color-primary;
+      outline-offset: 2px;
+    }
+  }
+
+  &__thumb-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  // Counter
+  &__counter {
+    text-align: center;
+    font-family: $token-font-family-body;
+    font-size: $token-font-size-sm;
+    color: $token-color-neutral-300;
+  }
+}

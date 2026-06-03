@@ -1,0 +1,123 @@
+@use 'tokens' as *;
+
+.messages {
+  display: flex;
+  align-items: flex-start;
+  gap: $token-space-2;
+  padding: $token-space-3 $token-space-4;
+  border-radius: $token-radius-sm;
+  border: 1px solid;
+  font-family: $token-font-family-body;
+
+  // --- Intent variants ---
+  &--informative {
+    background-color: $token-color-primary-light-bg;
+    border-color: $token-color-primary-light;
+    color: $token-color-primary-hover;
+
+    .messages__icon {
+      color: $token-color-primary;
+    }
+  }
+
+  &--positive {
+    background-color: $token-color-success-light-bg;
+    border-color: $token-color-success;
+    color: $token-color-success-dark;
+
+    .messages__icon {
+      color: $token-color-success;
+    }
+  }
+
+  &--negative {
+    background-color: $token-color-error-light-bg;
+    border-color: $token-color-error;
+    color: $token-color-error-dark;
+
+    .messages__icon {
+      color: $token-color-error;
+    }
+  }
+
+  &--notice {
+    background-color: $token-color-warning-light-bg;
+    border-color: $token-color-warning;
+    color: $token-color-warning-dark;
+
+    .messages__icon {
+      color: $token-color-warning-icon;
+    }
+  }
+
+  // --- Size variants ---
+  &--small {
+    padding: $token-space-2 $token-space-3;
+    gap: $token-space-1;
+    font-size: $token-font-size-sm;
+
+    .messages__title {
+      font-size: $token-font-size-sm;
+    }
+  }
+
+  &--medium {
+    padding: $token-space-3 $token-space-4;
+    gap: $token-space-2;
+    font-size: $token-font-size-base;
+
+    .messages__title {
+      font-size: $token-font-size-base;
+    }
+  }
+
+  &--large {
+    padding: $token-space-4 $token-space-5;
+    gap: $token-space-3;
+    font-size: $token-font-size-lg;
+
+    .messages__title {
+      font-size: $token-font-size-lg;
+    }
+  }
+
+  &__icon {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 2px;
+  }
+
+  &__content {
+    flex: 1;
+    min-width: 0;
+  }
+
+  &__title {
+    font-weight: $token-font-weight-semibold;
+    margin-bottom: $token-space-1;
+    line-height: $token-line-height-tight;
+  }
+
+  &__message {
+    line-height: $token-line-height-relaxed;
+
+    p {
+      margin: 0;
+
+      &:not(:last-child) {
+        margin-bottom: $token-space-1;
+      }
+    }
+
+    a {
+      color: inherit;
+      text-decoration: underline;
+
+      &:hover {
+        text-decoration: none;
+      }
+    }
+  }
+}

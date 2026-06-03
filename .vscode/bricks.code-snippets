@@ -1,0 +1,92 @@
+{
+  "Bricks Component": {
+    "scope": "vue",
+    "prefix": "wcomp",
+    "description": "Bricks Vue component boilerplate",
+    "body": [
+      "<template>",
+      "  <div class=\"${1:component-name}\">",
+      "    <slot />",
+      "  </div>",
+      "</template>",
+      "",
+      "<script lang=\"ts\" setup>",
+      "export interface ${2:ComponentName}Props {",
+      "  /** ${3:Description} */",
+      "  ${4:propName}?: ${5:string};",
+      "}",
+      "",
+      "withDefaults(defineProps<${2}Props>(), {",
+      "  ${4}: undefined,",
+      "});",
+      "</script>"
+    ]
+  },
+  "Bricks Story": {
+    "scope": "typescript",
+    "prefix": "wstory",
+    "description": "Bricks Storybook story boilerplate",
+    "body": [
+      "import type { Meta, StoryObj } from '@storybook/vue3-vite';",
+      "import W${1:ComponentName} from '../../packages/core/src/components/W${1}.vue';",
+      "",
+      "const meta: Meta<typeof W${1}> = {",
+      "  title: 'Components/${1}',",
+      "  component: W${1},",
+      "  tags: ['autodocs'],",
+      "  parameters: {",
+      "    docs: {",
+      "      description: {",
+      "        component: '${2:Description}',",
+      "      },",
+      "    },",
+      "  },",
+      "};",
+      "",
+      "export default meta;",
+      "type Story = StoryObj<typeof W${1}>;",
+      "",
+      "export const Default: Story = {",
+      "  render: (args) => ({",
+      "    components: { W${1} },",
+      "    setup() {",
+      "      return { args };",
+      "    },",
+      "    template: '<W${1} v-bind=\"args\">${3:Content}</W${1}>',",
+      "  }),",
+      "};"
+    ]
+  },
+  "Bricks Test": {
+    "scope": "typescript",
+    "prefix": "wtest",
+    "description": "Bricks unit test boilerplate",
+    "body": [
+      "import { mount } from '@vue/test-utils';",
+      "import W${1:ComponentName} from '../packages/core/src/components/W${1}.vue';",
+      "",
+      "describe('W${1}', () => {",
+      "  it('renders with root class', () => {",
+      "    const wrapper = mount(W${1});",
+      "    expect(wrapper.find('.${2:class-name}').exists()).toBe(true);",
+      "  });",
+      "",
+      "  it('renders default slot content', () => {",
+      "    const wrapper = mount(W${1}, {",
+      "      slots: { default: 'Test content' },",
+      "    });",
+      "    expect(wrapper.text()).toContain('Test content');",
+      "  });",
+      "});"
+    ]
+  },
+  "Bricks Prop JSDoc": {
+    "scope": "vue,typescript",
+    "prefix": "wprop",
+    "description": "JSDoc prop comment",
+    "body": [
+      "/** ${1:Description} */",
+      "${2:propName}?: ${3:string};"
+    ]
+  }
+}

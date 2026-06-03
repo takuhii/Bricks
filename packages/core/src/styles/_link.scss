@@ -1,0 +1,104 @@
+@use 'tokens' as *;
+
+.link {
+  display: inline-flex;
+  align-items: center;
+  gap: $token-space-1;
+  font-family: $token-font-family-body;
+  font-size: inherit;
+  line-height: inherit;
+  font-weight: $token-font-weight-medium;
+  text-decoration: underline;
+  text-underline-offset: 0.125rem;
+  cursor: pointer;
+  border: none;
+  background: none;
+  padding: 0;
+  margin: 0;
+  appearance: none;
+  -webkit-appearance: none;
+  transition: color $token-transition-fast;
+
+  // Default variant (inline link)
+  &--default {
+    color: $token-color-primary;
+
+    &:hover {
+      color: $token-color-primary-hover;
+      text-decoration-thickness: 2px;
+    }
+
+    &:focus {
+      outline: 2px solid $token-color-primary;
+      outline-offset: 2px;
+      border-radius: 2px;
+    }
+
+    &:active {
+      color: $token-color-primary-active;
+    }
+
+    &:visited {
+      color: $token-color-primary-hover;
+    }
+  }
+
+  // Inverse variant (for dark backgrounds)
+  &--inverse {
+    color: $token-color-neutral-600;
+
+    &:hover {
+      color: $token-color-neutral-500;
+      text-decoration-thickness: 2px;
+    }
+
+    &:focus {
+      outline: 2px solid $token-color-neutral-600;
+      outline-offset: 2px;
+      border-radius: 2px;
+    }
+
+    &:active {
+      color: $token-color-neutral-400;
+    }
+  }
+
+  // Standalone variant (no underline by default)
+  &--standalone {
+    text-decoration: none;
+    color: $token-color-primary;
+
+    &:hover {
+      color: $token-color-primary-hover;
+      text-decoration: underline;
+      text-underline-offset: 0.125rem;
+    }
+
+    &:focus {
+      outline: 2px solid $token-color-primary;
+      outline-offset: 2px;
+      border-radius: 2px;
+    }
+
+    &:active {
+      color: $token-color-primary-active;
+    }
+  }
+
+  &__external-icon {
+    flex-shrink: 0;
+    margin-left: 2px;
+  }
+
+  // Disabled state
+  &:disabled {
+    color: $token-color-neutral-300;
+    cursor: not-allowed;
+    text-decoration: none;
+
+    &:hover {
+      color: $token-color-neutral-300;
+      text-decoration: none;
+    }
+  }
+}

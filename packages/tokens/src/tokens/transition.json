@@ -1,0 +1,19 @@
+{
+  "transition": {
+    "fast": {
+      "$value": "0.15s ease",
+      "$type": "transition",
+      "$description": "Fast transition"
+    },
+    "base": {
+      "$value": "0.2s ease",
+      "$type": "transition",
+      "$description": "Base transition"
+    },
+    "slow": {
+      "$value": "0.3s ease",
+      "$type": "transition",
+      "$description": "Slow transition"
+    }
+  }
+}

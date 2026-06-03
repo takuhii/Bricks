@@ -1,0 +1,166 @@
+@use 'tokens' as *;
+
+.w-pagination {
+  display: flex;
+  justify-content: center;
+
+  &__list {
+    display: flex;
+    align-items: center;
+    gap: $token-space-2;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  &__item {
+    display: flex;
+    align-items: center;
+  }
+
+  &__ellipsis {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 2.5rem;
+    min-height: 2.5rem;
+    padding: 0;
+    color: $token-color-text-muted;
+    font-size: $token-font-size-sm;
+    font-weight: $token-font-weight-medium;
+    line-height: 1;
+    cursor: default;
+  }
+
+  // Override button styles for pagination items
+  .button {
+    min-width: 2.5rem;
+    min-height: 2.5rem;
+    padding: $token-space-2;
+    font-weight: $token-font-weight-medium;
+    border-radius: $token-radius-md;
+    border: 1px solid transparent;
+
+    &--primary {
+      background-color: $token-color-primary;
+      color: $token-color-neutral-600;
+      border-color: $token-color-primary;
+
+      &:hover:not(:disabled) {
+        background-color: $token-color-primary-hover;
+        border-color: $token-color-primary-hover;
+      }
+    }
+
+    &--ghost {
+      background-color: transparent;
+      color: $token-color-text;
+      border-color: transparent;
+
+      &:hover:not(:disabled) {
+        background-color: $token-color-gray-100;
+        color: $token-color-text;
+      }
+
+      &:active:not(:disabled) {
+        background-color: $token-color-gray-200;
+      }
+    }
+
+    &:disabled {
+      opacity: 0.5;
+      cursor: not-allowed;
+    }
+  }
+
+  // Override icon button styles
+  .icon-button {
+    min-width: 2.5rem;
+    min-height: 2.5rem;
+    padding: $token-space-2;
+    border-radius: $token-radius-md;
+    border: 1px solid transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    &--ghost {
+      background-color: transparent;
+      color: $token-color-text;
+      border-color: transparent;
+
+      &:hover:not(:disabled) {
+        background-color: $token-color-gray-100;
+        color: $token-color-text;
+      }
+
+      &:active:not(:disabled) {
+        background-color: $token-color-gray-200;
+      }
+    }
+
+    &:disabled {
+      opacity: 0.5;
+      cursor: not-allowed;
+
+      &:hover {
+        background-color: transparent;
+      }
+    }
+
+    &__icon {
+      width: 1rem;
+      height: 1rem;
+    }
+  }
+
+  &--small {
+    .w-pagination__list {
+      gap: $token-space-1;
+    }
+
+    .w-pagination__ellipsis {
+      min-width: 2rem;
+      min-height: 2rem;
+      font-size: $token-font-size-xs;
+    }
+
+    .button,
+    .icon-button {
+      min-width: 2rem;
+      min-height: 2rem;
+      padding: $token-space-1;
+      font-size: $token-font-size-xs;
+
+      &__icon {
+        width: 0.875rem;
+        height: 0.875rem;
+      }
+    }
+  }
+
+  &--large {
+    .w-pagination__list {
+      gap: $token-space-3;
+    }
+
+    .w-pagination__ellipsis {
+      min-width: 3rem;
+      min-height: 3rem;
+      font-size: $token-font-size-base;
+    }
+
+    .button,
+    .icon-button {
+      min-width: 3rem;
+      min-height: 3rem;
+      padding: $token-space-3;
+      font-size: $token-font-size-base;
+
+      &__icon {
+        width: 1.25rem;
+        height: 1.25rem;
+      }
+    }
+  }
+}

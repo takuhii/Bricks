@@ -1,0 +1,46 @@
+@use 'tokens' as *;
+
+.w-title-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: $token-space-3;
+
+  &__heading {
+    margin: 0;
+    font-family: $token-font-family-heading;
+    font-weight: $token-font-weight-semibold;
+    color: $token-color-neutral-100;
+    flex: 1;
+    min-width: 0;
+  }
+
+  &__action {
+    flex-shrink: 0;
+  }
+
+  &--small {
+    padding: $token-space-2 0;
+    .w-title-bar__heading {
+      font-size: $token-font-size-base;
+    }
+  }
+
+  &--medium {
+    padding: $token-space-3 0;
+    .w-title-bar__heading {
+      font-size: $token-font-size-xl;
+    }
+  }
+
+  &--large {
+    padding: $token-space-4 0;
+    .w-title-bar__heading {
+      font-size: $token-font-size-2xl;
+    }
+  }
+
+  &--divider {
+    border-bottom: 1px solid $token-color-neutral-400;
+  }
+}
