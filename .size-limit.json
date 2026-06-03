@@ -10,7 +10,7 @@
     ]
   },
   {
-    "name": "@takuhii/bricks-brand (full)",
+    "name": "@takuhii/bricks (full)",
     "path": "packages/brand/dist/bricks-brand.es.js",
     "limit": "52 kB",
     "import": "*",

@@ -6,7 +6,7 @@
     "paths": {
       "@/*": ["packages/core/src/*"],
       "@takuhii/bricks-core": ["packages/core/src/index.ts"],
-      "@takuhii/bricks-brand": ["packages/brand/src/index.ts"]
+      "@takuhii/bricks": ["packages/brand/src/index.ts"]
     }
   },
   "include": ["packages/core/src", "packages/brand/src"],

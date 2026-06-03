@@ -113,7 +113,7 @@
 
   Bricks is now a Yarn 4 workspace monorepo with two packages:
   - **`@takuhii/bricks-core`** — debranded component library (71 components, composables, styles, types)
-  - **`@takuhii/bricks-brand`** — Bricks brand layer (themes, data defaults, assets) that re-exports everything from core
+  - **`@takuhii/bricks`** — Bricks brand layer (themes, data defaults, assets) that re-exports everything from core
 
   ### What's new
   - Turborepo for cached, dependency-aware builds
@@ -123,8 +123,8 @@
 
   ### Breaking changes
   - `WThemeProvider` no longer defaults to default blue — consumers should pass `:theme="defaultTheme"` if they rely on the default
-  - Internal import paths changed (`src/` → `packages/core/src/`) — no effect on consumers importing from `@takuhii/bricks-brand`
+  - Internal import paths changed (`src/` → `packages/core/src/`) — no effect on consumers importing from `@takuhii/bricks`
 
   ### No action required for most consumers
 
-  If you import from `@takuhii/bricks-brand`, everything continues to work unchanged. The brand package re-exports all components, composables, types, themes, and data from core.
+  If you import from `@takuhii/bricks`, everything continues to work unchanged. The brand package re-exports all components, composables, types, themes, and data from core.

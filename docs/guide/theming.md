@@ -13,7 +13,7 @@ Wrap your app (or a section) in `WThemeProvider` to apply a theme:
 ```vue
 <script setup>
 import { WThemeProvider, WButton } from '@takuhii/bricks-core';
-import { defaultTheme } from '@takuhii/bricks-brand';
+import { defaultTheme } from '@takuhii/bricks';
 </script>
 
 <template>
@@ -27,8 +27,8 @@ import { defaultTheme } from '@takuhii/bricks-brand';
 
 | Theme | Package | Description |
 |-------|---------|-------------|
-| `defaultTheme` | `@takuhii/bricks-brand` | Standard Bricks branding |
-| `solarTheme` | `@takuhii/bricks-brand` | Solar sub-brand |
+| `defaultTheme` | `@takuhii/bricks` | Standard Bricks branding |
+| `solarTheme` | `@takuhii/bricks` | Solar sub-brand |
 
 ## Creating a Custom Theme
 

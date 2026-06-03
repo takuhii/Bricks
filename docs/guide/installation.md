@@ -10,7 +10,7 @@
 
 | Package | Description |
 |---------|-------------|
-| `@takuhii/bricks-brand` | Branded layer (themes, data defaults) — depends on core |
+| `@takuhii/bricks` | Branded layer (themes, data defaults) — depends on core |
 | `@takuhii/bricks-core` | Debranded component library (70+ components) |
 | `@takuhii/bricks-tokens` | Design tokens compiled to SCSS, CSS, and TypeScript |
 | `@takuhii/bricks-tailwind` | Tailwind CSS v4 theme preset backed by tokens |
@@ -19,7 +19,7 @@
 
 ```bash
 # Full branded experience
-yarn add @takuhii/bricks-brand
+yarn add @takuhii/bricks
 
 # Core only (for custom branding)
 yarn add @takuhii/bricks-core

@@ -17,7 +17,7 @@ export default defineConfig({
       '@takuhii/bricks-tokens/scss': path.resolve(__dirname, 'packages/tokens/dist/scss/_tokens.scss'),
       '@': path.resolve(__dirname, 'packages/core/src'),
       '@takuhii/bricks-core': path.resolve(__dirname, 'packages/core/src/index.ts'),
-      '@takuhii/bricks-brand': path.resolve(__dirname, 'packages/brand/src/index.ts'),
+      '@takuhii/bricks': path.resolve(__dirname, 'packages/brand/src/index.ts'),
     },
   },
   css: {

@@ -1,6 +1,6 @@
 {
-  "name": "@takuhii/bricks-brand",
-  "version": "2.4.2",
+  "name": "@takuhii/bricks",
+  "version": "2.5.0",
   "description": "Vue 3 component library — themes, data, and assets on top of bricks-core",
   "license": "MIT",
   "type": "module",

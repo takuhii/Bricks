@@ -1,6 +1,6 @@
 {
   "name": "@takuhii/bricks-tailwind",
-  "version": "0.3.1",
+  "version": "0.4.0",
   "description": "Tailwind CSS v4 preset backed by @takuhii/bricks-tokens design tokens",
   "license": "MIT",
   "type": "module",

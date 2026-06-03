@@ -12,7 +12,7 @@ export default defineProject({
     alias: [
       { find: '@takuhii/bricks-tokens/scss', replacement: path.resolve(__dirname, 'packages/tokens/dist/scss/_tokens.scss') },
       { find: '@takuhii/bricks-core', replacement: path.resolve(__dirname, 'packages/core/src/index.ts') },
-      { find: '@takuhii/bricks-brand', replacement: path.resolve(__dirname, 'packages/brand/src/index.ts') },
+      { find: '@takuhii/bricks', replacement: path.resolve(__dirname, 'packages/brand/src/index.ts') },
       { find: '@', replacement: path.resolve(__dirname, 'packages/core/src') },
     ],
   },

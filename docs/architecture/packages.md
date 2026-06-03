@@ -6,7 +6,7 @@
 bricks/
 ├── packages/
 │   ├── core/          # @takuhii/bricks-core — debranded components
-│   ├── brand/        # @takuhii/bricks-brand — branded layer
+│   ├── brand/        # @takuhii/bricks — branded layer
 │   ├── tokens/        # @takuhii/bricks-tokens — design tokens
 │   ├── tailwind/      # @takuhii/bricks-tailwind — Tailwind preset
 │   └── vrt/           # @takuhii/bricks-vrt — visual regression testing (private)
@@ -30,7 +30,7 @@ The main component library. Contains 70+ Vue 3 components, composables, SCSS sty
 
 **Build output:** ES modules with `preserveModules` — each component is a separate `.mjs` file with co-located CSS.
 
-## @takuhii/bricks-brand
+## @takuhii/bricks
 
 Thin branded layer that re-exports everything from core plus:
 - `defaultTheme` / `solarTheme` — brand theme objects

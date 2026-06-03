@@ -6,7 +6,7 @@ A comprehensive Vue 3 component library — 71 production-ready components with 
 
 - **72+ Components** — forms, navigation, commerce, layout, promotional, and utility
 - **Vue 3** with Composition API and TypeScript
-- **Monorepo** — core components (`@takuhii/bricks-core`) + brand layer (`@takuhii/bricks-brand`)
+- **Monorepo** — core components (`@takuhii/bricks-core`) + brand layer (`@takuhii/bricks`)
 - **Swappable brand theming** via `WThemeProvider` (default theme or custom)
 - **Design tokens** — SCSS variables backed by CSS custom properties
 - **Tree-shakeable** — import only what you need
@@ -21,12 +21,12 @@ A comprehensive Vue 3 component library — 71 production-ready components with 
 |---|---|---|
 | `packages/tokens` | `@takuhii/bricks-tokens` | Design tokens compiled via Style Dictionary (SCSS, CSS, TS) |
 | `packages/core` | `@takuhii/bricks-core` | Components, composables, styles, types |
-| `packages/brand` | `@takuhii/bricks-brand` | Default theme, data defaults, assets + re-exports core |
+| `packages/brand` | `@takuhii/bricks` | Default theme, data defaults, assets + re-exports core |
 | `packages/nuxt` | `@takuhii/bricks-nuxt` | Nuxt 3 module — zero-config SSR-safe integration |
 | `packages/tailwind` | `@takuhii/bricks-tailwind` | Tailwind CSS v4 theme preset backed by tokens |
 
 ```
-@takuhii/bricks-brand (packages/brand)
+@takuhii/bricks (packages/brand)
   └── depends on → @takuhii/bricks-core (packages/core)
                       └── depends on → @takuhii/bricks-tokens (packages/tokens)
 ```
@@ -34,7 +34,7 @@ A comprehensive Vue 3 component library — 71 production-ready components with 
 ## Installation
 
 ```bash
-pnpm add @takuhii/bricks-brand
+pnpm add @takuhii/bricks
 ```
 
 ### Core only (no default data/theme)
@@ -48,16 +48,16 @@ pnpm add @takuhii/bricks-core
 ```ts
 // Import everything (disables tree-shaking)
 import { createApp } from 'vue'
-import Bricks from '@takuhii/bricks-brand'
-import '@takuhii/bricks-brand/styles'
+import Bricks from '@takuhii/bricks'
+import '@takuhii/bricks/styles'
 
 app.use(Bricks)
 ```
 
 ```ts
 // Import individual components (tree-shakeable)
-import { WButton, WHeader, WProductCard } from '@takuhii/bricks-brand'
-import '@takuhii/bricks-brand/styles'
+import { WButton, WHeader, WProductCard } from '@takuhii/bricks'
+import '@takuhii/bricks/styles'
 ```
 
 ```ts
@@ -162,10 +162,10 @@ import {
   defaultToolbarItems,
   defaultHeaderActions,
   defaultUSPItems,
-} from '@takuhii/bricks-brand'
+} from '@takuhii/bricks'
 ```
 
-Import and override as needed — sensible defaults for common page shell data. These are only available from `@takuhii/bricks-brand`, not the core.
+Import and override as needed — sensible defaults for common page shell data. These are only available from `@takuhii/bricks`, not the core.
 
 ## Performance
 
@@ -200,7 +200,7 @@ bricks/
 ├── packages/
 │   ├── tokens/             ← @takuhii/bricks-tokens (design tokens, Style Dictionary)
 │   ├── core/               ← @takuhii/bricks-core (components, composables, styles)
-│   ├── brand/             ← @takuhii/bricks-brand (default theme, data, assets)
+│   ├── brand/             ← @takuhii/bricks (default theme, data, assets)
 │   └── nuxt/              ← @takuhii/bricks-nuxt (Nuxt 3 module)
 ├── stories/                ← Storybook stories
 ├── tests/                  ← Unit tests

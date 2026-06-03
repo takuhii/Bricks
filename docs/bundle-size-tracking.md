@@ -50,4 +50,4 @@ If a component legitimately grows (new features, not a regression):
 
 Each `import` entry measures the **full dependency tree** for that import — not just the component file itself. This includes shared utilities, composables, and any internal components it uses. That's why even a simple component like `WButton` shows ~14 kB: it pulls in the shared runtime code that all components need.
 
-The **full bundle** entries (`@takuhii/bricks-core (full)`, `@takuhii/bricks-brand (full)`) measure the total size when importing everything. These are the numbers that matter most for apps that don't tree-shake.
+The **full bundle** entries (`@takuhii/bricks-core (full)`, `@takuhii/bricks (full)`) measure the total size when importing everything. These are the numbers that matter most for apps that don't tree-shake.

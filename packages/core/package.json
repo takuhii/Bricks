@@ -1,6 +1,6 @@
 {
   "name": "@takuhii/bricks-core",
-  "version": "2.4.2",
+  "version": "2.5.0",
   "description": "Vue 3 component library — the core of Bricks",
   "license": "MIT",
   "type": "module",

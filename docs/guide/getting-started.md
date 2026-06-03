@@ -6,7 +6,7 @@ Bricks is a Vue 3 component library built with TypeScript, SCSS, and design toke
 
 ```bash
 # Install the branded package (includes core)
-yarn add @takuhii/bricks-brand
+yarn add @takuhii/bricks
 
 # Or install core only (debranded)
 yarn add @takuhii/bricks-core

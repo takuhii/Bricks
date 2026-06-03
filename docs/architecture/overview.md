@@ -5,7 +5,7 @@ Bricks is a Yarn 4 monorepo orchestrated by Turborepo.
 ## Package Dependency Flow
 
 ```
-@takuhii/bricks-brand (branded layer)
+@takuhii/bricks (branded layer)
   └── @takuhii/bricks-core (components)
         └── @takuhii/bricks-tokens (design tokens)
 
@@ -20,7 +20,7 @@ Dependencies flow one way: `bricks → core → tokens`. The branded package nev
 | Package | Published | Purpose |
 |---------|-----------|---------|
 | `@takuhii/bricks-core` | ✅ | 70+ debranded Vue 3 components |
-| `@takuhii/bricks-brand` | ✅ | Branded themes and data defaults |
+| `@takuhii/bricks` | ✅ | Branded themes and data defaults |
 | `@takuhii/bricks-tokens` | ✅ | Design tokens (SCSS, CSS, TypeScript) |
 | `@takuhii/bricks-tailwind` | ✅ | Tailwind CSS v4 theme preset |
 | `@takuhii/bricks-vrt` | ❌ (private) | Visual regression testing tool |

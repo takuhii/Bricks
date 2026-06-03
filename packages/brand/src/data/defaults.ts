@@ -2,7 +2,7 @@
  * Default configuration data.
  *
  * Import these in consuming apps as sensible starting points:
- *   import { defaultFooterColumns, defaultSocialLinks } from '@takuhii/bricks-brand/data'
+ *   import { defaultFooterColumns, defaultSocialLinks } from '@takuhii/bricks/data'
  *
  * Override or extend as needed per-project.
  */

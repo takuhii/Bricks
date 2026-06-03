@@ -1,6 +1,6 @@
 {
   "name": "@takuhii/bricks-nuxt",
-  "version": "1.2.5",
+  "version": "1.3.0",
   "description": "Nuxt 3 module for zero-config Bricks integration — SSR-safe component registration, CSS injection, and theme support",
   "license": "MIT",
   "type": "module",
