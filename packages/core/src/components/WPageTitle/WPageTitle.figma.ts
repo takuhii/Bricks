@@ -6,7 +6,7 @@ figma.connect(
     props: {},
     example: () =>
       html`<script setup>
-          import { WPageTitle } from '@bricks/core';
+          import { WPageTitle } from '@takuhii/bricks-core';
         </script>
 
         <WPageTitle />`,

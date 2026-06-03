@@ -7,7 +7,7 @@ Figma plugin for the Bricks design system — design token sync, component audit
 ### Local development
 
 ```bash
-pnpm --filter @bricks/figma-plugin run build
+pnpm --filter @takuhii/bricks-figma-plugin run build
 ```
 
 Then in Figma desktop: **Plugins → Development → Import plugin from manifest** → select `tools/figma-plugin/manifest.json`.
@@ -23,7 +23,7 @@ Then in Figma desktop: **Plugins → Development → Import plugin from manifest
 
 ### Tokens Tab
 
-Bidirectional sync between Figma variables and `@bricks/tokens`.
+Bidirectional sync between Figma variables and `@takuhii/bricks-tokens`.
 
 - **Pull**: Export Figma color variables to Style Dictionary JSON
 - **Push**: Update Figma variables from code tokens
@@ -34,7 +34,7 @@ Bidirectional sync between Figma variables and `@bricks/tokens`.
 Audit coverage between Figma components and Vue implementations.
 
 - Scans the current document for local components
-- Compares against the `@bricks/core` component list
+- Compares against the `@takuhii/bricks-core` component list
 - Shows matched, code-only, and Figma-only components
 - Coverage percentage
 
@@ -86,10 +86,10 @@ Preview brand themes on selected frames.
 
 ```bash
 # Build both plugin code and UI
-pnpm --filter @bricks/figma-plugin run build
+pnpm --filter @takuhii/bricks-figma-plugin run build
 
 # Watch mode (rebuild on changes)
-pnpm --filter @bricks/figma-plugin run dev
+pnpm --filter @takuhii/bricks-figma-plugin run dev
 ```
 
 ### Architecture
@@ -135,7 +135,7 @@ The plugin uses `postMessage` for UI ↔ Sandbox communication. All messages are
 ### Testing
 
 ```bash
-pnpm --filter @bricks/figma-plugin run test
+pnpm --filter @takuhii/bricks-figma-plugin run test
 ```
 
 Pure utility modules (`utils.ts`, `component-matcher.ts`) are tested without Figma mocks. Modules that use the Figma API require a minimal `globalThis.figma` stub.

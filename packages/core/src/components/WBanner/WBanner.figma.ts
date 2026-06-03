@@ -19,7 +19,7 @@ figma.connect(
     },
     example: (props) =>
       html`<script setup>
-          import { WBanner } from '@bricks/core';
+          import { WBanner } from '@takuhii/bricks-core';
         </script>
 
         <WBanner

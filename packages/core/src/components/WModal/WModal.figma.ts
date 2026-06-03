@@ -19,7 +19,7 @@ figma.connect(
     example: (props) =>
       html`<script setup>
           import { ref } from 'vue';
-          import { WModal } from '@bricks/core';
+          import { WModal } from '@takuhii/bricks-core';
 
           const isOpen = ref(false);
         </script>

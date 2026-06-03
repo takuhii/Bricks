@@ -20,7 +20,7 @@ figma.connect(
     },
     example: (props) =>
       html`<script setup>
-          import { WSelect } from '@bricks/core';
+          import { WSelect } from '@takuhii/bricks-core';
 
           const options = [
             { value: 'relevance', label: 'Relevance' },

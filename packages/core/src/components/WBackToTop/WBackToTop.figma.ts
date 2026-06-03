@@ -6,7 +6,7 @@ figma.connect(
     props: {},
     example: () =>
       html`<script setup>
-          import { WBackToTop } from '@bricks/core';
+          import { WBackToTop } from '@takuhii/bricks-core';
         </script>
 
         <WBackToTop />`,

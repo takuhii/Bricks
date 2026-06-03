@@ -5,4 +5,4 @@
 ### Patch Changes
 
 - Updated dependencies [cee8a37]
-  - @bricks/tokens@2.1.2
+  - @takuhii/bricks-tokens@2.1.2

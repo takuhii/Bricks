@@ -16,8 +16,8 @@ export default defineProject({
   resolve: {
     alias: {
       '@': path.resolve(__dirname, 'packages/core/src'),
-      '@bricks/core': path.resolve(__dirname, 'packages/core/src/index.ts'),
-      '@bricks/brand': path.resolve(__dirname, 'packages/brand/src/index.ts'),
+      '@takuhii/bricks-core': path.resolve(__dirname, 'packages/core/src/index.ts'),
+      '@takuhii/bricks-brand': path.resolve(__dirname, 'packages/brand/src/index.ts'),
     },
   },
   css: {

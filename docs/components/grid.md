@@ -6,7 +6,7 @@ A responsive CSS grid container that provides a consistent column layout across 
 
 ```vue
 <script setup>
-import { WGrid, WGridItem } from '@bricks/core';
+import { WGrid, WGridItem } from '@takuhii/bricks-core';
 </script>
 
 <template>

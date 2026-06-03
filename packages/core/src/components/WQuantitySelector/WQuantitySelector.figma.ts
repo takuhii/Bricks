@@ -6,7 +6,7 @@ figma.connect(
     props: {},
     example: () =>
       html`<script setup>
-          import { WQuantitySelector } from '@bricks/core';
+          import { WQuantitySelector } from '@takuhii/bricks-core';
         </script>
 
         <WQuantitySelector />`,

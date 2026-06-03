@@ -12,8 +12,8 @@ Wrap your app (or a section) in `WThemeProvider` to apply a theme:
 
 ```vue
 <script setup>
-import { WThemeProvider, WButton } from '@bricks/core';
-import { defaultTheme } from '@bricks/brand';
+import { WThemeProvider, WButton } from '@takuhii/bricks-core';
+import { defaultTheme } from '@takuhii/bricks-brand';
 </script>
 
 <template>
@@ -27,15 +27,15 @@ import { defaultTheme } from '@bricks/brand';
 
 | Theme | Package | Description |
 |-------|---------|-------------|
-| `defaultTheme` | `@bricks/brand` | Standard Bricks branding |
-| `solarTheme` | `@bricks/brand` | Solar sub-brand |
+| `defaultTheme` | `@takuhii/bricks-brand` | Standard Bricks branding |
+| `solarTheme` | `@takuhii/bricks-brand` | Solar sub-brand |
 
 ## Creating a Custom Theme
 
 A theme is an object mapping token names to CSS values:
 
 ```ts
-import type { BrandTheme } from '@bricks/core';
+import type { BrandTheme } from '@takuhii/bricks-core';
 
 const myTheme: BrandTheme = {
   'color-primary': '#1a73e8',

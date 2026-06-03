@@ -6,7 +6,7 @@ figma.connect(
     props: {},
     example: () =>
       html`<script setup>
-          import { WTooltip } from '@bricks/core';
+          import { WTooltip } from '@takuhii/bricks-core';
         </script>
 
         <WTooltip />`,

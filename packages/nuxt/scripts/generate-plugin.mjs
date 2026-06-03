@@ -2,7 +2,7 @@
 /**
  * Generates the runtime plugin and type declarations from the bricks-core dist.
  *
- * Run this after adding new components to @bricks/core:
+ * Run this after adding new components to @takuhii/bricks-core:
  *   node packages/nuxt/scripts/generate-plugin.mjs
  *
  * Supports both dist layouts:
@@ -41,7 +41,7 @@ console.log(`Found ${uniqueComponents.length} components`);
 const imports = uniqueComponents
   .map(
     (name) =>
-      `import ${name} from '@bricks/core/components/${name}/${name}.vue.mjs';`,
+      `import ${name} from '@takuhii/bricks-core/components/${name}/${name}.vue.mjs';`,
   )
   .join('\n');
 
@@ -70,7 +70,7 @@ const typeDeclarations = uniqueComponents
   .join('\n');
 
 const typesContent = `/**
- * Auto-generated component type declarations for @bricks/nuxt.
+ * Auto-generated component type declarations for @takuhii/bricks-nuxt.
  * Provides template intellisense for globally registered Bricks components.
  */
 

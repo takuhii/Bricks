@@ -12,7 +12,7 @@ Ask a team member to share the plugin from **Plugins → Development** or instal
 
 Keep design tokens in sync between Figma and code.
 
-- **Pull** tokens from Figma variables into the `@bricks/tokens` package
+- **Pull** tokens from Figma variables into the `@takuhii/bricks-tokens` package
 - **Push** code token changes back to Figma variables
 - **Preview** diffs before applying
 

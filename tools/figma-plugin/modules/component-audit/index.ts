@@ -102,7 +102,7 @@ function getFigmaComponentNames(): string[] {
 
 /**
  * Gets the list of Vue component names from the default mappings.
- * This serves as the known set of implemented Vue components from @bricks/core.
+ * This serves as the known set of implemented Vue components from @takuhii/bricks-core.
  */
 function getVueComponentNames(): string[] {
   return DEFAULT_COMPONENT_MAPPINGS.map((m) => m.vueName);

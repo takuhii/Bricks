@@ -1,15 +1,15 @@
 /**
- * @bricks/tailwind
+ * @takuhii/bricks-tailwind
  *
- * Tailwind CSS v4 theme preset backed by @bricks/tokens.
+ * Tailwind CSS v4 theme preset backed by @takuhii/bricks-tokens.
  *
  * In Tailwind v4, theming is done via CSS @theme blocks rather than JS config.
  * This module exports token metadata for programmatic use cases.
  *
  * Usage (CSS-first approach — recommended):
  *   @import "tailwindcss";
- *   @import "@bricks/tailwind/css";
- *   @import "@bricks/tokens/css";
+ *   @import "@takuhii/bricks-tailwind/css";
+ *   @import "@takuhii/bricks-tokens/css";
  *
  * This gives you utility classes like:
  *   bg-primary        → var(--token-color-primary)

@@ -6,7 +6,7 @@ figma.connect(
     props: {},
     example: () =>
       html`<script setup>
-          import { WAccordionItem } from '@bricks/core';
+          import { WAccordionItem } from '@takuhii/bricks-core';
         </script>
 
         <WAccordionItem />`,

@@ -6,7 +6,7 @@ figma.connect(
     props: {},
     example: () =>
       html`<script setup>
-          import { WPriceBlock } from '@bricks/core';
+          import { WPriceBlock } from '@takuhii/bricks-core';
         </script>
 
         <WPriceBlock />`,

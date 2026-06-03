@@ -1,5 +1,5 @@
+import { defaultTheme } from '@takuhii/bricks-brand';
 import { mount } from '@vue/test-utils';
-import { defaultTheme } from '@bricks/brand';
 import WThemeProvider from '../WThemeProvider/WThemeProvider.vue';
 import type { BrandTheme } from '../../themes/index';
 

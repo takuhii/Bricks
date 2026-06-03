@@ -11,7 +11,7 @@
 - Props use TypeScript interfaces, not runtime prop validation.
 - Components are prefixed with `W` (e.g., `WButton.vue`, `WModal.vue`).
 - Each component has a corresponding Storybook story and unit test.
-- SCSS styling uses `$token-*` variables from `@bricks/tokens/scss`.
+- SCSS styling uses `$token-*` variables from `@takuhii/bricks-tokens/scss`.
 
 ## Token Usage
 - Always reference tokens via SCSS variables (`$token-color-primary`) or CSS custom properties (`var(--token-color-primary)`).

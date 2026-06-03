@@ -17,7 +17,7 @@ figma.connect(
     },
     example: (props) =>
       html`<script setup>
-          import { WProductCard } from '@bricks/core';
+          import { WProductCard } from '@takuhii/bricks-core';
         </script>
 
         <WProductCard

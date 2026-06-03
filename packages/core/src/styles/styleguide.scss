@@ -1,6 +1,6 @@
 // Master styleguide entrypoint
 // Base tokens from the generated tokens package (replaces legacy _tokens.scss)
-@use '@bricks/tokens/scss';
+@use '@takuhii/bricks-tokens/scss';
 
 // Component-level tokens and utility functions (built on top of base tokens)
 @use 'component-tokens';

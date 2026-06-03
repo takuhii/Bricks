@@ -1,5 +1,5 @@
 /**
- * Style Dictionary v5 configuration for @bricks/tokens
+ * Style Dictionary v5 configuration for @takuhii/bricks-tokens
  *
  * Compiles W3C DTCG-format JSON token source files into:
  * - SCSS variables (dist/scss/_tokens.scss)
@@ -9,8 +9,8 @@
 import StyleDictionary from 'style-dictionary';
 import { tokenPathToName, toScreamingSnake, isBrandSwappable, getTokenValue } from './src/transforms.mjs';
 
-const HEADER_COMMENT = `// AUTO-GENERATED — DO NOT EDIT\n// Source: @bricks/tokens\n`;
-const CSS_HEADER_COMMENT = `/* AUTO-GENERATED — DO NOT EDIT */\n/* Source: @bricks/tokens */\n`;
+const HEADER_COMMENT = `// AUTO-GENERATED — DO NOT EDIT\n// Source: @takuhii/bricks-tokens\n`;
+const CSS_HEADER_COMMENT = `/* AUTO-GENERATED — DO NOT EDIT */\n/* Source: @takuhii/bricks-tokens */\n`;
 
 // =============================================================================
 // CUSTOM FILE HEADER for CSS platform
@@ -18,7 +18,7 @@ const CSS_HEADER_COMMENT = `/* AUTO-GENERATED — DO NOT EDIT */\n/* Source: @br
 
 StyleDictionary.registerFileHeader({
   name: 'bricks/auto-generated',
-  fileHeader: () => ['AUTO-GENERATED — DO NOT EDIT', 'Source: @bricks/tokens'],
+  fileHeader: () => ['AUTO-GENERATED — DO NOT EDIT', 'Source: @takuhii/bricks-tokens'],
 });
 
 // =============================================================================

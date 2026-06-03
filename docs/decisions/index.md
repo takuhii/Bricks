@@ -18,7 +18,7 @@ This section documents significant technical decisions made for the project.
 
 **Context:** ui-hub uses Tailwind 4 + tailwind-variants internally. Should bricks-core do the same?
 
-**Decision:** Keep SCSS for component internals. The library ships self-contained CSS — consumers don't need Tailwind installed. `@bricks/tailwind` serves as the bridge for Tailwind consumers.
+**Decision:** Keep SCSS for component internals. The library ships self-contained CSS — consumers don't need Tailwind installed. `@takuhii/bricks-tailwind` serves as the bridge for Tailwind consumers.
 
 **Consequences:** Components remain framework-agnostic. Consumers without Tailwind get a working library out of the box.
 

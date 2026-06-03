@@ -6,7 +6,7 @@ figma.connect(
     props: {},
     example: () =>
       html`<script setup>
-          import { WSearch } from '@bricks/core';
+          import { WSearch } from '@takuhii/bricks-core';
         </script>
 
         <WSearch />`,

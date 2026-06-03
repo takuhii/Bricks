@@ -2,7 +2,7 @@
  * Default configuration data.
  *
  * Import these in consuming apps as sensible starting points:
- *   import { defaultFooterColumns, defaultSocialLinks } from '@bricks/brand/data'
+ *   import { defaultFooterColumns, defaultSocialLinks } from '@takuhii/bricks-brand/data'
  *
  * Override or extend as needed per-project.
  */
@@ -10,8 +10,11 @@
 import type {
   FooterColumn,
   FooterSocialLink,
-  FooterPaymentIcon, ToolbarItem , USPBarItem , HeaderAction 
-} from '@bricks/core';
+  FooterPaymentIcon,
+  ToolbarItem,
+  USPBarItem,
+  HeaderAction,
+} from '@takuhii/bricks-core';
 
 // Footer
 

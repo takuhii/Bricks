@@ -23,7 +23,7 @@ export interface NestedComponentNode {
   componentId: string;
   /** ID of the INSTANCE node in the current document — always local */
   instanceId: string;
-  /** Whether this component has a Vue implementation in @bricks/core */
+  /** Whether this component has a Vue implementation in @takuhii/bricks-core */
   isImplemented: boolean;
   /** Vue component name (e.g. 'WButton') or null if not implemented */
   vueName: string | null;

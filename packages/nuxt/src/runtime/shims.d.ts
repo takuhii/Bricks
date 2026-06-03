@@ -1,7 +1,7 @@
-// Type shims for @bricks/core component imports
+// Type shims for @takuhii/bricks-core component imports
 // These are .mjs files without co-located .d.ts — the actual types
-// come from @bricks/core/dist/types/ but aren't mapped to individual files.
-declare module '@bricks/core/components/*' {
+// come from @takuhii/bricks-core/dist/types/ but aren't mapped to individual files.
+declare module '@takuhii/bricks-core/components/*' {
   import type { DefineComponent } from 'vue';
   const component: DefineComponent;
   export default component;

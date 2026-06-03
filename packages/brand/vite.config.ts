@@ -30,19 +30,19 @@ export default defineConfig({
       formats: ['es', 'cjs'],
     },
     rollupOptions: {
-      external: ['vue', '@bricks/core'],
+      external: ['vue', '@takuhii/bricks-core'],
       output: {
         exports: 'named',
         globals: {
           vue: 'Vue',
-          '@bricks/core': 'BricksCore',
+          '@takuhii/bricks-core': 'BricksCore',
         },
       },
     },
   },
   resolve: {
     alias: {
-      '@bricks/core': path.resolve(__dirname, '../core/src/index.ts'),
+      '@takuhii/bricks-core': path.resolve(__dirname, '../core/src/index.ts'),
     },
   },
 });

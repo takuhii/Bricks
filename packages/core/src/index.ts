@@ -239,7 +239,7 @@ export {
 export { useCarousel } from './composables/useCarousel';
 export { usePrice } from './composables/usePrice';
 
-// Type exports — also available via '@bricks/core/types'
+// Type exports — also available via '@takuhii/bricks-core/types'
 export type { BrandTheme } from './themes';
 export type { CloudinaryConfig } from './composables/useCloudinaryProvider';
 export type {

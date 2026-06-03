@@ -6,7 +6,7 @@ figma.connect(
     props: {},
     example: () =>
       html`<script setup>
-          import { WMegaNav } from '@bricks/core';
+          import { WMegaNav } from '@takuhii/bricks-core';
 
           const items = [
             {

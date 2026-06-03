@@ -1,4 +1,4 @@
-# @bricks/vrt
+# @takuhii/bricks-vrt
 
 ## 0.3.0
 

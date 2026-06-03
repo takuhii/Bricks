@@ -6,7 +6,7 @@ figma.connect(
     props: {},
     example: () =>
       html`<script setup>
-          import { WFooter } from '@bricks/core';
+          import { WFooter } from '@takuhii/bricks-core';
 
           const columns = [
             {

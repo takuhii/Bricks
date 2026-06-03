@@ -6,7 +6,7 @@ figma.connect(
     props: {},
     example: () =>
       html`<script setup>
-          import { WFieldset } from '@bricks/core';
+          import { WFieldset } from '@takuhii/bricks-core';
         </script>
 
         <WFieldset />`,

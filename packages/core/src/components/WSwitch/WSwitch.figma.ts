@@ -6,7 +6,7 @@ figma.connect(
     props: {},
     example: () =>
       html`<script setup>
-          import { WSwitch } from '@bricks/core';
+          import { WSwitch } from '@takuhii/bricks-core';
         </script>
 
         <WSwitch />`,

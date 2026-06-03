@@ -1,5 +1,5 @@
 {
-  "name": "@bricks/vrt",
+  "name": "@takuhii/bricks-vrt",
   "version": "0.3.0",
   "private": true,
   "description": "Visual regression testing for Bricks — Playwright-based screenshot comparison",

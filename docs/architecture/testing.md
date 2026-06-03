@@ -6,7 +6,7 @@
 |------|------|----------|---------|
 | Unit | Vitest + jsdom | `tests/*.test.ts` | Component logic, props, emits, slots |
 | Interaction | Vitest + Playwright | `stories/*.stories.ts` | Storybook play functions |
-| Visual Regression | Custom VRT + Playwright | `@bricks/vrt` | Screenshot comparison |
+| Visual Regression | Custom VRT + Playwright | `@takuhii/bricks-vrt` | Screenshot comparison |
 | Property-based | fast-check | `packages/*/src/*.test.ts` | Token and utility invariants |
 
 ## Unit Tests
@@ -41,7 +41,7 @@ These run in a real Chromium browser via Playwright.
 
 ## Visual Regression Testing
 
-Custom-built VRT tool (`@bricks/vrt`) that:
+Custom-built VRT tool (`@takuhii/bricks-vrt`) that:
 1. Discovers all Storybook stories
 2. Captures screenshots via Playwright in Docker
 3. Compares against baselines stored in S3

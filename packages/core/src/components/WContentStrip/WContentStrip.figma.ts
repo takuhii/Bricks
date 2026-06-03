@@ -6,7 +6,7 @@ figma.connect(
     props: {},
     example: () =>
       html`<script setup>
-          import { WContentStrip } from '@bricks/core';
+          import { WContentStrip } from '@takuhii/bricks-core';
         </script>
 
         <WContentStrip />`,

@@ -1,5 +1,5 @@
 {
-  "name": "@bricks/figma-plugin",
+  "name": "@takuhii/bricks-figma-plugin",
   "version": "0.1.1",
   "private": true,
   "description": "Figma plugin for bricks-bricks-v2 — design token sync, component audit, icon management, and theme preview",
@@ -14,7 +14,7 @@
     "test:watch": "vitest"
   },
   "dependencies": {
-    "@bricks/tokens": "workspace:*",
+    "@takuhii/bricks-tokens": "workspace:*",
     "vue": "^3.5.0"
   },
   "devDependencies": {

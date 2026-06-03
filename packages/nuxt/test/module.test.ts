@@ -18,7 +18,7 @@ vi.mock('@nuxt/kit', () => ({
   createResolver: (...args: any[]) => mockCreateResolver(...args),
 }));
 
-describe('@bricks/nuxt module', () => {
+describe('@takuhii/bricks-nuxt module', () => {
   let moduleConfig: any;
 
   beforeEach(async () => {
@@ -28,7 +28,7 @@ describe('@bricks/nuxt module', () => {
   });
 
   it('has correct meta', () => {
-    expect(moduleConfig.meta.name).toBe('@bricks/nuxt');
+    expect(moduleConfig.meta.name).toBe('@takuhii/bricks-nuxt');
     expect(moduleConfig.meta.configKey).toBe('bricks');
     expect(moduleConfig.meta.compatibility.nuxt).toBe('>=3.0.0');
   });
@@ -51,9 +51,9 @@ describe('@bricks/nuxt module', () => {
     moduleConfig.setup(moduleConfig.defaults, nuxt);
 
     // reset.css should be first (unshift)
-    expect(nuxt.options.css[0]).toBe('@bricks/core/styles/reset.css');
+    expect(nuxt.options.css[0]).toBe('@takuhii/bricks-core/styles/reset.css');
     // styleguide.css should come after existing
-    expect(nuxt.options.css).toContain('@bricks/core/styles/styleguide.css');
+    expect(nuxt.options.css).toContain('@takuhii/bricks-core/styles/styleguide.css');
     // theme CSS should be last
     const lastCss = nuxt.options.css[nuxt.options.css.length - 1];
     expect(lastCss).toContain('default.css');
@@ -70,7 +70,7 @@ describe('@bricks/nuxt module', () => {
 
     moduleConfig.setup(moduleConfig.defaults, nuxt);
 
-    expect(nuxt.options.build.transpile).toContain('@bricks/core');
+    expect(nuxt.options.build.transpile).toContain('@takuhii/bricks-core');
   });
 
   it('registers plugin when globalComponents is true', () => {

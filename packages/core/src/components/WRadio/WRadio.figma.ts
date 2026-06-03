@@ -6,7 +6,7 @@ figma.connect(
     props: {},
     example: () =>
       html`<script setup>
-          import { WRadio } from '@bricks/core';
+          import { WRadio } from '@takuhii/bricks-core';
         </script>
 
         <WRadio />`,

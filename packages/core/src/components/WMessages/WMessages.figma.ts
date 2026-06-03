@@ -6,7 +6,7 @@ figma.connect(
     props: {},
     example: () =>
       html`<script setup>
-          import { WMessages } from '@bricks/core';
+          import { WMessages } from '@takuhii/bricks-core';
         </script>
 
         <WMessages />`,

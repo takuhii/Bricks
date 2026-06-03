@@ -6,7 +6,7 @@ figma.connect(
     props: {},
     example: () =>
       html`<script setup>
-          import { WScreenReaderOnly } from '@bricks/core';
+          import { WScreenReaderOnly } from '@takuhii/bricks-core';
         </script>
 
         <WScreenReaderOnly />`,

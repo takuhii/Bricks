@@ -6,7 +6,7 @@ figma.connect(
     props: {},
     example: () =>
       html`<script setup>
-          import { WTextarea } from '@bricks/core';
+          import { WTextarea } from '@takuhii/bricks-core';
         </script>
 
         <WTextarea />`,

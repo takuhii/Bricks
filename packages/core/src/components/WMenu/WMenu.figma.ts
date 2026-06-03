@@ -6,7 +6,7 @@ figma.connect(
     props: {},
     example: () =>
       html`<script setup>
-          import { WMenu } from '@bricks/core';
+          import { WMenu } from '@takuhii/bricks-core';
         </script>
 
         <WMenu />`,

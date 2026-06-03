@@ -1,6 +1,6 @@
 [
   {
-    "name": "@bricks/core (full)",
+    "name": "@takuhii/bricks-core (full)",
     "path": "packages/core/dist/index.mjs",
     "limit": "50 kB",
     "import": "*",
@@ -10,7 +10,7 @@
     ]
   },
   {
-    "name": "@bricks/brand (full)",
+    "name": "@takuhii/bricks-brand (full)",
     "path": "packages/brand/dist/bricks-brand.es.js",
     "limit": "52 kB",
     "import": "*",

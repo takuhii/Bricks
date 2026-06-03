@@ -13,7 +13,7 @@ figma.connect(
     },
     example: (props) =>
       html`<script setup>
-          import { WCarousel, WProductCard } from '@bricks/core';
+          import { WCarousel, WProductCard } from '@takuhii/bricks-core';
         </script>
 
         <WCarousel :per-view="${props.perView}">

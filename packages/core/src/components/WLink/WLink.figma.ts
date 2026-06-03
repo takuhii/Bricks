@@ -6,7 +6,7 @@ figma.connect(
     props: {},
     example: () =>
       html`<script setup>
-          import { WLink } from '@bricks/core';
+          import { WLink } from '@takuhii/bricks-core';
         </script>
 
         <WLink />`,

@@ -26,7 +26,7 @@ figma.connect(
     },
     example: (props) =>
       html`<script setup>
-          import { WButton } from '@bricks/core';
+          import { WButton } from '@takuhii/bricks-core';
         </script>
 
         <WButton

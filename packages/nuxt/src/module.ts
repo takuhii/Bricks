@@ -24,7 +24,7 @@ export interface BricksModuleOptions {
 
 export default defineNuxtModule<BricksModuleOptions>({
   meta: {
-    name: '@bricks/nuxt',
+    name: '@takuhii/bricks-nuxt',
     configKey: 'bricks',
     compatibility: { nuxt: '>=3.0.0' },
   },
@@ -37,8 +37,8 @@ export default defineNuxtModule<BricksModuleOptions>({
     const resolver = createResolver(import.meta.url);
 
     // 1. Inject Bricks CSS (order matters: reset → styleguide → theme)
-    nuxt.options.css.unshift('@bricks/core/styles/reset.css');
-    nuxt.options.css.push('@bricks/core/styles/styleguide.css');
+    nuxt.options.css.unshift('@takuhii/bricks-core/styles/reset.css');
+    nuxt.options.css.push('@takuhii/bricks-core/styles/styleguide.css');
 
     // Map 'default' theme to the CSS file
     const themeFile = 'brand';
@@ -47,7 +47,7 @@ export default defineNuxtModule<BricksModuleOptions>({
     );
 
     // 2. Ensure Vite transpiles Bricks
-    nuxt.options.build.transpile.push('@bricks/core');
+    nuxt.options.build.transpile.push('@takuhii/bricks-core');
 
     // 3. Register the runtime plugin (registers components globally)
     if (options.globalComponents) {
@@ -59,19 +59,19 @@ export default defineNuxtModule<BricksModuleOptions>({
       addImports([
         {
           name: 'usePrice',
-          from: '@bricks/core/composables/usePrice.mjs',
+          from: '@takuhii/bricks-core/composables/usePrice.mjs',
         },
         {
           name: 'useCarousel',
-          from: '@bricks/core/composables/useCarousel.mjs',
+          from: '@takuhii/bricks-core/composables/useCarousel.mjs',
         },
         {
           name: 'useCloudinaryConfig',
-          from: '@bricks/core/composables/useCloudinaryProvider.mjs',
+          from: '@takuhii/bricks-core/composables/useCloudinaryProvider.mjs',
         },
         {
           name: 'provideCloudinaryConfig',
-          from: '@bricks/core/composables/useCloudinaryProvider.mjs',
+          from: '@takuhii/bricks-core/composables/useCloudinaryProvider.mjs',
         },
       ]);
     }

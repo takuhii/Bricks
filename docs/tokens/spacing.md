@@ -26,7 +26,7 @@ A consistent spacing scale used for padding, margin, and gaps.
 
 ## Tailwind Mapping
 
-With `@bricks/tailwind`, spacing tokens map to Tailwind utilities:
+With `@takuhii/bricks-tailwind`, spacing tokens map to Tailwind utilities:
 
 ```html
 <div class="p-4 mb-6 gap-3">...</div>

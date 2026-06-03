@@ -6,7 +6,7 @@ figma.connect(
     props: {},
     example: () =>
       html`<script setup>
-          import { WSlider } from '@bricks/core';
+          import { WSlider } from '@takuhii/bricks-core';
         </script>
 
         <WSlider />`,

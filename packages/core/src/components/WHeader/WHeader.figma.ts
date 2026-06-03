@@ -6,7 +6,7 @@ figma.connect(
     props: {},
     example: () =>
       html`<script setup>
-          import { WHeader } from '@bricks/core';
+          import { WHeader } from '@takuhii/bricks-core';
 
           const navItems = [
             { label: 'Kitchens', href: '/kitchens' },

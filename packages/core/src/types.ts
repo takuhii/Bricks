@@ -1,8 +1,8 @@
 /**
- * Centralised type exports for @bricks/core.
+ * Centralised type exports for @takuhii/bricks-core.
  *
  * Import types from here instead of individual .vue files:
- *   import type { ButtonVariant, InputProps } from '@bricks/core/types'
+ *   import type { ButtonVariant, InputProps } from '@takuhii/bricks-core/types'
  *
  * All types are also re-exported from the main entry point.
  */

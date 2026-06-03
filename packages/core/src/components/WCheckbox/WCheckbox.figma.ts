@@ -6,7 +6,7 @@ figma.connect(
     props: {},
     example: () =>
       html`<script setup>
-          import { WCheckbox } from '@bricks/core';
+          import { WCheckbox } from '@takuhii/bricks-core';
         </script>
 
         <WCheckbox />`,

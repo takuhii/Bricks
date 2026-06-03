@@ -14,10 +14,10 @@ export default defineConfig({
   ],
   resolve: {
     alias: {
-      '@bricks/tokens/scss': path.resolve(__dirname, 'packages/tokens/dist/scss/_tokens.scss'),
+      '@takuhii/bricks-tokens/scss': path.resolve(__dirname, 'packages/tokens/dist/scss/_tokens.scss'),
       '@': path.resolve(__dirname, 'packages/core/src'),
-      '@bricks/core': path.resolve(__dirname, 'packages/core/src/index.ts'),
-      '@bricks/brand': path.resolve(__dirname, 'packages/brand/src/index.ts'),
+      '@takuhii/bricks-core': path.resolve(__dirname, 'packages/core/src/index.ts'),
+      '@takuhii/bricks-brand': path.resolve(__dirname, 'packages/brand/src/index.ts'),
     },
   },
   css: {

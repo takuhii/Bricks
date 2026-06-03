@@ -1,4 +1,4 @@
-import type { BrandTheme } from '@bricks/core';
+import type { BrandTheme } from '@takuhii/bricks-core';
 
 export const defaultTheme: BrandTheme = {
   colorPrimary: '#004E9B',

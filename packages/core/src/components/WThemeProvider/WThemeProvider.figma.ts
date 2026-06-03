@@ -6,7 +6,7 @@ figma.connect(
     props: {},
     example: () =>
       html`<script setup>
-          import { WThemeProvider } from '@bricks/core';
+          import { WThemeProvider } from '@takuhii/bricks-core';
         </script>
 
         <WThemeProvider />`,

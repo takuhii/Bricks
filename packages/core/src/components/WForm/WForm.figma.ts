@@ -6,7 +6,7 @@ figma.connect(
     props: {},
     example: () =>
       html`<script setup>
-          import { WForm } from '@bricks/core';
+          import { WForm } from '@takuhii/bricks-core';
         </script>
 
         <WForm />`,

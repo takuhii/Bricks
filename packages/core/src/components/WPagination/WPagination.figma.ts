@@ -6,7 +6,7 @@ figma.connect(
     props: {},
     example: () =>
       html`<script setup>
-          import { WPagination } from '@bricks/core';
+          import { WPagination } from '@takuhii/bricks-core';
         </script>
 
         <WPagination />`,

@@ -1,4 +1,4 @@
-# @bricks/tokens
+# @takuhii/bricks-tokens
 
 ## 2.1.2
 
@@ -7,7 +7,7 @@
 - cee8a37: DX improvements and build modernisation
 
   **Breaking changes:**
-  - `@bricks/tokens` externalized from core build — consumers need it as a dependency (installed transitively via `@bricks/core`)
+  - `@takuhii/bricks-tokens` externalized from core build — consumers need it as a dependency (installed transitively via `@takuhii/bricks-core`)
   - `imageAlt` prop renamed to `alt` on WContentPanel and WPromoItem
   - `imageAlt` removed from `MegaNavFeatured` interface (decorative image, uses `alt=""`)
   - `@iconify/vue` externalized from core build
@@ -36,9 +36,9 @@
 
 ### Minor Changes
 
-- b178e52: Add Style Dictionary token package (`@bricks/tokens`)
+- b178e52: Add Style Dictionary token package (`@takuhii/bricks-tokens`)
   - New `packages/tokens` package compiles W3C DTCG-format JSON token sources into SCSS variables, CSS custom properties, and TypeScript constants via Style Dictionary v5
   - Brand-swappable tokens emit `var()` references with fallbacks for runtime theming
-  - `packages/core` now imports generated SCSS from `@bricks/tokens/scss` instead of hand-written `_tokens.scss`
+  - `packages/core` now imports generated SCSS from `@takuhii/bricks-tokens/scss` instead of hand-written `_tokens.scss`
   - Component-level tokens extracted to `_component-tokens.scss` partial
   - Full test coverage: property-based tests, schema validation, completeness checks, and build integration tests

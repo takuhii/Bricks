@@ -8,16 +8,16 @@ Tokens are named design decisions — colours, spacing, typography, shadows, etc
 
 | Format | File | Usage |
 |--------|------|-------|
-| SCSS | `@bricks/tokens/scss` | Component styles (`$token-color-primary`) |
-| CSS | `@bricks/tokens/css` | Custom properties (`--token-color-primary`) |
-| TypeScript | `@bricks/tokens` | Runtime access (`tokens.colorPrimary`) |
+| SCSS | `@takuhii/bricks-tokens/scss` | Component styles (`$token-color-primary`) |
+| CSS | `@takuhii/bricks-tokens/css` | Custom properties (`--token-color-primary`) |
+| TypeScript | `@takuhii/bricks-tokens` | Runtime access (`tokens.colorPrimary`) |
 
 ## Using Tokens
 
 ### In SCSS (component internals)
 
 ```scss
-@import '@bricks/tokens/scss';
+@import '@takuhii/bricks-tokens/scss';
 
 .my-element {
   color: $token-color-primary;
@@ -29,7 +29,7 @@ Tokens are named design decisions — colours, spacing, typography, shadows, etc
 ### In CSS (consumer apps)
 
 ```css
-@import '@bricks/tokens/css';
+@import '@takuhii/bricks-tokens/css';
 
 .my-element {
   color: var(--token-color-primary);
@@ -40,7 +40,7 @@ Tokens are named design decisions — colours, spacing, typography, shadows, etc
 ### In TypeScript
 
 ```ts
-import { tokens } from '@bricks/tokens';
+import { tokens } from '@takuhii/bricks-tokens';
 
 console.log(tokens.colorPrimary); // '#004e9b'
 ```
@@ -56,7 +56,7 @@ console.log(tokens.colorPrimary); // '#004e9b'
 Token source files live in `packages/tokens/src/`. After editing, rebuild:
 
 ```bash
-yarn workspace @bricks/tokens build
+yarn workspace @takuhii/bricks-tokens build
 ```
 
 This regenerates all output formats via Style Dictionary v5.

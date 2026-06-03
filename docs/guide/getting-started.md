@@ -6,17 +6,17 @@ Bricks is a Vue 3 component library built with TypeScript, SCSS, and design toke
 
 ```bash
 # Install the branded package (includes core)
-yarn add @bricks/brand
+yarn add @takuhii/bricks-brand
 
 # Or install core only (debranded)
-yarn add @bricks/core
+yarn add @takuhii/bricks-core
 ```
 
 ## Usage
 
 ```vue
 <script setup>
-import { WButton, WCard } from '@bricks/core';
+import { WButton, WCard } from '@takuhii/bricks-core';
 </script>
 
 <template>
@@ -35,7 +35,7 @@ import { WButton, WCard } from '@bricks/core';
 Import the component styles in your app entry:
 
 ```ts
-import '@bricks/core/styles';
+import '@takuhii/bricks-core/styles';
 ```
 
 Or if you're using the tree-shakeable build, styles are automatically injected per component — no manual import needed.
@@ -46,8 +46,8 @@ If your app uses Tailwind CSS v4, import the Bricks theme preset:
 
 ```css
 @import "tailwindcss";
-@import "@bricks/tailwind/css";
-@import "@bricks/tokens/css";
+@import "@takuhii/bricks-tailwind/css";
+@import "@takuhii/bricks-tokens/css";
 ```
 
 This gives you utility classes backed by Bricks design tokens (`bg-primary`, `p-4`, `rounded-md`, etc.).

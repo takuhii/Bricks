@@ -13,7 +13,7 @@ figma.connect(
     },
     example: (props) =>
       html`<script setup>
-          import { WProductGrid, WProductCard } from '@bricks/core';
+          import { WProductGrid, WProductCard } from '@takuhii/bricks-core';
 
           const products = ref([]);
           const loading = ref(true);

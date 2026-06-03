@@ -20,7 +20,7 @@ figma.connect(
     },
     example: (props) =>
       html`<script setup>
-          import { WDrawer } from '@bricks/core';
+          import { WDrawer } from '@takuhii/bricks-core';
 
           const open = ref(false);
         </script>

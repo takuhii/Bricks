@@ -5,7 +5,7 @@ import { useToast } from '../composables/useToast';
 
 const { addToast } = useToast();
 
-const currentTheme = ref<string>(default);
+const currentTheme = ref<string>('default');
 const switching = ref(false);
 const warnings = ref<string[]>([]);
 

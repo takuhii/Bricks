@@ -1,10 +1,10 @@
 /**
- * @bricks/tailwind — Tailwind CSS v4 theme backed by Bricks design tokens.
+ * @takuhii/bricks-tailwind — Tailwind CSS v4 theme backed by Bricks design tokens.
  *
  * Usage in your app's CSS:
  *   @import "tailwindcss";
- *   @import "@bricks/tailwind/css";
- *   @import "@bricks/tokens/css";
+ *   @import "@takuhii/bricks-tailwind/css";
+ *   @import "@takuhii/bricks-tokens/css";
  *
  * This gives you utility classes like:
  *   bg-primary, text-error, p-4, rounded-md, shadow-lg, font-heading, etc.

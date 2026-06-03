@@ -39,9 +39,9 @@ const config: StorybookConfig = {
     config.resolve = {
       ...config.resolve,
       alias: [
-        { find: '@bricks/tokens/scss', replacement: resolve(rootDir, 'packages/tokens/dist/scss/_tokens.scss') },
-        { find: '@bricks/core', replacement: resolve(rootDir, 'packages/core/src/index.ts') },
-        { find: '@bricks/brand', replacement: resolve(rootDir, 'packages/brand/src/index.ts') },
+        { find: '@takuhii/bricks-tokens/scss', replacement: resolve(rootDir, 'packages/tokens/dist/scss/_tokens.scss') },
+        { find: '@takuhii/bricks-core', replacement: resolve(rootDir, 'packages/core/src/index.ts') },
+        { find: '@takuhii/bricks-brand', replacement: resolve(rootDir, 'packages/brand/src/index.ts') },
         { find: '@', replacement: resolve(rootDir, 'packages/core/src') },
       ],
     };

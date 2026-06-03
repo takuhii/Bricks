@@ -6,7 +6,7 @@ figma.connect(
     props: {},
     example: () =>
       html`<script setup>
-          import { WTagManager } from '@bricks/core';
+          import { WTagManager } from '@takuhii/bricks-core';
         </script>
 
         <WTagManager />`,

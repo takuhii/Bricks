@@ -9,7 +9,7 @@ figma.connect(
     },
     example: (props) =>
       html`<script setup>
-          import { WAccordion } from '@bricks/core';
+          import { WAccordion } from '@takuhii/bricks-core';
         </script>
 
         <WAccordion title="${props.title}" :expanded="${props.expanded}">

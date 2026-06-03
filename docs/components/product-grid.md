@@ -6,7 +6,7 @@ Responsive product listing grid with loading states and empty state. Designed to
 
 ```vue
 <script setup>
-import { WProductGrid, WProductCard } from '@bricks/core';
+import { WProductGrid, WProductCard } from '@takuhii/bricks-core';
 
 const products = ref([]);
 const loading = ref(true);

@@ -6,7 +6,7 @@ figma.connect(
     props: {},
     example: () =>
       html`<script setup>
-          import { WGrid } from '@bricks/core';
+          import { WGrid } from '@takuhii/bricks-core';
         </script>
 
         <WGrid />`,

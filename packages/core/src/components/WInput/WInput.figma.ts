@@ -33,7 +33,7 @@ figma.connect(
     example: (props) =>
       html`<script setup>
           import { ref } from 'vue';
-          import { WInput } from '@bricks/core';
+          import { WInput } from '@takuhii/bricks-core';
 
           const value = ref('');
         </script>

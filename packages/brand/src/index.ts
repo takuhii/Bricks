@@ -1,5 +1,5 @@
 // Re-export everything from core
-export * from '@bricks/core';
+export * from '@takuhii/bricks-core';
 
 // Default theme
 export { defaultTheme } from './themes';

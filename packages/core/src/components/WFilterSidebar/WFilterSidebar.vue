@@ -143,7 +143,7 @@ function formatOptionLabel(option: FilterOption): string {
 </script>
 
 <style scoped lang="scss">
-@use '@bricks/tokens/scss' as *;
+@use '@takuhii/bricks-tokens/scss' as *;
 
 .filter-sidebar {
   display: block;

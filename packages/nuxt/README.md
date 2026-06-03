@@ -1,11 +1,11 @@
-# @bricks/nuxt
+# @takuhii/bricks-nuxt
 
 Nuxt 3 module for zero-config integration of the Bricks design system.
 
 ## Installation
 
 ```bash
-pnpm add @bricks/nuxt @bricks/core
+pnpm add @takuhii/bricks-nuxt @takuhii/bricks-core
 ```
 
 ## Usage
@@ -13,7 +13,7 @@ pnpm add @bricks/nuxt @bricks/core
 ```ts
 // nuxt.config.ts
 export default defineNuxtConfig({
-  modules: ['@bricks/nuxt'],
+  modules: ['@takuhii/bricks-nuxt'],
   bricks: {
     theme: 'default',
   },
@@ -27,7 +27,7 @@ That's it. All `W*` components are available globally in templates without impor
 1. **Registers all Bricks components globally** — SSR-safe, no CSS-in-JS issues
 2. **Injects stylesheets** — reset, styleguide, and theme CSS in the correct order
 3. **Provides theme CSS variables** — `:root` variables for the selected brand
-4. **Transpiles @bricks/core** — ensures Vite processes it correctly
+4. **Transpiles @takuhii/bricks-core** — ensures Vite processes it correctly
 5. **Auto-imports composables** — `usePrice`, `useCarousel`, `useCloudinaryConfig`, `provideCloudinaryConfig`
 6. **Adds component types** — template intellisense for all `W*` components
 
@@ -41,11 +41,11 @@ That's it. All `W*` components are available globally in templates without impor
 
 ## Adding new components
 
-When a new component is added to `@bricks/core`, regenerate the plugin:
+When a new component is added to `@takuhii/bricks-core`, regenerate the plugin:
 
 ```bash
 # Ensure core is built first
-pnpm --filter @bricks/core run build
+pnpm --filter @takuhii/bricks-core run build
 
 # Regenerate the plugin and type declarations
 node packages/nuxt/scripts/generate-plugin.mjs
@@ -55,5 +55,5 @@ node packages/nuxt/scripts/generate-plugin.mjs
 
 ```bash
 # Build the module
-pnpm --filter @bricks/nuxt run build
+pnpm --filter @takuhii/bricks-nuxt run build
 ```

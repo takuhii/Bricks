@@ -17,7 +17,7 @@ figma.connect(
     },
     example: (props) =>
       html`<script setup>
-          import { WTabs } from '@bricks/core';
+          import { WTabs } from '@takuhii/bricks-core';
 
           const tabs = [
             { id: 'details', label: 'Product Details' },

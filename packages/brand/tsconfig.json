@@ -3,7 +3,7 @@
   "compilerOptions": {
     "baseUrl": "./src",
     "paths": {
-      "@bricks/core": ["../core/src/index.ts"]
+      "@takuhii/bricks-core": ["../core/src/index.ts"]
     }
   },
   "include": ["src"],

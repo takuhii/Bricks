@@ -1,5 +1,5 @@
 /**
- * Custom Style Dictionary transforms for @bricks/tokens
+ * Custom Style Dictionary transforms for @takuhii/bricks-tokens
  */
 
 /**

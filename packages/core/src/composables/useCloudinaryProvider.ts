@@ -25,7 +25,7 @@ export const CLOUDINARY_CONFIG_KEY: InjectionKey<CloudinaryConfig> =
  * @example
  * ```ts
  * // App.vue
- * import { provideCloudinaryConfig } from '@bricks/core'
+ * import { provideCloudinaryConfig } from '@takuhii/bricks-core'
  *
  * provideCloudinaryConfig({
  *   cloudName: 'your-cloud',

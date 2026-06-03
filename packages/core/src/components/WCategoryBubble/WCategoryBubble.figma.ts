@@ -6,7 +6,7 @@ figma.connect(
     props: {},
     example: () =>
       html`<script setup>
-          import { WCategoryBubble } from '@bricks/core';
+          import { WCategoryBubble } from '@takuhii/bricks-core';
         </script>
 
         <WCategoryBubble />`,

@@ -6,7 +6,7 @@ figma.connect(
     props: {},
     example: () =>
       html`<script setup>
-          import { WDivider } from '@bricks/core';
+          import { WDivider } from '@takuhii/bricks-core';
         </script>
 
         <WDivider />`,

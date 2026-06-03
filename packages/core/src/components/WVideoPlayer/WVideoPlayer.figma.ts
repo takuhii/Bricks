@@ -6,7 +6,7 @@ figma.connect(
     props: {},
     example: () =>
       html`<script setup>
-          import { WVideoPlayer } from '@bricks/core';
+          import { WVideoPlayer } from '@takuhii/bricks-core';
         </script>
 
         <WVideoPlayer />`,

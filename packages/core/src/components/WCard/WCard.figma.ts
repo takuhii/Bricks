@@ -17,7 +17,7 @@ figma.connect(
     },
     example: (props) =>
       html`<script setup>
-          import { WCard } from '@bricks/core';
+          import { WCard } from '@takuhii/bricks-core';
         </script>
 
         <WCard variant="${props.variant}" :interactive="${props.interactive}">

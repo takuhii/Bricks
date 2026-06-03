@@ -6,7 +6,7 @@ figma.connect(
     props: {},
     example: () =>
       html`<script setup>
-          import { WFlag } from '@bricks/core';
+          import { WFlag } from '@takuhii/bricks-core';
         </script>
 
         <WFlag />`,

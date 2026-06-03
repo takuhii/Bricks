@@ -5,8 +5,8 @@
     "baseUrl": ".",
     "paths": {
       "@/*": ["packages/core/src/*"],
-      "@bricks/core": ["packages/core/src/index.ts"],
-      "@bricks/brand": ["packages/brand/src/index.ts"]
+      "@takuhii/bricks-core": ["packages/core/src/index.ts"],
+      "@takuhii/bricks-brand": ["packages/brand/src/index.ts"]
     }
   },
   "include": ["packages/core/src", "packages/brand/src"],

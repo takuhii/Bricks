@@ -1,11 +1,11 @@
-# @bricks/tailwind
+# @takuhii/bricks-tailwind
 
-Tailwind CSS v4 theme preset backed by `@bricks/tokens` design tokens.
+Tailwind CSS v4 theme preset backed by `@takuhii/bricks-tokens` design tokens.
 
 ## Installation
 
 ```bash
-pnpm add @bricks/tailwind @bricks/tokens tailwindcss
+pnpm add @takuhii/bricks-tailwind @takuhii/bricks-tokens tailwindcss
 ```
 
 ## Usage
@@ -14,8 +14,8 @@ In your app's main CSS file:
 
 ```css
 @import "tailwindcss";
-@import "@bricks/tailwind/css";
-@import "@bricks/tokens/css";
+@import "@takuhii/bricks-tailwind/css";
+@import "@takuhii/bricks-tokens/css";
 ```
 
 That's it. You now have utility classes backed by Bricks design tokens:
@@ -61,4 +61,4 @@ All `bg-primary`, `text-primary-hover`, etc. utilities will reflect the new bran
 
 This package provides a single `theme.css` file that maps Bricks token CSS custom properties into Tailwind v4's `@theme` block. No JavaScript config needed — Tailwind v4 reads theme values directly from CSS.
 
-The token values themselves come from `@bricks/tokens/css` (the `:root` custom properties). This preset just tells Tailwind which of those properties to use for which utility category.
+The token values themselves come from `@takuhii/bricks-tokens/css` (the `:root` custom properties). This preset just tells Tailwind which of those properties to use for which utility category.

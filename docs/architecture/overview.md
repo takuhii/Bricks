@@ -5,12 +5,12 @@ Bricks is a Yarn 4 monorepo orchestrated by Turborepo.
 ## Package Dependency Flow
 
 ```
-@bricks/brand (branded layer)
-  └── @bricks/core (components)
-        └── @bricks/tokens (design tokens)
+@takuhii/bricks-brand (branded layer)
+  └── @takuhii/bricks-core (components)
+        └── @takuhii/bricks-tokens (design tokens)
 
-@bricks/tailwind (Tailwind preset)
-  └── @bricks/tokens
+@takuhii/bricks-tailwind (Tailwind preset)
+  └── @takuhii/bricks-tokens
 ```
 
 Dependencies flow one way: `bricks → core → tokens`. The branded package never imports from core's internals — only its public API.
@@ -19,11 +19,11 @@ Dependencies flow one way: `bricks → core → tokens`. The branded package nev
 
 | Package | Published | Purpose |
 |---------|-----------|---------|
-| `@bricks/core` | ✅ | 70+ debranded Vue 3 components |
-| `@bricks/brand` | ✅ | Branded themes and data defaults |
-| `@bricks/tokens` | ✅ | Design tokens (SCSS, CSS, TypeScript) |
-| `@bricks/tailwind` | ✅ | Tailwind CSS v4 theme preset |
-| `@bricks/vrt` | ❌ (private) | Visual regression testing tool |
+| `@takuhii/bricks-core` | ✅ | 70+ debranded Vue 3 components |
+| `@takuhii/bricks-brand` | ✅ | Branded themes and data defaults |
+| `@takuhii/bricks-tokens` | ✅ | Design tokens (SCSS, CSS, TypeScript) |
+| `@takuhii/bricks-tailwind` | ✅ | Tailwind CSS v4 theme preset |
+| `@takuhii/bricks-vrt` | ❌ (private) | Visual regression testing tool |
 
 ## Key Design Decisions
 

@@ -1,2 +1,2 @@
 export { defaultTheme } from './default';
-export type { BrandTheme } from '@bricks/core';
+export type { BrandTheme } from '@takuhii/bricks-core';

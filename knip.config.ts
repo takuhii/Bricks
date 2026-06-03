@@ -6,7 +6,7 @@ const config: KnipConfig = {
     'vue-component-meta',
     '@figma/code-connect',
     'dotenv-cli',
-    '@bricks/tokens',
+    '@takuhii/bricks-tokens',
   ],
   ignoreWorkspaces: ['tools/*'],
   workspaces: {

@@ -123,8 +123,8 @@ export default function plopfile(plop) {
     const themeExportLine = `export { ${camel}Theme } from './${plop.getHelper('kebabCase')(answers.name)}';`;
     if (!themesContent.includes(themeExportLine)) {
       themesContent = themesContent.replace(
-        "export type { BrandTheme } from '@bricks/core';",
-        `${themeExportLine}\nexport type { BrandTheme } from '@bricks/core';`
+        "export type { BrandTheme } from '@takuhii/bricks-core';",
+        `${themeExportLine}\nexport type { BrandTheme } from '@takuhii/bricks-core';`
       );
       fs.writeFileSync(themesIndexPath, themesContent, 'utf8');
     }

@@ -6,7 +6,7 @@ figma.connect(
     props: {},
     example: () =>
       html`<script setup>
-          import { WFilterSidebar } from '@bricks/core';
+          import { WFilterSidebar } from '@takuhii/bricks-core';
         </script>
 
         <WFilterSidebar />`,

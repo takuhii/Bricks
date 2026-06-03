@@ -1,7 +1,7 @@
 {
-  "name": "@bricks/tailwind",
+  "name": "@takuhii/bricks-tailwind",
   "version": "0.3.1",
-  "description": "Tailwind CSS v4 preset backed by @bricks/tokens design tokens",
+  "description": "Tailwind CSS v4 preset backed by @takuhii/bricks-tokens design tokens",
   "license": "MIT",
   "type": "module",
   "main": "dist/preset.js",
@@ -22,7 +22,7 @@
     "type:check": "tsc --noEmit"
   },
   "dependencies": {
-    "@bricks/tokens": "workspace:*"
+    "@takuhii/bricks-tokens": "workspace:*"
   },
   "peerDependencies": {
     "tailwindcss": "^4.0.0"

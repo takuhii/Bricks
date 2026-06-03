@@ -17,7 +17,7 @@ import {
   WProductCard,
   WSearch,
   WTabs,
-} from '@bricks/core';
+} from '@takuhii/bricks-core';
 import { createSSRApp, h } from 'vue';
 import { renderToString } from 'vue/server-renderer';
 

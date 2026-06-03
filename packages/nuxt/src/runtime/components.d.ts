@@ -1,5 +1,5 @@
 /**
- * Auto-generated component type declarations for @bricks/nuxt.
+ * Auto-generated component type declarations for @takuhii/bricks-nuxt.
  * Provides template intellisense for globally registered Bricks components.
  */
 

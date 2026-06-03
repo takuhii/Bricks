@@ -6,7 +6,7 @@ A comprehensive Vue 3 component library — 71 production-ready components with 
 
 - **72+ Components** — forms, navigation, commerce, layout, promotional, and utility
 - **Vue 3** with Composition API and TypeScript
-- **Monorepo** — core components (`@bricks/core`) + brand layer (`@bricks/brand`)
+- **Monorepo** — core components (`@takuhii/bricks-core`) + brand layer (`@takuhii/bricks-brand`)
 - **Swappable brand theming** via `WThemeProvider` (default theme or custom)
 - **Design tokens** — SCSS variables backed by CSS custom properties
 - **Tree-shakeable** — import only what you need
@@ -19,28 +19,28 @@ A comprehensive Vue 3 component library — 71 production-ready components with 
 
 | Package | Name | Description |
 |---|---|---|
-| `packages/tokens` | `@bricks/tokens` | Design tokens compiled via Style Dictionary (SCSS, CSS, TS) |
-| `packages/core` | `@bricks/core` | Components, composables, styles, types |
-| `packages/brand` | `@bricks/brand` | Default theme, data defaults, assets + re-exports core |
-| `packages/nuxt` | `@bricks/nuxt` | Nuxt 3 module — zero-config SSR-safe integration |
-| `packages/tailwind` | `@bricks/tailwind` | Tailwind CSS v4 theme preset backed by tokens |
+| `packages/tokens` | `@takuhii/bricks-tokens` | Design tokens compiled via Style Dictionary (SCSS, CSS, TS) |
+| `packages/core` | `@takuhii/bricks-core` | Components, composables, styles, types |
+| `packages/brand` | `@takuhii/bricks-brand` | Default theme, data defaults, assets + re-exports core |
+| `packages/nuxt` | `@takuhii/bricks-nuxt` | Nuxt 3 module — zero-config SSR-safe integration |
+| `packages/tailwind` | `@takuhii/bricks-tailwind` | Tailwind CSS v4 theme preset backed by tokens |
 
 ```
-@bricks/brand (packages/brand)
-  └── depends on → @bricks/core (packages/core)
-                      └── depends on → @bricks/tokens (packages/tokens)
+@takuhii/bricks-brand (packages/brand)
+  └── depends on → @takuhii/bricks-core (packages/core)
+                      └── depends on → @takuhii/bricks-tokens (packages/tokens)
 ```
 
 ## Installation
 
 ```bash
-pnpm add @bricks/brand
+pnpm add @takuhii/bricks-brand
 ```
 
 ### Core only (no default data/theme)
 
 ```bash
-pnpm add @bricks/core
+pnpm add @takuhii/bricks-core
 ```
 
 ## Quick Start
@@ -48,34 +48,34 @@ pnpm add @bricks/core
 ```ts
 // Import everything (disables tree-shaking)
 import { createApp } from 'vue'
-import Bricks from '@bricks/brand'
-import '@bricks/brand/styles'
+import Bricks from '@takuhii/bricks-brand'
+import '@takuhii/bricks-brand/styles'
 
 app.use(Bricks)
 ```
 
 ```ts
 // Import individual components (tree-shakeable)
-import { WButton, WHeader, WProductCard } from '@bricks/brand'
-import '@bricks/brand/styles'
+import { WButton, WHeader, WProductCard } from '@takuhii/bricks-brand'
+import '@takuhii/bricks-brand/styles'
 ```
 
 ```ts
 // Core only — no default themes or data
-import { WButton, WHeader, WProductCard } from '@bricks/core'
-import '@bricks/core/styles'
+import { WButton, WHeader, WProductCard } from '@takuhii/bricks-core'
+import '@takuhii/bricks-core/styles'
 ```
 
 ### Nuxt 3
 
 ```bash
-pnpm add @bricks/nuxt @bricks/core
+pnpm add @takuhii/bricks-nuxt @takuhii/bricks-core
 ```
 
 ```ts
 // nuxt.config.ts
 export default defineNuxtConfig({
-  modules: ['@bricks/nuxt'],
+  modules: ['@takuhii/bricks-nuxt'],
   bricks: {
     theme: 'default',
   },
@@ -117,8 +117,8 @@ Wrap any section in `WThemeProvider` to swap brand colours and fonts at runtime:
 
 ```vue
 <script setup>
-import { WThemeProvider } from '@bricks/core'
-import type { BrandTheme } from '@bricks/core'
+import { WThemeProvider } from '@takuhii/bricks-core'
+import type { BrandTheme } from '@takuhii/bricks-core'
 
 const customTheme: BrandTheme = {
   colorPrimary: '#1a7f37',
@@ -146,7 +146,7 @@ Create custom themes by implementing the `BrandTheme` interface.
 ## Composables
 
 ```ts
-import { useCarousel, usePrice, provideCloudinaryConfig } from '@bricks/core'
+import { useCarousel, usePrice, provideCloudinaryConfig } from '@takuhii/bricks-core'
 ```
 
 - **`useCarousel`** — shared scroll-snap logic (activeIndex, prev/next/goTo, scroll sync)
@@ -162,10 +162,10 @@ import {
   defaultToolbarItems,
   defaultHeaderActions,
   defaultUSPItems,
-} from '@bricks/brand'
+} from '@takuhii/bricks-brand'
 ```
 
-Import and override as needed — sensible defaults for common page shell data. These are only available from `@bricks/brand`, not the core.
+Import and override as needed — sensible defaults for common page shell data. These are only available from `@takuhii/bricks-brand`, not the core.
 
 ## Performance
 
@@ -198,10 +198,10 @@ pnpm new:theme          # Scaffold a new brand theme
 ```
 bricks/
 ├── packages/
-│   ├── tokens/             ← @bricks/tokens (design tokens, Style Dictionary)
-│   ├── core/               ← @bricks/core (components, composables, styles)
-│   ├── brand/             ← @bricks/brand (default theme, data, assets)
-│   └── nuxt/              ← @bricks/nuxt (Nuxt 3 module)
+│   ├── tokens/             ← @takuhii/bricks-tokens (design tokens, Style Dictionary)
+│   ├── core/               ← @takuhii/bricks-core (components, composables, styles)
+│   ├── brand/             ← @takuhii/bricks-brand (default theme, data, assets)
+│   └── nuxt/              ← @takuhii/bricks-nuxt (Nuxt 3 module)
 ├── stories/                ← Storybook stories
 ├── tests/                  ← Unit tests
 ├── .storybook/             ← Storybook config

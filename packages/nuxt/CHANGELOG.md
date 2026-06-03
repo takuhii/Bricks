@@ -1,4 +1,4 @@
-# @bricks/nuxt
+# @takuhii/bricks-nuxt
 
 ## 1.2.5
 
@@ -12,7 +12,7 @@
 
 - 686f040: Publish bricks-core with explicit exports for components/, composables/, and styles/ paths. Publish bricks-nuxt with matching clean import paths.
 - Updated dependencies [686f040]
-  - @bricks/core@2.4.2
+  - @takuhii/bricks-core@2.4.2
 
 ## 1.2.3
 
@@ -48,10 +48,10 @@
 
 ### Patch Changes
 
-- 88269cb: Bump @bricks/tailwind to 1.1.0. Publish @bricks/nuxt to GitLab registry (fixes publishConfig from previous failed release).
+- 88269cb: Bump @takuhii/bricks-tailwind to 1.1.0. Publish @takuhii/bricks-nuxt to GitLab registry (fixes publishConfig from previous failed release).
 
 ## 1.1.0
 
 ### Minor Changes
 
-- 432fe2c: Add @bricks/nuxt — Nuxt 3 module for zero-config SSR-safe integration of the Bricks design system. Registers all components globally, injects CSS, provides theme variables, and auto-imports composables.
+- 432fe2c: Add @takuhii/bricks-nuxt — Nuxt 3 module for zero-config SSR-safe integration of the Bricks design system. Registers all components globally, injects CSS, provides theme variables, and auto-imports composables.

@@ -1,5 +1,5 @@
 {
-  "name": "@bricks/brand",
+  "name": "@takuhii/bricks-brand",
   "version": "2.4.2",
   "description": "Vue 3 component library — themes, data, and assets on top of bricks-core",
   "license": "MIT",
@@ -31,6 +31,6 @@
     "vue": "^3.2.0"
   },
   "dependencies": {
-    "@bricks/core": "workspace:*"
+    "@takuhii/bricks-core": "workspace:*"
   }
 }

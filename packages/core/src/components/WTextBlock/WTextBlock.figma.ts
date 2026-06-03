@@ -6,7 +6,7 @@ figma.connect(
     props: {},
     example: () =>
       html`<script setup>
-          import { WTextBlock } from '@bricks/core';
+          import { WTextBlock } from '@takuhii/bricks-core';
         </script>
 
         <WTextBlock />`,

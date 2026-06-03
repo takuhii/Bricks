@@ -33,7 +33,7 @@ export default defineConfig({
     cssCodeSplit: true,
     sourcemap: true,
     rollupOptions: {
-      external: ['vue', '@iconify/vue', '@bricks/tokens'],
+      external: ['vue', '@iconify/vue', '@takuhii/bricks-tokens'],
       output: {
         format: 'es',
         entryFileNames: '[name].mjs',

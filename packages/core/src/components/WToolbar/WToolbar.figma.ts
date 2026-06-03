@@ -6,7 +6,7 @@ figma.connect(
     props: {},
     example: () =>
       html`<script setup>
-          import { WToolbar } from '@bricks/core';
+          import { WToolbar } from '@takuhii/bricks-core';
         </script>
 
         <WToolbar />`,
