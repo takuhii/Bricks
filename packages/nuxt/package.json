@@ -1,6 +1,6 @@
 {
   "name": "@takuhii/bricks-nuxt",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "description": "Nuxt 3 module for zero-config Bricks integration — SSR-safe component registration, CSS injection, and theme support",
   "license": "MIT",
   "type": "module",
@@ -34,5 +34,10 @@
     "@takuhii/bricks-core": "workspace:*",
     "nuxt": "^3.21.0",
     "vitest": "^4.1.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/takuhii/bricks.git",
+    "directory": "packages/nuxt"
   }
 }

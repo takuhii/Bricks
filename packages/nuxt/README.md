@@ -1,11 +1,11 @@
 # @takuhii/bricks-nuxt
 
-Nuxt 3 module for zero-config integration of the Bricks design system.
+Nuxt 3 module for zero-config integration of the Bricks component library.
 
 ## Installation
 
 ```bash
-pnpm add @takuhii/bricks-nuxt @takuhii/bricks-core
+pnpm add @takuhii/bricks @takuhii/bricks-nuxt
 ```
 
 ## Usage
@@ -14,46 +14,33 @@ pnpm add @takuhii/bricks-nuxt @takuhii/bricks-core
 // nuxt.config.ts
 export default defineNuxtConfig({
   modules: ['@takuhii/bricks-nuxt'],
-  bricks: {
-    theme: 'default',
-  },
-});
+})
 ```
 
 That's it. All `W*` components are available globally in templates without imports.
 
-## What it does
+## What It Does
 
 1. **Registers all Bricks components globally** — SSR-safe, no CSS-in-JS issues
 2. **Injects stylesheets** — reset, styleguide, and theme CSS in the correct order
-3. **Provides theme CSS variables** — `:root` variables for the selected brand
+3. **Provides theme CSS variables** — `:root` custom properties for the default theme
 4. **Transpiles @takuhii/bricks-core** — ensures Vite processes it correctly
 5. **Auto-imports composables** — `usePrice`, `useCarousel`, `useCloudinaryConfig`, `provideCloudinaryConfig`
 6. **Adds component types** — template intellisense for all `W*` components
 
 ## Options
 
-| Option | Type | Default | Description |
-|--------|------|---------|-------------|
-| `theme` | `'default'` | `'default'` | Brand theme to apply |
-| `globalComponents` | `boolean` | `true` | Register all components globally |
-| `composables` | `boolean` | `true` | Auto-import composables |
-
-## Adding new components
-
-When a new component is added to `@takuhii/bricks-core`, regenerate the plugin:
-
-```bash
-# Ensure core is built first
-pnpm --filter @takuhii/bricks-core run build
-
-# Regenerate the plugin and type declarations
-node packages/nuxt/scripts/generate-plugin.mjs
+```ts
+export default defineNuxtConfig({
+  modules: ['@takuhii/bricks-nuxt'],
+  bricks: {
+    theme: 'default',          // Brand theme to apply
+    globalComponents: true,    // Register all components globally
+    composables: true,         // Auto-import composables
+  },
+})
 ```
 
-## Development
+## License
 
-```bash
-# Build the module
-pnpm --filter @takuhii/bricks-nuxt run build
-```
+MIT

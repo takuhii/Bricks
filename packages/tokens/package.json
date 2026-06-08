@@ -1,6 +1,6 @@
 {
   "name": "@takuhii/bricks-tokens",
-  "version": "2.2.0",
+  "version": "2.3.0",
   "description": "Design tokens for Bricks — compiled from JSON to SCSS, CSS, and TypeScript",
   "license": "MIT",
   "type": "module",
@@ -30,5 +30,10 @@
     "@types/node": "^25.6.0",
     "fast-check": "^3.22.0",
     "vitest": "^4.1.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/takuhii/bricks.git",
+    "directory": "packages/tokens"
   }
 }

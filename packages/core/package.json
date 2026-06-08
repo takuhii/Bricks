@@ -1,6 +1,6 @@
 {
   "name": "@takuhii/bricks-core",
-  "version": "2.5.0",
+  "version": "2.6.0",
   "description": "Vue 3 component library — the core of Bricks",
   "license": "MIT",
   "type": "module",
@@ -37,5 +37,10 @@
   "dependencies": {
     "@iconify/vue": "^5.0.0",
     "@takuhii/bricks-tokens": "workspace:*"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/takuhii/bricks.git",
+    "directory": "packages/core"
   }
 }
